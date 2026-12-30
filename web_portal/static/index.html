@@ -683,7 +683,14 @@
       scroll-snap-type: x mandatory;
       scroll-behavior: smooth;
       scrollbar-width: none;
-      gap: 12px;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .quote-carousel-track.is-dragging {
+      cursor: grabbing;
+      scroll-snap-type: none;
+      scroll-behavior: auto;
     }
     .quote-carousel-track::-webkit-scrollbar {
       display: none;
@@ -7888,7 +7895,7 @@
       if (dirQuoteIdx >= liveNatureQuotes.length) dirQuoteIdx = 0;
       dirQuoteTrack.innerHTML = liveNatureQuotes.map((q) => `
         <div class="quote-slide">
-          <img src="/static/images/mascot.webp" alt="Maskot Satu Elevasi" loading="lazy" style="width:48px; height:48px; border-radius:50%; object-fit:cover; border:2px solid var(--border); flex-shrink:0; background:#fff;" />
+          <img src="/static/images/mascot.webp" alt="Maskot Satu Elevasi" loading="lazy" draggable="false" style="width:48px; height:48px; border-radius:50%; object-fit:cover; border:2px solid var(--border); flex-shrink:0; background:#fff; pointer-events:none;" />
           <div style="flex:1; min-width:200px;">
             <div style="font-style:italic; font-weight:600; color:var(--navy); font-size:0.98rem; line-height:1.5;">"${q.quote}"</div>
             <div style="font-size:0.82rem; color:var(--muted); margin-top:4px;">— ${q.author} • ${q.tag}</div>
@@ -7903,8 +7910,46 @@
       updateDirQuoteActiveUI();
     }
 
+    let isDirQuoteDragging = false;
+    let dirQuoteDragStartX = 0;
+    let dirQuoteDragStartScroll = 0;
+
+    dirQuoteTrack?.addEventListener("mousedown", (e) => {
+      if (e.button !== 0 || !dirQuoteTrack) return;
+      isDirQuoteDragging = true;
+      dirQuoteDragStartX = e.pageX;
+      dirQuoteDragStartScroll = dirQuoteTrack.scrollLeft;
+      dirQuoteTrack.classList.add("is-dragging");
+      clearInterval(dirQuoteAutoTimer);
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!isDirQuoteDragging || !dirQuoteTrack) return;
+      e.preventDefault();
+      const dx = e.pageX - dirQuoteDragStartX;
+      dirQuoteTrack.scrollLeft = dirQuoteDragStartScroll - dx;
+    });
+
+    function finishDirQuoteDrag(e) {
+      if (!isDirQuoteDragging || !dirQuoteTrack) return;
+      isDirQuoteDragging = false;
+      dirQuoteTrack.classList.remove("is-dragging");
+      const dx = (typeof e?.pageX === "number" ? e.pageX : dirQuoteDragStartX) - dirQuoteDragStartX;
+      const threshold = Math.min(50, (dirQuoteTrack.clientWidth || 300) * 0.15);
+      if (dx < -threshold && dirQuoteIdx < liveNatureQuotes.length - 1) {
+        goDirQuoteSlide(dirQuoteIdx + 1);
+      } else if (dx > threshold && dirQuoteIdx > 0) {
+        goDirQuoteSlide(dirQuoteIdx - 1);
+      } else {
+        goDirQuoteSlide(dirQuoteIdx);
+      }
+    }
+
+    window.addEventListener("mouseup", finishDirQuoteDrag);
+    window.addEventListener("blur", finishDirQuoteDrag);
+
     dirQuoteTrack?.addEventListener("scroll", () => {
-      if (!dirQuoteTrack.clientWidth) return;
+      if (isDirQuoteDragging || !dirQuoteTrack.clientWidth) return;
       const idx = Math.round(dirQuoteTrack.scrollLeft / dirQuoteTrack.clientWidth);
       if (idx !== dirQuoteIdx && idx >= 0 && idx < liveNatureQuotes.length) {
         dirQuoteIdx = idx;
