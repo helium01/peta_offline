@@ -4671,8 +4671,35 @@
       switchTab(tab);
     };
 
-    window.switchTab = function (tab) {
+    const TAB_META = {
+      directory: { path: "/", title: "Satu Elevasi — Direktori Jalur, Status, Basecamp & SIMAKSI" },
+      map: { path: "/", title: "Peta Interaktif & Jalur Offline — Satu Elevasi" },
+      perbekalan: { path: "/", title: "Kalkulator Perbekalan Mendaki — Satu Elevasi" },
+      rekomendasi: { path: "/", title: "Rekomendasi Jalur Gunung — Satu Elevasi" },
+      kuis: { path: "/kuis-anak-gunung", title: "Kuis: Seberapa Anak Gunung Kamu? — Satu Elevasi" },
+      blog: { path: "/artikel", title: "Artikel & Info Gunung Indonesia — Satu Elevasi" },
+      survival: { path: "/survival", title: "Panduan Survival & Keselamatan Gunung — Satu Elevasi" },
+      quotes: { path: "/kata-alam", title: "Kata-Kata Alam & Filosofi Pendakian — Satu Elevasi" },
+      shop: { path: "/toko", title: "Toko & Rekomendasi Gear Pendakian — Satu Elevasi" },
+      admin: { path: "/admin", title: "Admin Panel — Satu Elevasi" },
+    };
+
+    let currentActiveTab = "directory";
+
+    function syncTabHistory(tab, opts = {}) {
+      if (opts.fromPopState || opts.skipHistory) return;
+      const meta = TAB_META[tab];
+      if (!meta) return;
+      document.title = meta.title;
+      const sameRoute = window.location.pathname === meta.path && window.history.state?.tab === tab;
+      if (!sameRoute) {
+        history.pushState({ tab }, "", meta.path);
+      }
+    }
+
+    window.switchTab = function (tab, opts = {}) {
       closeMobileMenu();
+      currentActiveTab = tab;
       const activeNav = tab === "article" ? "blog" : tab === "mountain" ? "directory" : tab === "survivalDetail" ? "survival" : tab;
       navTabs.forEach((btn) => {
         if (btn.id === "ekosistemTrigger") {
@@ -4693,42 +4720,7 @@
       Object.entries(viewSections).forEach(([k, el]) => el.classList.toggle("active", k === tab));
       document.body.classList.toggle("admin-mode", tab === "admin");
       togglePickBtn.style.display = tab === "map" ? "inline-flex" : "none";
-      if (tab !== "article" && (window.location.pathname.startsWith("/artikel/") || window.location.hash.startsWith("#artikel/"))) {
-        history.replaceState(null, "", "/");
-        document.title = "Satu Elevasi — Direktori Jalur, Status, Basecamp & SIMAKSI";
-      }
-      if (tab !== "mountain" && (window.location.pathname.startsWith("/gunung/") || window.location.hash.startsWith("#gunung/"))) {
-        history.replaceState(null, "", "/");
-        document.title = "Satu Elevasi — Direktori Jalur, Status, Basecamp & SIMAKSI";
-      }
-      if (tab !== "survivalDetail" && (window.location.pathname.startsWith("/survival/") || window.location.hash.startsWith("#survival/"))) {
-        history.replaceState(null, "", "/");
-        document.title = "Satu Elevasi — Direktori Jalur, Status, Basecamp & SIMAKSI";
-      }
-      if (tab !== "legal" && ["/tentang", "/privasi", "/kontak", "/disclaimer"].includes(window.location.pathname)) {
-        history.replaceState(null, "", "/");
-        document.title = "Satu Elevasi — Direktori Jalur, Status, Basecamp & SIMAKSI";
-      }
-      if (tab !== "kuis" && window.location.pathname === "/kuis-anak-gunung") {
-        history.replaceState(null, "", "/");
-        document.title = "Satu Elevasi — Direktori Jalur, Status, Basecamp & SIMAKSI";
-      }
-      if (tab === "kuis") {
-        history.replaceState(null, "", "/kuis-anak-gunung");
-        document.title = "Kuis: Seberapa Anak Gunung Kamu? — Satu Elevasi";
-      } else if (tab === "blog") {
-        history.replaceState(null, "", "/artikel");
-        document.title = "Artikel & Info Gunung Indonesia — Satu Elevasi";
-      } else if (tab === "survival") {
-        history.replaceState(null, "", "/survival");
-        document.title = "Panduan Survival & Keselamatan Gunung — Satu Elevasi";
-      } else if (tab === "quotes") {
-        history.replaceState(null, "", "/kata-alam");
-        document.title = "Kata-Kata Alam & Filosofi Pendakian — Satu Elevasi";
-      } else if (tab === "shop") {
-        history.replaceState(null, "", "/toko");
-        document.title = "Toko & Rekomendasi Gear Pendakian — Satu Elevasi";
-      }
+      syncTabHistory(tab, opts);
       if (tab === "map") setTimeout(() => map.invalidateSize(), 60);
       if (tab === "perbekalan") initPerbekalanView();
       if (tab === "rekomendasi") initRekomendasiView();
@@ -4914,7 +4906,7 @@
       }
     });
 
-    window.openMountainDetail = async function (mapId) {
+    window.openMountainDetail = async function (mapId, opts = {}) {
       let m = allMaps.find((x) => x.id === mapId);
       if (!m) {
         const res = await fetch(`/api/maps/${encodeURIComponent(mapId)}`);
@@ -5083,11 +5075,14 @@
         </details>
       `).join("");
 
-      history.replaceState(null, "", `/gunung/${encodeURIComponent(m.id)}`);
+      const targetUrl = `/gunung/${encodeURIComponent(m.id)}`;
+      if (!opts?.fromPopState && window.location.pathname !== targetUrl) {
+        history.pushState({ tab: "mountain", id: m.id }, "", targetUrl);
+      }
       document.title = `${m.mountain_name} (${m.trail_name}) — Satu Elevasi`;
       document.getElementById("mdGearTitle").textContent = `Perlengkapan Wajib Mendaki ${m.mountain_name}`;
       renderContextualAffiliate(document.getElementById("mdGearGrid"), 3);
-      switchTab("mountain");
+      switchTab("mountain", { skipHistory: true });
       window.scrollTo({ top: 0, behavior: "smooth" });
 
       setTimeout(() => {
@@ -5624,7 +5619,7 @@
       blogPager.update(allBlogs, true);
     }
 
-    window.openArticleReader = async function (postId) {
+    window.openArticleReader = async function (postId, opts = {}) {
       let post = allBlogs.find((p) => p.id === postId);
       if (!post) {
         const res = await fetch(`/api/posts/${encodeURIComponent(postId)}`);
@@ -5663,9 +5658,12 @@
       const others = allBlogs.filter((p) => p.id !== post.id).slice(0, 3);
       relatedBlogsGrid.innerHTML = others.map(renderMuncakCard).join("");
 
-      history.replaceState(null, "", `/artikel/${encodeURIComponent(post.id)}`);
+      const targetUrl = `/artikel/${encodeURIComponent(post.id)}`;
+      if (!opts?.fromPopState && window.location.pathname !== targetUrl) {
+        history.pushState({ tab: "article", id: post.id }, "", targetUrl);
+      }
       document.title = `${post.title} — Satu Elevasi`;
-      switchTab("article");
+      switchTab("article", { skipHistory: true });
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
 
@@ -7711,7 +7709,7 @@
       return /^[A-Za-z0-9_-]{11}$/.test(val) ? val : "";
     }
 
-    window.openSurvivalDetail = async function (id) {
+    window.openSurvivalDetail = async function (id, opts = {}) {
       const item = liveSurvivalItems.find((x) => x.id === id);
       if (!item) return;
       const catEl = document.getElementById("sdCategory");
@@ -7788,9 +7786,12 @@
         </article>
       `).join("");
 
-      history.replaceState(null, "", `/survival/${encodeURIComponent(item.id)}`);
+      const targetUrl = `/survival/${encodeURIComponent(item.id)}`;
+      if (!opts?.fromPopState && window.location.pathname !== targetUrl) {
+        history.pushState({ tab: "survivalDetail", id: item.id }, "", targetUrl);
+      }
       document.title = `${item.title} — Panduan Survival Satu Elevasi`;
-      switchTab("survivalDetail");
+      switchTab("survivalDetail", { skipHistory: true });
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
 
@@ -8806,34 +8807,53 @@
     }
     const loaderSafetyTimer = setTimeout(hideAppLoader, 5000);
 
-    Promise.all([fetchMaps(), fetchBlogPosts(), loadSurvivalGuides()]).then(() => {
+    function applyRouteFromLocation(state = null, fromPopState = true) {
       const p = window.location.pathname;
-      if (p === "/admin" || window.location.hash === "#admin") {
-        switchTab("admin");
-      } else if (["/tentang", "/privasi", "/kontak", "/disclaimer"].includes(p)) {
-        openLegalPage(p.slice(1));
+      if (state?.tab === "mountain" || p.startsWith("/gunung/")) {
+        openMountainDetail(state?.id || decodeURIComponent(p.slice(8)), { fromPopState });
+      } else if (state?.tab === "article" || p.startsWith("/artikel/")) {
+        openArticleReader(state?.id || decodeURIComponent(p.slice(9)), { fromPopState });
+      } else if (state?.tab === "survivalDetail" || p.startsWith("/survival/")) {
+        openSurvivalDetail(state?.id || decodeURIComponent(p.slice(10)), { fromPopState });
+      } else if (state?.tab === "legal" || ["/tentang", "/privasi", "/kontak", "/disclaimer"].includes(p)) {
+        openLegalPage(state?.key || p.slice(1), { fromPopState });
+      } else if (state?.tab) {
+        switchTab(state.tab, { fromPopState });
+      } else if (p === "/admin" || window.location.hash === "#admin") {
+        switchTab("admin", { fromPopState });
       } else if (p === "/kuis-anak-gunung") {
-        switchTab("kuis");
+        switchTab("kuis", { fromPopState });
       } else if (p === "/artikel") {
-        switchTab("blog");
+        switchTab("blog", { fromPopState });
       } else if (p === "/survival") {
-        switchTab("survival");
+        switchTab("survival", { fromPopState });
       } else if (p === "/kata-alam") {
-        switchTab("quotes");
+        switchTab("quotes", { fromPopState });
       } else if (p === "/toko") {
-        switchTab("shop");
-      } else if (p.startsWith("/artikel/")) {
-        openArticleReader(decodeURIComponent(p.slice(9)));
-      } else if (p.startsWith("/gunung/")) {
-        openMountainDetail(decodeURIComponent(p.slice(8)));
-      } else if (p.startsWith("/survival/")) {
-        openSurvivalDetail(decodeURIComponent(p.slice(10)));
+        switchTab("shop", { fromPopState });
       } else if (window.location.hash.startsWith("#artikel/")) {
-        openArticleReader(window.location.hash.slice(9));
+        openArticleReader(window.location.hash.slice(9), { fromPopState });
       } else if (window.location.hash.startsWith("#gunung/")) {
-        openMountainDetail(window.location.hash.slice(8));
+        openMountainDetail(window.location.hash.slice(8), { fromPopState });
       } else if (window.location.hash.startsWith("#survival/")) {
-        openSurvivalDetail(window.location.hash.slice(10));
+        openSurvivalDetail(window.location.hash.slice(10), { fromPopState });
+      } else {
+        switchTab("directory", { fromPopState });
+      }
+    }
+
+    window.addEventListener("popstate", (e) => {
+      const posterModal = document.getElementById("storyPosterModal");
+      if (posterModal?.classList.contains("open")) {
+        posterModal.classList.remove("open");
+      }
+      applyRouteFromLocation(e.state, true);
+    });
+
+    Promise.all([fetchMaps(), fetchBlogPosts(), loadSurvivalGuides()]).then(() => {
+      applyRouteFromLocation(history.state, true);
+      if (!history.state) {
+        history.replaceState({ tab: currentActiveTab }, "", window.location.pathname + window.location.search);
       }
     }).finally(() => {
       clearTimeout(loaderSafetyTimer);
@@ -8947,15 +8967,18 @@
     }
     loadSiteConfig();
 
-    window.openLegalPage = function (key) {
+    window.openLegalPage = function (key, opts = {}) {
       const page = LEGAL_PAGES[key] || LEGAL_PAGES.tentang;
       const customHtml = (customLegalPages[key] || "").trim();
       document.getElementById("legalBadge").textContent = page.badge;
       document.getElementById("legalTitle").innerHTML = page.title;
       document.getElementById("legalBody").innerHTML = customHtml || page.html;
-      history.replaceState(null, "", `/${key}`);
+      const targetUrl = `/${key}`;
+      if (!opts?.fromPopState && window.location.pathname !== targetUrl) {
+        history.pushState({ tab: "legal", key }, "", targetUrl);
+      }
       document.title = `${page.badge} — Satu Elevasi`;
-      switchTab("legal");
+      switchTab("legal", { skipHistory: true });
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
 
