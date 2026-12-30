@@ -119,6 +119,7 @@ class Mountain {
     required this.isActiveVolcano,
     required this.description,
     required this.trails,
+    this.imageUrl = '',
   });
 
   final String id;
@@ -131,6 +132,7 @@ class Mountain {
   final bool isActiveVolcano;
   final String description;
   final List<HikingTrail> trails;
+  final String imageUrl;
 
   LatLng get latLng => LatLng(latitude, longitude);
 
@@ -142,6 +144,7 @@ class Mountain {
 
   Mountain copyWith({
     List<HikingTrail>? trails,
+    String? imageUrl,
   }) {
     return Mountain(
       id: id,
@@ -154,6 +157,7 @@ class Mountain {
       isActiveVolcano: isActiveVolcano,
       description: description,
       trails: trails ?? this.trails,
+      imageUrl: imageUrl ?? this.imageUrl,
     );
   }
 }

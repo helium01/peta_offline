@@ -244,6 +244,7 @@ def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:
                 posts_json {long_txt} NOT NULL,
                 trail_status VARCHAR(64) NOT NULL DEFAULT 'Buka',
                 simaksi_info VARCHAR(512) NOT NULL DEFAULT 'Registrasi Basecamp',
+                image_url VARCHAR(512) NOT NULL DEFAULT '',
                 is_approved INTEGER NOT NULL DEFAULT 1,
                 download_count INTEGER NOT NULL DEFAULT 0,
                 created_at VARCHAR(64) NOT NULL
@@ -258,6 +259,10 @@ def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:
         if "simaksi_info" not in cols:
             conn.execute(
                 "ALTER TABLE hiking_maps ADD COLUMN simaksi_info TEXT NOT NULL DEFAULT 'Registrasi Basecamp'"
+            )
+        if "image_url" not in cols:
+            conn.execute(
+                "ALTER TABLE hiking_maps ADD COLUMN image_url TEXT NOT NULL DEFAULT ''"
             )
         if "is_approved" not in cols:
             conn.execute(
@@ -670,9 +675,9 @@ def _seed_open_mountains(conn: sqlite3.Connection) -> None:
             """
             INSERT OR IGNORE INTO hiking_maps (
                 id, mountain_name, province, island, elevation_mdpl,
-                trail_name, difficulty, trail_status, simaksi_info,
+                trail_name, difficulty, trail_status, simaksi_info, image_url,
                 uploader_name, description, posts_json, download_count, created_at
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?)
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?)
             """,
             (
                 s["id"],
@@ -684,6 +689,7 @@ def _seed_open_mountains(conn: sqlite3.Connection) -> None:
                 s["difficulty"],
                 s.get("trail_status", "Buka"),
                 s.get("simaksi_info", "Registrasi Resmi Basecamp"),
+                s.get("image_url", ""),
                 s.get("uploader_name", "Wikidata Open Data (CC0)"),
                 s["description"],
                 posts_json,
@@ -693,10 +699,11 @@ def _seed_open_mountains(conn: sqlite3.Connection) -> None:
         conn.execute(
             """
             UPDATE hiking_maps
-            SET posts_json = ?
+            SET posts_json = ?,
+                image_url = CASE WHEN image_url = '' THEN ? ELSE image_url END
             WHERE id = ? AND uploader_name = 'Wikidata Open Data (CC0)'
             """,
-            (posts_json, s["id"]),
+            (posts_json, s.get("image_url", ""), s["id"]),
         )
 
 
@@ -1466,6 +1473,7 @@ def _row_to_dict(row: sqlite3.Row) -> dict[str, Any]:
         "difficulty": row["difficulty"],
         "trail_status": row["trail_status"] if "trail_status" in keys else "Buka",
         "simaksi_info": row["simaksi_info"] if "simaksi_info" in keys else "Registrasi Basecamp",
+        "image_url": row["image_url"] if "image_url" in keys else "",
         "is_approved": bool(row["is_approved"]) if "is_approved" in keys else True,
         "uploader_name": row["uploader_name"],
         "description": row["description"],
@@ -3179,6 +3187,7 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
             "difficulty": str(payload.get("difficulty") or "Sedang").strip(),
             "trail_status": str(payload.get("trail_status") or "Buka").strip(),
             "simaksi_info": str(payload.get("simaksi_info") or "Registrasi Basecamp").strip(),
+            "image_url": str(payload.get("image_url") or "").strip(),
             "uploader_name": str(payload.get("uploader_name") or "Pendaki Anonim").strip(),
             "description": str(payload.get("description") or "").strip(),
             "posts": clean_posts,
@@ -3195,9 +3204,9 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                 """
                 INSERT INTO hiking_maps (
                     id, mountain_name, province, island, elevation_mdpl,
-                    trail_name, difficulty, trail_status, simaksi_info, is_approved,
+                    trail_name, difficulty, trail_status, simaksi_info, image_url, is_approved,
                     uploader_name, description, posts_json, download_count, created_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?)
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?)
                 """,
                 (
                     record["id"],
@@ -3209,6 +3218,7 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                     record["difficulty"],
                     record["trail_status"],
                     record["simaksi_info"],
+                    record["image_url"],
                     is_approved,
                     record["uploader_name"],
                     record["description"],
@@ -3420,6 +3430,11 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                 difficulty = str(payload.get("difficulty") or existing["difficulty"]).strip()
                 trail_status = str(payload.get("trail_status") or existing["trail_status"]).strip()
                 simaksi_info = str(payload.get("simaksi_info") or existing["simaksi_info"]).strip()
+                image_url = str(
+                    payload.get("image_url")
+                    if "image_url" in payload
+                    else (existing["image_url"] if "image_url" in existing.keys() else "")
+                ).strip()
                 description = str(payload.get("description") if "description" in payload else existing["description"]).strip()
                 posts_json = (
                     json.dumps(payload["posts"], ensure_ascii=False)
@@ -3436,13 +3451,13 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                     UPDATE hiking_maps
                     SET mountain_name = ?, province = ?, island = ?, elevation_mdpl = ?,
                         trail_name = ?, difficulty = ?, trail_status = ?, simaksi_info = ?,
-                        description = ?, posts_json = ?, is_approved = ?
+                        image_url = ?, description = ?, posts_json = ?, is_approved = ?
                     WHERE id = ?
                     """,
                     (
                         mountain_name, province, island, elevation_mdpl,
                         trail_name, difficulty, trail_status, simaksi_info,
-                        description, posts_json, is_approved, map_id,
+                        image_url, description, posts_json, is_approved, map_id,
                     ),
                 )
                 _log_admin_action(conn, "Edit Jalur Gunung", f"{mountain_name} — {trail_name} ({trail_status})")

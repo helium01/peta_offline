@@ -25,6 +25,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: true,
     description:
         'Gunung berapi tertinggi di Indonesia dan puncak tertinggi di Pulau Sumatera.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Uprising-mount_kerinci.jpg/960px-Uprising-mount_kerinci.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Kersik Tuo',
@@ -135,6 +136,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: true,
     description:
         'Gunung populer di Taman Nasional Gunung Gede Pangrango dengan Alun-alun Suryakencana.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Mount_Gede_01.jpg/960px-Mount_Gede_01.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Cibodas',
@@ -215,6 +217,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: false,
     description:
         'Destinasi favorit di Dataran Tinggi Dieng yang terkenal dengan Golden Sunrise.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mount_Parahu_in_the_Dieng_Plateau.jpg/960px-Mount_Parahu_in_the_Dieng_Plateau.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Patak Banteng',
@@ -285,6 +288,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: false,
     description:
         'Terkenal dengan padang sabana luas dan pemandangan langsung Gunung Merapi.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MtmerbabuA45d.jpg/960px-MtmerbabuA45d.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Selo',
@@ -375,6 +379,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: true,
     description:
         'Gunung tertinggi di Jawa Tengah dan tertinggi kedua di Pulau Jawa.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Gunung_Slamer_dari_Limpakuwus_%281%29.jpg/960px-Gunung_Slamer_dari_Limpakuwus_%281%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Bambangan',
@@ -465,6 +470,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: true,
     description:
         'Gunung tertinggi di Pulau Jawa dengan danau Ranu Kumbolo dan Puncak Mahameru.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mount_Semeru.jpg/960px-Mount_Semeru.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Ranu Pani',
@@ -555,6 +561,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: true,
     description:
         'Gunung berapi aktif ikonik di dalam Kaldera Tengger dengan lautan pasir luas.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_%28background%29.jpg/960px-Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_%28background%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Cemoro Lawang',
@@ -615,6 +622,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: true,
     description:
         'Gunung tertinggi di Pulau Bali yang dianggap suci oleh masyarakat setempat.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/c5/Agung_usgs.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Besakih',
@@ -685,6 +693,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: true,
     description:
         'Gunung berapi tertinggi kedua di Indonesia dengan Danau Segara Anak yang memukau.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/KAGAGAHAN_RIJANI.jpg/960px-KAGAGAHAN_RIJANI.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Sembalun',
@@ -765,6 +774,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: false,
     description:
         'Salah satu dari Seven Summits Indonesia, terletak di jantung hutan hujan Kalimantan.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7d/Gunung_Bukit_Raya.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Rantau Malam',
@@ -825,6 +835,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: false,
     description:
         'Atap Pulau Sulawesi dengan puncak tertingginya yaitu Puncak Rante Mario.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/id/7/71/Puncak-rantemario.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Karangan',
@@ -895,6 +906,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: false,
     description:
         'Gunung tertinggi di Kepulauan Maluku yang terletak di Taman Nasional Manusela, Pulau Seram.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mount_Binaiya.jpg/960px-Mount_Binaiya.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Piliana',
@@ -955,6 +967,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     isActiveVolcano: false,
     description:
         'Puncak tertinggi di Indonesia dan Oseania, satu-satunya gunung bersalju abadi di Indonesia.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Carstenzs_Piramida_Mountain.jpg/960px-Carstenzs_Piramida_Mountain.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Lembah Kuning',
@@ -1005,6 +1018,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 140.28917,
     isActiveVolcano: false,
     description: 'Puncak Mandala (4760 mdpl) di Jayawijaya, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Puncak_Mandala_from_North_West_by_Christian_Stangl_flickr.jpg/960px-Puncak_Mandala_from_North_West_by_Christian_Stangl_flickr.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1054,6 +1068,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 138.65,
     isActiveVolcano: false,
     description: 'Puncak Trikora (4751 mdpl) di Jayawijaya, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Puncak_Trikora_from_north._main_summit_%28center_left%29_and_west_ridge_by_Christian_Stangl_flickr.jpg/960px-Puncak_Trikora_from_north._main_summit_%28center_left%29_and_west_ridge_by_Christian_Stangl_flickr.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1103,6 +1118,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 101.7247,
     isActiveVolcano: false,
     description: 'Gunung Sumbing Jambi (3371 mdpl) di Jambi, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gunung_Sumbing_Jambi_01.jpg/960px-Gunung_Sumbing_Jambi_01.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1152,6 +1168,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 110.0725,
     isActiveVolcano: false,
     description: 'Gunung Sumbing Jawa Tengah (3371 mdpl) di Temanggung, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Indonesia_Mount-Sumbing-volcano-01.jpg/960px-Indonesia_Mount-Sumbing-volcano-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1201,6 +1218,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 112.58972,
     isActiveVolcano: false,
     description: 'Gunung Arjuno (3339 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Arjuno-Welirang_from_Mount_Penanggungan_by_Harris_Frilingga_K.jpg/960px-Arjuno-Welirang_from_Mount_Penanggungan_by_Harris_Frilingga_K.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1250,6 +1268,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 114.04167,
     isActiveVolcano: false,
     description: 'Gunung Raung (3260 mdpl) di Bondowoso, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mount_Raung_Wikipedia.jpg/960px-Mount_Raung_Wikipedia.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1299,6 +1318,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 103.13,
     isActiveVolcano: false,
     description: 'Gunung Dempo (3173 mdpl) di Sumatera Selatan, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Gunung_dempo_%28cropped%29.jpg/960px-Gunung_dempo_%28cropped%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1348,6 +1368,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 112.57472,
     isActiveVolcano: false,
     description: 'Gunung Welirang (3156 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Arjuno-Welirang_from_Mount_Penanggungan_by_Harris_Frilingga_K.jpg/960px-Arjuno-Welirang_from_Mount_Penanggungan_by_Harris_Frilingga_K.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1397,6 +1418,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 109.99667,
     isActiveVolcano: false,
     description: 'Gunung Sindara (3136 mdpl) di Temanggung, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/9c/Sundoro.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1446,6 +1468,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 97.21917,
     isActiveVolcano: false,
     description: 'Gunung Leuser (3119 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sunrises_-_Mount_Leuser_National_Park.jpg/960px-Sunrises_-_Mount_Leuser_National_Park.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1495,6 +1518,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 113.57,
     isActiveVolcano: false,
     description: 'Gunung Iyang-Argapura (3088 mdpl) di Indonesia, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/2c/Iyang-Argapura.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1544,6 +1568,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 113.5665,
     isActiveVolcano: false,
     description: 'Gunung Argapura (3088 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/2c/Iyang-Argapura.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1593,6 +1618,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 108.4,
     isActiveVolcano: false,
     description: 'Gunung Ceremai (3078 mdpl) di Jawa Barat, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/Gunung_Ciremai_sfw2503.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1642,6 +1668,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 120.2044,
     isActiveVolcano: false,
     description: 'Gunung Fuyul Sojol (3030 mdpl) di Sulawesi, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Anggrek_putih_digunung_latimojong_sulawesi_selatan.jpg/960px-Anggrek_putih_digunung_latimojong_sulawesi_selatan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1691,6 +1718,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 129.455,
     isActiveVolcano: false,
     description: 'Gunung Binaia (3027 mdpl) di Maluku, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mount_Binaiya.jpg/960px-Mount_Binaiya.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1740,6 +1768,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 106.95,
     isActiveVolcano: false,
     description: 'Gunung Pangrango (3019 mdpl) di Bogor, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/View_Mt_Gede_Pangrango_from_Mt_Gede_peak.jpg/960px-View_Mt_Gede_Pangrango_from_Mt_Gede_peak.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1789,6 +1818,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 120.54211,
     isActiveVolcano: false,
     description: 'Gunung Buyu Balease (3016 mdpl) di Sulawesi, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ice_2018-01-04-07-07-57-943.jpg/960px-Ice_2018-01-04-07-07-57-943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1838,6 +1868,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 97.78261,
     isActiveVolcano: false,
     description: 'Gunung Bandahara (3012 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Indonesia_Sumatra_relief_location_map.jpg/960px-Indonesia_Sumatra_relief_location_map.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1887,6 +1918,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 132.45,
     isActiveVolcano: false,
     description: 'Gunung Kwoka (3000 mdpl) di Tambrauw, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Indonesia_relief_location_map.jpg/960px-Indonesia_relief_location_map.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1936,6 +1968,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 110.44611,
     isActiveVolcano: false,
     description: 'Gunung Merapi (2968 mdpl) di Jawa Tengah, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pendidikan_Karakter_Dan_Nasionalisme.jpg/960px-Pendidikan_Karakter_Dan_Nasionalisme.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -1985,6 +2018,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 133.97972,
     isActiveVolcano: false,
     description: 'Gunung Arfak (2955 mdpl) di Papua Barat, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pegunungan_Arfak_from_the_Pond_of_Rendani.jpg/960px-Pegunungan_Arfak_from_the_Pond_of_Rendani.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2034,6 +2068,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 99.98333,
     isActiveVolcano: false,
     description: 'Gunung Talamau (2919 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Indonesia_Sumatra_relief_location_map.jpg/960px-Indonesia_Sumatra_relief_location_map.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2083,6 +2118,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 100.47333,
     isActiveVolcano: false,
     description: 'Gunung Marapi (2891 mdpl) di Agam, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Marapi_and_Bukittinggi.jpg/960px-Marapi_and_Bukittinggi.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2132,6 +2168,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 96.81667,
     isActiveVolcano: false,
     description: 'Gunung Geureudong (2885 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a3/Bur_ni_Telong.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2181,6 +2218,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 100.33111,
     isActiveVolcano: false,
     description: 'Gunung Singgalang (2877 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sianok_Canyon_and_Mount_Singgalang_%28view_from_Lobang_Jepang%29_-_Bukit_Tinggi%2C_West_Sumatra_%2827_October_2020%29_%281%29.jpg/960px-Sianok_Canyon_and_Mount_Singgalang_%28view_from_Lobang_Jepang%29_-_Bukit_Tinggi%2C_West_Sumatra_%2827_October_2020%29_%281%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2230,6 +2268,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 119.93167,
     isActiveVolcano: false,
     description: 'Gunung Lompobattang (2874 mdpl) di Sulawesi, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sulawesi_topography_plain.png/960px-Sulawesi_topography_plain.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2279,6 +2318,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 112.45,
     isActiveVolcano: false,
     description: 'Gunung Buthak (2868 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a3/Kawi-Butak.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2328,6 +2368,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 112.45,
     isActiveVolcano: false,
     description: 'Gunung Butak (2868 mdpl) di Malang, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a3/Kawi-Butak.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2377,6 +2418,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 119.944,
     isActiveVolcano: false,
     description: 'Gunung Bawakaraeng (2830 mdpl) di Sulawesi Selatan, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Tree%2C_Mount_Lompobattang%2C_Sulawesi%2C_Indonesia.jpg/960px-Tree%2C_Mount_Lompobattang%2C_Sulawesi%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2426,6 +2468,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 97.85833,
     isActiveVolcano: false,
     description: 'Gunung Perkison (2828 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sunrises_-_Mount_Leuser_National_Park.jpg/960px-Sunrises_-_Mount_Leuser_National_Park.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2475,6 +2518,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 107.8599,
     isActiveVolcano: false,
     description: 'Gunung Cikuray (2821 mdpl) di Jawa Barat, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Gunung_Cikuray_2025.jpg/960px-Gunung_Cikuray_2025.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2524,6 +2568,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 103.3,
     isActiveVolcano: false,
     description: 'Gunung Patah (2817 mdpl) di Sumatera, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Indonesia_Sumatra_relief_location_map.jpg/960px-Indonesia_Sumatra_relief_location_map.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2573,6 +2618,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 96.329,
     isActiveVolcano: false,
     description: 'Gunung Puet Sague (2801 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5b/Peuet_Sague.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2622,6 +2668,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 114.262,
     isActiveVolcano: false,
     description: 'Gunung Merapi (Ijen) (2799 mdpl) di Bondowoso, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kawah_Ijen_-East_Java_-Indonesia-31July2009.jpg/960px-Kawah_Ijen_-East_Java_-Indonesia-31July2009.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2671,6 +2718,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 112.94923,
     isActiveVolcano: false,
     description: 'Gunung Penanjakan (2770 mdpl) di Probolinggo, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_%28background%29.jpg/960px-Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_%28background%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2720,6 +2768,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 114.242,
     isActiveVolcano: false,
     description: 'Gunung Ijen (2769 mdpl) di Bondowoso, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kawah_Ijen_-East_Java_-Indonesia-31July2009.jpg/960px-Kawah_Ijen_-East_Java_-Indonesia-31July2009.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2769,6 +2818,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 101.42745,
     isActiveVolcano: false,
     description: 'Gunung Tujuh (2732 mdpl) di Jambi, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Tujuh1.jpg/960px-Tujuh1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2818,6 +2868,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 117.99278,
     isActiveVolcano: false,
     description: 'Gunung Tambora (2722 mdpl) di Bima, Bali & Nusa Tenggara. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg/960px-Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2867,6 +2918,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 126.12417,
     isActiveVolcano: false,
     description: 'Gunung Kapalatmada (2700 mdpl) di Papua & Maluku, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Indonesia_relief_location_map.jpg/960px-Indonesia_relief_location_map.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2916,6 +2968,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 107.7157,
     isActiveVolcano: false,
     description: 'Gunung Papandayan (2665 mdpl) di Garut, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Indonesia_-_papandayan_4.jpg/960px-Indonesia_-_papandayan_4.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -2965,6 +3018,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 107.72,
     isActiveVolcano: false,
     description: 'Gunung Kendang (2608 mdpl) di Jawa, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/13/COLLECTIE_TROPENMUSEUM_De_Gunung_Karang_TMnr_60016534.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -3014,6 +3068,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 100.6925,
     isActiveVolcano: false,
     description: 'Gunung Talang (2597 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gunung_Talang.jpg/960px-Gunung_Talang.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -3063,6 +3118,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 101.2633,
     isActiveVolcano: false,
     description: 'Gunung Talang Mount (2597 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gunung_Talang.jpg/960px-Gunung_Talang.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -3112,6 +3168,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 111.758,
     isActiveVolcano: false,
     description: 'Gunung Wilis (2563 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Wilis.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -3161,6 +3218,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 112.45,
     isActiveVolcano: false,
     description: 'Gunung Kawi (2551 mdpl) di Malang, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a3/Kawi-Butak.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -3210,6 +3268,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 132.889,
     isActiveVolcano: false,
     description: 'Gunung Bon Irau (2501 mdpl) di Papua & Maluku, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Forest_dragon_pedalaman_kalimantan.jpg/960px-Forest_dragon_pedalaman_kalimantan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',
@@ -3259,6 +3318,7 @@ const List<Mountain> defaultIndonesiaMountains = [
     longitude: 102.37,
     isActiveVolcano: false,
     description: 'Gunung Bukit Daun (2467 mdpl) di Sumatera, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.',
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Indonesia_Sumatra_relief_location_map.jpg/960px-Indonesia_Sumatra_relief_location_map.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     trails: [
       HikingTrail(
         name: 'Jalur Utama',

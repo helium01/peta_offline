@@ -1,5 +1,10 @@
+import 'dart:async';
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
+import 'package:flutter_compass/flutter_compass.dart';
 import 'package:flutter_map/flutter_map.dart';
+import 'package:geolocator/geolocator.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../data/indonesia_mountains.dart';
@@ -43,11 +48,21 @@ class _MapScreenState extends State<MapScreen> {
   Mountain? _selectedMountain;
   String? _highlightedPostId;
 
+  StreamSubscription<Position>? _positionSub;
+  StreamSubscription<CompassEvent>? _compassSub;
+  LatLng? _userLatLng;
+  double? _userAltitude;
+  double? _userAccuracy;
+  double? _headingDegrees;
+  bool _isTrackingGps = false;
+  bool _followUser = false;
+
   @override
   void initState() {
     super.initState();
     _mountains = List<Mountain>.from(defaultIndonesiaMountains);
     _loadSavedData();
+    _startCompassListener();
     widget.focusRequest?.addListener(_handleExternalFocus);
   }
 
@@ -79,9 +94,162 @@ class _MapScreenState extends State<MapScreen> {
   @override
   void dispose() {
     widget.focusRequest?.removeListener(_handleExternalFocus);
+    _positionSub?.cancel();
+    _compassSub?.cancel();
     _searchController.dispose();
     _mapController.dispose();
     super.dispose();
+  }
+
+  void _startCompassListener() {
+    try {
+      _compassSub = FlutterCompass.events?.listen(
+        (event) {
+          final heading = event.heading;
+          if (heading == null || heading.isNaN || !mounted) return;
+          setState(() {
+            _headingDegrees = (heading + 360) % 360;
+          });
+        },
+        onError: (_) {},
+      );
+    } catch (_) {
+      // Compass sensor may not be available on all devices or in tests.
+    }
+  }
+
+  Future<void> _toggleGpsTracking() async {
+    if (_isTrackingGps) {
+      if (!_followUser && _userLatLng != null) {
+        setState(() => _followUser = true);
+        _mapController.move(_userLatLng!, math.max(_mapController.camera.zoom, 15.0));
+        return;
+      }
+      await _positionSub?.cancel();
+      _positionSub = null;
+      if (!mounted) return;
+      setState(() {
+        _isTrackingGps = false;
+        _followUser = false;
+      });
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Pelacakan GPS dimatikan.')),
+      );
+      return;
+    }
+
+    try {
+      final serviceEnabled = await Geolocator.isLocationServiceEnabled();
+      if (!serviceEnabled) {
+        if (!mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('Aktifkan GPS / Lokasi di perangkat terlebih dahulu.'),
+          ),
+        );
+        return;
+      }
+
+      var permission = await Geolocator.checkPermission();
+      if (permission == LocationPermission.denied) {
+        permission = await Geolocator.requestPermission();
+      }
+      if (permission == LocationPermission.denied ||
+          permission == LocationPermission.deniedForever) {
+        if (!mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text(
+              'Izin lokasi ditolak. Aktifkan izin lokasi di Pengaturan.',
+            ),
+          ),
+        );
+        return;
+      }
+
+      setState(() {
+        _isTrackingGps = true;
+        _followUser = true;
+      });
+
+      final current = await Geolocator.getCurrentPosition(
+        desiredAccuracy: LocationAccuracy.high,
+      );
+      _applyPositionUpdate(current, centerMap: true);
+
+      _positionSub = Geolocator.getPositionStream(
+        locationSettings: const LocationSettings(
+          accuracy: LocationAccuracy.high,
+          distanceFilter: 5,
+        ),
+      ).listen(
+        (pos) => _applyPositionUpdate(pos, centerMap: _followUser),
+        onError: (_) {
+          if (!mounted) return;
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(content: Text('Sinyal GPS terputus sementara.')),
+          );
+        },
+      );
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _isTrackingGps = false;
+        _followUser = false;
+      });
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Gagal mengaktifkan GPS: $e')),
+      );
+    }
+  }
+
+  void _applyPositionUpdate(Position pos, {required bool centerMap}) {
+    if (!mounted) return;
+    final nextLatLng = LatLng(pos.latitude, pos.longitude);
+    setState(() {
+      _userLatLng = nextLatLng;
+      _userAltitude = pos.altitude;
+      _userAccuracy = pos.accuracy;
+      if (_headingDegrees == null && pos.heading >= 0 && !pos.heading.isNaN) {
+        _headingDegrees = pos.heading % 360;
+      }
+    });
+    if (centerMap) {
+      _mapController.move(
+        nextLatLng,
+        math.max(_mapController.camera.zoom, 15.0),
+      );
+    }
+  }
+
+  String _cardinalDirection(double degrees) {
+    const dirs = ['U', 'TL', 'T', 'TG', 'S', 'BD', 'B', 'BL'];
+    final index = (((degrees + 22.5) % 360) / 45).floor() % 8;
+    return dirs[index];
+  }
+
+  ({HikingPost post, double meters})? _nearestPost(List<HikingPost> posts) {
+    final user = _userLatLng;
+    if (user == null || posts.isEmpty) return null;
+    const distance = Distance();
+    HikingPost? closest;
+    var minMeters = double.infinity;
+    for (final post in posts) {
+      final d = distance.as(LengthUnit.Meter, user, post.latLng);
+      if (d < minMeters) {
+        minMeters = d;
+        closest = post;
+      }
+    }
+    if (closest == null) return null;
+    return (post: closest, meters: minMeters);
+  }
+
+  String _formatDistance(double meters) {
+    if (meters >= 1000) {
+      return '${(meters / 1000).toStringAsFixed(2)} km';
+    }
+    return '${meters.round()} m';
   }
 
   List<Mountain> get _filteredMountains {
@@ -679,6 +847,11 @@ class _MapScreenState extends State<MapScreen> {
               initialZoom: _indonesiaZoom,
               minZoom: 3.5,
               maxZoom: 17.5,
+              onPositionChanged: (_, hasGesture) {
+                if (hasGesture && _followUser && mounted) {
+                  setState(() => _followUser = false);
+                }
+              },
               onTap: (_, __) {
                 if (_selectedMountain != null) {
                   setState(() => _highlightedPostId = null);
@@ -826,6 +999,64 @@ class _MapScreenState extends State<MapScreen> {
                     );
                   }).toList(),
                 ),
+              if (_userLatLng != null)
+                CircleLayer(
+                  circles: [
+                    CircleMarker(
+                      point: _userLatLng!,
+                      radius: (_userAccuracy ?? 15).clamp(8.0, 120.0),
+                      useRadiusInMeter: true,
+                      color: const Color(0xFF1E88E5).withOpacity(0.16),
+                      borderColor: const Color(0xFF1E88E5).withOpacity(0.45),
+                      borderStrokeWidth: 1.5,
+                    ),
+                  ],
+                ),
+              if (_userLatLng != null)
+                MarkerLayer(
+                  markers: [
+                    Marker(
+                      point: _userLatLng!,
+                      width: 44,
+                      height: 44,
+                      child: Stack(
+                        alignment: Alignment.center,
+                        children: [
+                          if (_headingDegrees != null)
+                            Transform.rotate(
+                              angle: _headingDegrees! * math.pi / 180,
+                              child: const Align(
+                                alignment: Alignment.topCenter,
+                                child: Icon(
+                                  Icons.navigation_rounded,
+                                  color: Color(0xFF1565C0),
+                                  size: 20,
+                                ),
+                              ),
+                            ),
+                          Container(
+                            width: 16,
+                            height: 16,
+                            decoration: BoxDecoration(
+                              color: const Color(0xFF1E88E5),
+                              shape: BoxShape.circle,
+                              border: Border.all(
+                                color: Colors.white,
+                                width: 2.5,
+                              ),
+                              boxShadow: const [
+                                BoxShadow(
+                                  color: Colors.black38,
+                                  blurRadius: 4,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
             ],
           ),
 
@@ -899,12 +1130,134 @@ class _MapScreenState extends State<MapScreen> {
             ),
           ),
 
+          // Compass & Live GPS telemetry HUD on the left
+          if (_headingDegrees != null || _isTrackingGps)
+            Positioned(
+              left: 12,
+              top: MediaQuery.of(context).padding.top + 115,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (_headingDegrees != null)
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 6,
+                      ),
+                      decoration: BoxDecoration(
+                        color: Colors.white.withOpacity(0.94),
+                        borderRadius: BorderRadius.circular(12),
+                        boxShadow: const [
+                          BoxShadow(color: Colors.black26, blurRadius: 4),
+                        ],
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Transform.rotate(
+                            angle: -_headingDegrees! * math.pi / 180,
+                            child: const Icon(
+                              Icons.explore_rounded,
+                              color: Color(0xFFC62828),
+                              size: 20,
+                            ),
+                          ),
+                          const SizedBox(width: 6),
+                          Text(
+                            '${_headingDegrees!.round().toString().padLeft(3, '0')}° ${_cardinalDirection(_headingDegrees!)}',
+                            style: const TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: Colors.black87,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  if (_isTrackingGps && _userLatLng != null) ...[
+                    const SizedBox(height: 6),
+                    Builder(
+                      builder: (context) {
+                        final nearest = _nearestPost(activeTrailPosts);
+                        return Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 10,
+                            vertical: 6,
+                          ),
+                          decoration: BoxDecoration(
+                            color: const Color(0xFF0D47A1).withOpacity(0.9),
+                            borderRadius: BorderRadius.circular(12),
+                            boxShadow: const [
+                              BoxShadow(color: Colors.black26, blurRadius: 4),
+                            ],
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Text(
+                                '${_userLatLng!.latitude.toStringAsFixed(5)}, ${_userLatLng!.longitude.toStringAsFixed(5)}',
+                                style: const TextStyle(
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.w600,
+                                  color: Colors.white,
+                                ),
+                              ),
+                              Text(
+                                'Elevasi: ${(_userAltitude ?? 0).round()} mdpl • ±${(_userAccuracy ?? 0).round()} m',
+                                style: const TextStyle(
+                                  fontSize: 10,
+                                  color: Colors.white70,
+                                ),
+                              ),
+                              if (nearest != null)
+                                Text(
+                                  'Terdekat (${nearest.post.name}): ${_formatDistance(nearest.meters)}',
+                                  style: const TextStyle(
+                                    fontSize: 10,
+                                    fontWeight: FontWeight.w700,
+                                    color: Color(0xFFFFEB3B),
+                                  ),
+                                ),
+                            ],
+                          ),
+                        );
+                      },
+                    ),
+                  ],
+                ],
+              ),
+            ),
+
           // Floating action controls on the right
           Positioned(
             right: 12,
             top: MediaQuery.of(context).padding.top + 115,
             child: Column(
               children: [
+                FloatingActionButton.small(
+                  heroTag: 'btn-gps',
+                  tooltip: _isTrackingGps
+                      ? (_followUser
+                          ? 'Matikan Live GPS'
+                          : 'Pusatkan ke Lokasi Saya')
+                      : 'Aktifkan Live GPS',
+                  onPressed: _toggleGpsTracking,
+                  backgroundColor: _isTrackingGps
+                      ? const Color(0xFF1E88E5)
+                      : Colors.white,
+                  foregroundColor: _isTrackingGps
+                      ? Colors.white
+                      : const Color(0xFF1B5E20),
+                  child: Icon(
+                    _isTrackingGps
+                        ? (_followUser
+                            ? Icons.gps_fixed_rounded
+                            : Icons.gps_not_fixed_rounded)
+                        : Icons.my_location_rounded,
+                  ),
+                ),
+                const SizedBox(height: 8),
                 FloatingActionButton.small(
                   heroTag: 'btn-layer',
                   tooltip: 'Gaya Peta (${_mapStyle.label})',
