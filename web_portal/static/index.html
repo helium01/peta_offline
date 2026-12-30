@@ -4155,6 +4155,17 @@
             <button type="button" class="btn btn-primary" id="kuisDownloadCertBtn">Unduh Piagam (PNG)</button>
             <button type="button" class="btn btn-outline" id="kuisRetryBtn">Ulangi Kuis (Soal Baru)</button>
           </div>
+
+          <div style="margin:18px auto 0; max-width:680px; text-align:left; background:#fafaf9; border:1px solid var(--border); border-radius:12px; padding:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+              <strong style="font-size:0.88rem; color:var(--navy);">Template Caption &amp; Hashtag FYP (TikTok / Story IG)</strong>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                <button type="button" class="btn btn-accent btn-sm" id="kuisCopyCaptionBtn">Salin Caption FYP</button>
+                <button type="button" class="btn btn-outline btn-sm" id="kuisCopyLinkBtn">Salin Link</button>
+              </div>
+            </div>
+            <textarea id="kuisShareTemplate" rows="6" readonly style="width:100%; box-sizing:border-box; font-size:0.82rem; line-height:1.5; background:#fff; border:1px solid var(--border); border-radius:8px; padding:10px; color:#1e293b;"></textarea>
+          </div>
         </div>
       </div>
       <div class="admin-toast" id="adminToast" role="status" aria-live="polite"></div>
@@ -8157,6 +8168,7 @@
           </div>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             <button class="btn btn-outline btn-sm" type="button" onclick="copyNatureQuote(${liveNatureQuotes.indexOf(q)})">Salin Kata Alam</button>
+            <button class="btn btn-primary btn-sm" type="button" onclick="copyQuoteFypTemplate(${liveNatureQuotes.indexOf(q)})">Salin Caption FYP</button>
             <button class="btn btn-accent btn-sm" type="button" onclick="openQuoteStoryPoster(${liveNatureQuotes.indexOf(q)})">Poster Story</button>
           </div>
         </article>
@@ -8193,6 +8205,19 @@
         alert("Kata alam disalin!");
       } catch (_) {
         alert(text);
+      }
+    };
+
+    window.copyQuoteFypTemplate = async function (idx) {
+      const q = liveNatureQuotes[idx];
+      if (!q) return;
+      const link = `${window.location.origin}/kata-kata-alam`;
+      const text = `"${q.quote}"\n— ${q.author}\n\nCek kata alam & peta jalur gunung offline:\n${link}\n\n#pendakiindonesia #alamindonesia #mountainesia #satuelevasi #jejakpendaki #healingdialam #storyig #fyp #fypシ`;
+      try {
+        await navigator.clipboard.writeText(text);
+        alert("Template caption + link + hashtag FYP disalin!");
+      } catch (_) {
+        prompt("Salin template TikTok / Story IG:", text);
       }
     };
 
@@ -9320,6 +9345,19 @@
       document.getElementById("kuisResultScore").textContent = `${scorePct} / 100`;
       document.getElementById("kuisResultDesc").textContent = `${desc} (${kuisState.scoreCount}/10 benar)`;
       document.getElementById("kuisExecCodeDisplay").textContent = kuisState.execCode;
+      const kuisLink = `${window.location.origin}/kuis-anak-gunung`;
+      const shareTpl = [
+        `Aku baru aja ikut Kuis Anak Gunung di Satu Elevasi!`,
+        `Skor: ${scorePct}/100 • Predikat: ${predikat} (${kuisState.scoreCount}/10 benar)`,
+        `Kode Piagam: ${kuisState.execCode}`,
+        ``,
+        `Berani adu skor? Cek di sini:`,
+        kuisLink,
+        ``,
+        `#kuisanakgunung #pendakiindonesia #satuelevasi #anakgunung #mountainesia #storyig #fyp #fypシ`,
+      ].join("\n");
+      const shareEl = document.getElementById("kuisShareTemplate");
+      if (shareEl) shareEl.value = shareTpl;
       drawPiagamCanvas(scorePct, predikat);
 
       fetch("/api/quiz/attempts", {
@@ -9369,6 +9407,31 @@
         btn.textContent = "Tersalin!";
         setTimeout(() => { btn.textContent = "Salin Kode"; }, 1600);
       } catch {}
+    });
+
+    document.getElementById("kuisCopyCaptionBtn")?.addEventListener("click", async () => {
+      const val = document.getElementById("kuisShareTemplate")?.value || "";
+      if (!val) return;
+      try {
+        await navigator.clipboard.writeText(val);
+        const btn = document.getElementById("kuisCopyCaptionBtn");
+        btn.textContent = "Caption Tersalin!";
+        setTimeout(() => { btn.textContent = "Salin Caption FYP"; }, 1800);
+      } catch {
+        prompt("Salin Caption TikTok / Story IG:", val);
+      }
+    });
+
+    document.getElementById("kuisCopyLinkBtn")?.addEventListener("click", async () => {
+      const link = `${window.location.origin}/kuis-anak-gunung`;
+      try {
+        await navigator.clipboard.writeText(link);
+        const btn = document.getElementById("kuisCopyLinkBtn");
+        btn.textContent = "Link Tersalin!";
+        setTimeout(() => { btn.textContent = "Salin Link"; }, 1800);
+      } catch {
+        prompt("Salin Link Kuis:", link);
+      }
     });
 
     document.getElementById("kuisRetryBtn").addEventListener("click", () => {
