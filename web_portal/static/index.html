@@ -25,6 +25,10 @@
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     crossorigin=""
   />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css"
+  />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -2110,7 +2114,8 @@
         max-width: 100%;
         flex: 1 1 100%;
       }
-      #dirIslandFilter {
+      #dirProvinceFilter,
+      .filter-inner .select2-container {
         flex: 1 1 auto;
       }
       .mobile-bottom-nav {
@@ -2244,6 +2249,51 @@
       font-weight: 700;
       color: var(--navy);
       letter-spacing: 0.01em;
+    }
+    .filter-inner .select2-container--default .select2-selection--single {
+      height: 38px;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      font-size: 0.88rem;
+      background: #fff;
+    }
+    .filter-inner .select2-container--default .select2-selection--single .select2-selection__rendered {
+      color: var(--text);
+      padding-left: 0;
+      line-height: 36px;
+    }
+    .filter-inner .select2-container--default .select2-selection--single .select2-selection__arrow {
+      height: 36px;
+      right: 8px;
+    }
+    .sidebar .select2-container--default .select2-selection--single {
+      height: 38px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      padding: 0 8px;
+      font-size: 0.88rem;
+    }
+    .sidebar .select2-container--default .select2-selection--single .select2-selection__arrow {
+      height: 36px;
+    }
+    .select2-dropdown {
+      border-color: var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      z-index: 1200;
+    }
+    .select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+      background-color: var(--navy);
+    }
+    .select2-search--dropdown .select2-search__field {
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      padding: 6px 8px;
     }
   </style>
 </head>
@@ -2464,14 +2514,8 @@
         <button class="chip-btn" data-status="Buka" type="button">Buka</button>
         <button class="chip-btn" data-status="Tutup" type="button">Tutup</button>
         <button class="chip-btn" data-status="Waspada" type="button">Waspada</button>
-        <select id="dirIslandFilter" style="width:auto; border-radius:9999px;">
-          <option value="Semua">Semua Pulau</option>
-          <option value="Sumatera">Sumatera</option>
-          <option value="Jawa">Jawa</option>
-          <option value="Bali & Nusa Tenggara">Bali &amp; Nusa Tenggara</option>
-          <option value="Kalimantan">Kalimantan</option>
-          <option value="Sulawesi">Sulawesi</option>
-          <option value="Papua & Maluku">Papua &amp; Maluku</option>
+        <select id="dirProvinceFilter" style="width:210px; border-radius:9999px;">
+          <option value="Semua">Semua Provinsi</option>
         </select>
       </div>
     </div>
@@ -2559,14 +2603,8 @@
             id="searchInput"
             placeholder="Cari gunung, jalur, provinsi..."
           />
-          <select id="islandFilter">
-            <option value="Semua">Semua Pulau</option>
-            <option value="Sumatera">Sumatera</option>
-            <option value="Jawa">Jawa</option>
-            <option value="Bali & Nusa Tenggara">Bali &amp; Nusa Tenggara</option>
-            <option value="Kalimantan">Kalimantan</option>
-            <option value="Sulawesi">Sulawesi</option>
-            <option value="Papua & Maluku">Papua &amp; Maluku</option>
+          <select id="provinceFilter" style="width:100%;">
+            <option value="Semua">Semua Provinsi</option>
           </select>
         </div>
         <div class="map-list" id="mapList">Memuat peta pendakian...</div>
@@ -4126,6 +4164,8 @@
     </div>
   </div>
 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script>
     // --- Generator Poster / IG Story Otomatis (1080x1920) ---
@@ -4584,10 +4624,10 @@
 
     const directoryGrid = document.getElementById("directoryGrid");
     const dirSearchInput = document.getElementById("dirSearchInput");
-    const dirIslandFilter = document.getElementById("dirIslandFilter");
+    const dirProvinceFilter = document.getElementById("dirProvinceFilter");
     const mapListEl = document.getElementById("mapList");
     const searchInput = document.getElementById("searchInput");
-    const islandFilter = document.getElementById("islandFilter");
+    const provinceFilter = document.getElementById("provinceFilter");
     const uploadModal = document.getElementById("uploadModal");
     const postsContainer = document.getElementById("postsContainer");
 
@@ -4803,13 +4843,13 @@
     function renderDirectory(resetPage = false) {
       if (resetPage) dirCurrentPage = 1;
       const q = dirSearchInput.value.trim().toLowerCase();
-      const island = dirIslandFilter.value;
+      const prov = dirProvinceFilter.value || "Semua";
       const filtered = allMaps.filter((m) => {
         const matchStatus = dirStatusFilter === "Semua" || (m.trail_status || "Buka") === dirStatusFilter;
-        const matchIsland = island === "Semua" || m.island === island;
+        const matchProv = prov === "Semua" || (m.province || "").toLowerCase().includes(prov.toLowerCase());
         const bc = (m.posts || [])[0]?.name || "";
         const matchQ = !q || m.mountain_name.toLowerCase().includes(q) || m.trail_name.toLowerCase().includes(q) || m.province.toLowerCase().includes(q) || bc.toLowerCase().includes(q);
-        return matchStatus && matchIsland && matchQ;
+        return matchStatus && matchProv && matchQ;
       });
 
       if (!filtered.length) {
@@ -5119,7 +5159,55 @@
     };
 
     dirSearchInput.addEventListener("input", () => renderDirectory(true));
-    dirIslandFilter.addEventListener("change", () => renderDirectory(true));
+    function formatProvinceTitle(raw) {
+      return String(raw || "")
+        .trim()
+        .toLowerCase()
+        .split(/\s+/)
+        .map((w) => (w === "dki" || w === "di" ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+        .join(" ");
+    }
+
+    function initProvinceSelect2() {
+      if (window.jQuery && window.jQuery.fn?.select2) {
+        const $dir = window.jQuery("#dirProvinceFilter");
+        const $map = window.jQuery("#provinceFilter");
+        const s2Opts = {
+          placeholder: "Cari provinsi...",
+          language: { noResults: () => "Provinsi tidak ditemukan" },
+        };
+        if ($dir.hasClass("select2-hidden-accessible")) $dir.select2("destroy");
+        if ($map.hasClass("select2-hidden-accessible")) $map.select2("destroy");
+        $dir.select2({ ...s2Opts, width: "210px" }).off("change.prov").on("change.prov", () => renderDirectory(true));
+        $map.select2({ ...s2Opts, width: "100%" }).off("change.prov").on("change.prov", fetchMaps);
+      }
+    }
+
+    async function loadIndonesiaProvinces() {
+      let names = [];
+      try {
+        const res = await fetch("https://www.emsifa.com/api-wilayah-indonesia/api/provinces.json");
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data)) {
+            names = data.map((p) => formatProvinceTitle(p.name)).filter(Boolean);
+          }
+        }
+      } catch {}
+      if (!names.length && Array.isArray(allMaps) && allMaps.length) {
+        names = Array.from(new Set(allMaps.map((m) => (m.province || "").trim()).filter(Boolean)));
+      }
+      names.sort((a, b) => a.localeCompare(b, "id"));
+      const optionsHtml = ['<option value="Semua">Semua Provinsi</option>']
+        .concat(names.map((n) => `<option value="${escapeHtml(n)}">${escapeHtml(n)}</option>`))
+        .join("");
+      if (dirProvinceFilter) dirProvinceFilter.innerHTML = optionsHtml;
+      if (provinceFilter) provinceFilter.innerHTML = optionsHtml;
+      initProvinceSelect2();
+    }
+
+    dirProvinceFilter.addEventListener("change", () => renderDirectory(true));
+    loadIndonesiaProvinces();
 
     // --- Map & Upload Logic ---
     function addPostRow(data = {}) {
@@ -5260,8 +5348,8 @@
 
     async function fetchMaps() {
       const q = encodeURIComponent(searchInput.value.trim());
-      const island = encodeURIComponent(islandFilter.value);
-      const res = await fetch(`/api/maps?q=${q}&island=${island}`);
+      const province = encodeURIComponent(provinceFilter.value || "Semua");
+      const res = await fetch(`/api/maps?q=${q}&province=${province}`);
       const data = await res.json();
       allMaps = data.maps || [];
       renderHeroStats();
@@ -5271,7 +5359,7 @@
     }
 
     searchInput.addEventListener("input", fetchMaps);
-    islandFilter.addEventListener("change", fetchMaps);
+    provinceFilter.addEventListener("change", fetchMaps);
 
     // Import GPX / GeoJSON / JSON
     document.getElementById("importFile").addEventListener("change", async (e) => {

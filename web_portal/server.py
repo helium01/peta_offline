@@ -2178,6 +2178,7 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
         if path == "/api/maps":
             q = (query.get("q", [""])[0]).strip().lower()
             island = (query.get("island", ["Semua"])[0]).strip()
+            province = (query.get("province", ["Semua"])[0]).strip()
             include_pending = query.get("include_pending", ["0"])[0] == "1"
             is_admin = is_valid_admin_token(self.headers.get("Authorization", ""))
             with open_db(self.db_path) as conn:
@@ -2193,6 +2194,9 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
             maps = [_row_to_dict(r) for r in rows]
             if island and island != "Semua":
                 maps = [m for m in maps if m["island"] == island]
+            if province and province != "Semua":
+                p_low = province.lower()
+                maps = [m for m in maps if p_low in m["province"].lower()]
             if q:
                 maps = [
                     m
