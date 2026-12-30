@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import base64
 import csv
+import gzip
 import tempfile
 import hmac
 import html
@@ -1656,6 +1657,28 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
         if not getattr(self, "_head_only", False):
             self.wfile.write(data)
 
+    def _send_compressed(
+        self,
+        status: int,
+        content_type: str,
+        raw_bytes: bytes,
+        cache_control: str = "",
+    ) -> None:
+        accept_enc = (self.headers.get("Accept-Encoding") or "").lower()
+        use_gzip = "gzip" in accept_enc and len(raw_bytes) > 1024
+        body = gzip.compress(raw_bytes, compresslevel=6) if use_gzip else raw_bytes
+        self.send_response(status)
+        self._send_cors_headers()
+        self.send_header("Content-Type", content_type)
+        if cache_control:
+            self.send_header("Cache-Control", cache_control)
+        if use_gzip:
+            self.send_header("Content-Encoding", "gzip")
+            self.send_header("Vary", "Accept-Encoding")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self._write_body(body)
+
     def _send_json(self, status: int, data: Any) -> None:
         def _json_default(obj: Any) -> Any:
             if hasattr(obj, "as_tuple"):  # decimal.Decimal dari MySQL SUM()
@@ -1696,6 +1719,9 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
         )
         canonical = f"{base}/"
         og_type = "website"
+        og_image = f"{base}/static/images/logo.jpeg"
+        robots_content = "noindex, nofollow" if path == "/admin" else "index, follow"
+        ssr_html = ""
         json_ld: dict[str, Any] = {
             "@context": "https://schema.org",
             "@graph": [
@@ -1794,6 +1820,19 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                         "@context": "https://schema.org",
                         "@graph": [attraction_node, faq_schema, breadcrumb],
                     }
+                    pos_items = "".join(
+                        f"<li>{html.escape(str(p.get('name', '')))} ({int(p.get('elevationMdpl') or 0)} mdpl)</li>"
+                        for p in posts[:20]
+                    )
+                    ssr_html = (
+                        f'<article id="ssrPrerender" style="max-width:900px;margin:20px auto;padding:0 20px;">'
+                        f"<h1>{html.escape(m['mountain_name'])} — {html.escape(m['trail_name'])}</h1>"
+                        f"<p>Status: {html.escape(m['trail_status'])} | Ketinggian: {m['elevation_mdpl']} mdpl | "
+                        f"{html.escape(m['province'])}, {html.escape(m['island'])} | SIMAKSI: {html.escape(m['simaksi_info'])}</p>"
+                        f"<p>{html.escape(m['description'])}</p>"
+                        f"{'<ul>' + pos_items + '</ul>' if pos_items else ''}"
+                        f"</article>"
+                    )
             elif path.startswith("/artikel/"):
                 bid = urllib.parse.unquote(path[len("/artikel/"):]).strip("/")
                 row = conn.execute(
@@ -1805,19 +1844,67 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                     desc = b["summary"][:160]
                     canonical = f"{base}/artikel/{urllib.parse.quote(b['id'])}"
                     og_type = "article"
+                    img_url = str(b.get("image_url") or "").strip()
+                    if img_url:
+                        og_image = img_url if img_url.startswith("http") else f"{base}{img_url if img_url.startswith('/') else '/' + img_url}"
                     json_ld = {
                         "@context": "https://schema.org",
                         "@type": "Article",
                         "headline": b["title"],
                         "description": desc,
+                        "image": og_image,
                         "articleSection": b["category"],
                         "author": {"@type": "Person", "name": b["author"]},
                         "datePublished": b["created_at"],
                         "dateModified": b["updated_at"],
                         "mainEntityOfPage": canonical,
                     }
-            elif path in {"/tentang", "/privasi", "/kontak", "/disclaimer", "/kuis-anak-gunung"}:
+                    clean_body = re.sub(r"<[^>]+>", " ", str(b.get("content") or ""))
+                    ssr_html = (
+                        f'<article id="ssrPrerender" style="max-width:900px;margin:20px auto;padding:0 20px;">'
+                        f"<h1>{html.escape(b['title'])}</h1>"
+                        f"<p>{html.escape(b['category'])} • {html.escape(b['mountain_name'])} • Oleh {html.escape(b['author'])}</p>"
+                        f"<p><strong>{html.escape(b['summary'])}</strong></p>"
+                        f"<p>{html.escape(clean_body[:1500])}</p>"
+                        f"</article>"
+                    )
+            elif path.startswith("/survival/"):
+                sid = urllib.parse.unquote(path[len("/survival/"):]).strip("/")
+                row = conn.execute(
+                    "SELECT * FROM survival_guides WHERE id = ? AND is_active = 1", (sid,)
+                ).fetchone()
+                if row:
+                    sv = _survival_row_to_dict(row)
+                    title = f"{sv['title']} — Panduan Survival Satu Elevasi"
+                    desc = sv["summary"][:160]
+                    canonical = f"{base}/survival/{urllib.parse.quote(sv['id'])}"
+                    og_type = "article"
+                    steps_li = "".join(f"<li>{html.escape(str(s))}</li>" for s in sv.get("steps", []))
+                    ssr_html = (
+                        f'<article id="ssrPrerender" style="max-width:900px;margin:20px auto;padding:0 20px;">'
+                        f"<h1>{html.escape(sv['title'])}</h1>"
+                        f"<p>{html.escape(sv['summary'])}</p>"
+                        f"<ol>{steps_li}</ol>"
+                        f"</article>"
+                    )
+            elif path in {"/artikel", "/survival", "/kata-alam", "/toko", "/tentang", "/privasi", "/kontak", "/disclaimer", "/kuis-anak-gunung"}:
                 legal_meta = {
+                    "/artikel": (
+                        "Artikel & Info Gunung Indonesia — Satu Elevasi",
+                        "Kumpulan artikel pendakian, info basecamp, tips survival, dan panduan jalur gunung Indonesia.",
+                    ),
+                    "/survival": (
+                        "Panduan Survival & Keselamatan Gunung — Satu Elevasi",
+                        "Prosedur darurat metode S.T.O.P, penanganan hipotermia, bivak darurat, dan teknik pendakian aman.",
+                    ),
+                    "/kata-alam": (
+                        "Kata-Kata Alam & Filosofi Pendakian — Satu Elevasi",
+                        "Kumpulan kutipan alam inspiratif untuk pendaki Indonesia, siap disalin atau dijadikan poster IG Story.",
+                    ),
+                    "/toko": (
+                        "Toko & Rekomendasi Gear Pendakian — Satu Elevasi",
+                        "Rekomendasi perlengkapan gunung pilihan: carrier, tenda dome, jaket waterproof, kompor, dan headlamp.",
+                    ),
                     "/tentang": (
                         "Tentang Kami — Satu Elevasi",
                         "Tentang Satu Elevasi: direktori jalur pendakian gunung Indonesia, koordinat basecamp, info SIMAKSI, peta GPX offline, dan panduan keselamatan.",
@@ -1886,26 +1973,34 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
             f"<!-- SEO_META_START -->\n"
             f"  <title>{e_title}</title>\n"
             f'  <meta name="description" content="{e_desc}" />\n'
-            f'  <meta name="robots" content="index, follow" />\n'
+            f'  <meta name="robots" content="{robots_content}" />\n'
             f'  <link rel="canonical" href="{e_canon}" />\n'
             f'  <meta property="og:type" content="{og_type}" />\n'
             f'  <meta property="og:site_name" content="Satu Elevasi" />\n'
             f'  <meta property="og:title" content="{e_title}" />\n'
             f'  <meta property="og:description" content="{e_desc}" />\n'
             f'  <meta property="og:url" content="{e_canon}" />\n'
-            f'  <meta property="og:image" content="{html.escape(base, quote=True)}/static/images/logo.jpeg" />\n'
+            f'  <meta property="og:image" content="{html.escape(og_image, quote=True)}" />\n'
             f'  <meta property="og:locale" content="id_ID" />\n'
             f'  <meta name="twitter:card" content="summary_large_image" />\n'
             f'  <meta name="twitter:title" content="{e_title}" />\n'
             f'  <meta name="twitter:description" content="{e_desc}" />\n'
+            f'  <meta name="twitter:image" content="{html.escape(og_image, quote=True)}" />\n'
             f'  <script type="application/ld+json" id="seoJsonLd">{ld_json}</script>'
             f"{adsense_head}\n"
             f"  <!-- SEO_META_END -->"
         )
-        return re.sub(
+        out = re.sub(
             r"<!-- SEO_META_START -->.*?<!-- SEO_META_END -->",
             lambda _: seo_block,
             html_text,
+            count=1,
+            flags=re.DOTALL,
+        )
+        return re.sub(
+            r"<!-- SSR_BODY_START -->.*?<!-- SSR_BODY_END -->",
+            lambda _: f"<!-- SSR_BODY_START -->{ssr_html}<!-- SSR_BODY_END -->",
+            out,
             count=1,
             flags=re.DOTALL,
         )
@@ -1982,21 +2077,29 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
             base = self._base_url()
             urls: list[tuple[str, str, str]] = [
                 (f"{base}/", "", "1.0"),
+                (f"{base}/artikel", "", "0.8"),
+                (f"{base}/survival", "", "0.8"),
+                (f"{base}/kata-alam", "", "0.7"),
+                (f"{base}/toko", "", "0.7"),
+                (f"{base}/kuis-anak-gunung", "", "0.7"),
                 (f"{base}/tentang", "", "0.5"),
                 (f"{base}/privasi", "", "0.5"),
                 (f"{base}/kontak", "", "0.5"),
                 (f"{base}/disclaimer", "", "0.5"),
-                (f"{base}/kuis-anak-gunung", "", "0.7"),
             ]
             with open_db(self.db_path) as conn:
                 for (mid, updated) in conn.execute(
-                    "SELECT id, created_at FROM hiking_maps ORDER BY created_at DESC"
+                    "SELECT id, created_at FROM hiking_maps WHERE is_approved = 1 ORDER BY created_at DESC"
                 ).fetchall():
                     urls.append((f"{base}/gunung/{urllib.parse.quote(mid)}", str(updated or "")[:10], "0.8"))
                 for (bid, updated) in conn.execute(
                     "SELECT id, updated_at FROM blog_posts WHERE is_published = 1 ORDER BY updated_at DESC"
                 ).fetchall():
                     urls.append((f"{base}/artikel/{urllib.parse.quote(bid)}", str(updated or "")[:10], "0.7"))
+                for (sid, updated) in conn.execute(
+                    "SELECT id, updated_at FROM survival_guides WHERE is_active = 1 ORDER BY updated_at DESC"
+                ).fetchall():
+                    urls.append((f"{base}/survival/{urllib.parse.quote(sid)}", str(updated or "")[:10], "0.7"))
             xml_items = []
             for loc, lastmod, prio in urls:
                 lm_tag = f"<lastmod>{html.escape(lastmod)}</lastmod>" if lastmod else ""
@@ -2007,25 +2110,22 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                 + "\n".join(xml_items)
                 + "\n</urlset>\n"
             ).encode("utf-8")
-            self.send_response(HTTPStatus.OK)
-            self.send_header("Content-Type", "application/xml; charset=utf-8")
-            self.send_header("Content-Length", str(len(xml_body)))
-            self.end_headers()
-            self._write_body(xml_body)
+            self._send_compressed(HTTPStatus.OK, "application/xml; charset=utf-8", xml_body)
             return
 
-        if path in {"/", "/index.html", "/admin", "/tentang", "/privasi", "/kontak", "/disclaimer", "/kuis-anak-gunung"} or path.startswith("/gunung/") or path.startswith("/artikel/"):
+        if (
+            path in {"/", "/index.html", "/admin", "/artikel", "/survival", "/kata-alam", "/toko", "/tentang", "/privasi", "/kontak", "/disclaimer", "/kuis-anak-gunung"}
+            or path.startswith("/gunung/")
+            or path.startswith("/artikel/")
+            or path.startswith("/survival/")
+        ):
             index_file = STATIC_DIR / "index.html"
             if not index_file.exists():
                 self._send_json(HTTPStatus.NOT_FOUND, {"error": "index.html not found"})
                 return
             html_text = index_file.read_text(encoding="utf-8")
             content = self._inject_seo_meta(html_text, path).encode("utf-8")
-            self.send_response(HTTPStatus.OK)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.send_header("Content-Length", str(len(content)))
-            self.end_headers()
-            self._write_body(content)
+            self._send_compressed(HTTPStatus.OK, "text/html; charset=utf-8", content)
             return
 
         if path.startswith("/uploads/"):
@@ -2044,11 +2144,7 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                 ".gif": "image/gif",
             }.get(suffix, "application/octet-stream")
             content = target.read_bytes()
-            self.send_response(HTTPStatus.OK)
-            self.send_header("Content-Type", ctype)
-            self.send_header("Content-Length", str(len(content)))
-            self.end_headers()
-            self._write_body(content)
+            self._send_compressed(HTTPStatus.OK, ctype, content, cache_control="public, max-age=604800")
             return
 
         if path.startswith("/static/"):
@@ -2072,11 +2168,7 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                 ".json": "application/json; charset=utf-8",
             }.get(suffix, "application/octet-stream")
             content = target.read_bytes()
-            self.send_response(HTTPStatus.OK)
-            self.send_header("Content-Type", ctype)
-            self.send_header("Content-Length", str(len(content)))
-            self.end_headers()
-            self._write_body(content)
+            self._send_compressed(HTTPStatus.OK, ctype, content, cache_control="public, max-age=604800")
             return
 
         if path == "/api/health":
