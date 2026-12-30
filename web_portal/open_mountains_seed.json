@@ -1,0 +1,4655 @@
+[
+  {
+    "id": "puncak-mandala",
+    "mountain_name": "Puncak Mandala",
+    "province": "Jayawijaya",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 4760,
+    "latitude": -4.70861,
+    "longitude": 140.28917,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Puncak Mandala (4760 mdpl) di Jayawijaya, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "puncak-mandala-bc",
+        "name": "Basecamp Puncak Mandala",
+        "elevationMdpl": 3360,
+        "latitude": -4.73361,
+        "longitude": 140.26917,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "puncak-mandala-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 4060,
+        "latitude": -4.72111,
+        "longitude": 140.27917,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "puncak-mandala-summit",
+        "name": "Puncak Puncak Mandala",
+        "elevationMdpl": 4760,
+        "latitude": -4.70861,
+        "longitude": 140.28917,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Puncak Mandala (4760 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "puncak-trikora",
+    "mountain_name": "Puncak Trikora",
+    "province": "Jayawijaya",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 4751,
+    "latitude": -4.35,
+    "longitude": 138.65,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Puncak Trikora (4751 mdpl) di Jayawijaya, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "puncak-trikora-bc",
+        "name": "Basecamp Puncak Trikora",
+        "elevationMdpl": 3351,
+        "latitude": -4.375,
+        "longitude": 138.63,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "puncak-trikora-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 4051,
+        "latitude": -4.3625,
+        "longitude": 138.64,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "puncak-trikora-summit",
+        "name": "Puncak Puncak Trikora",
+        "elevationMdpl": 4751,
+        "latitude": -4.35,
+        "longitude": 138.65,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Puncak Trikora (4751 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-sumbing-jambi",
+    "mountain_name": "Gunung Sumbing Jambi",
+    "province": "Jambi",
+    "island": "Sumatera",
+    "elevation_mdpl": 3371,
+    "latitude": -2.4099,
+    "longitude": 101.7247,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Sumbing Jambi (3371 mdpl) di Jambi, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-sumbing-jambi-bc",
+        "name": "Basecamp Gunung Sumbing Jambi",
+        "elevationMdpl": 1971,
+        "latitude": -2.4349,
+        "longitude": 101.7047,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-sumbing-jambi-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2671,
+        "latitude": -2.4224,
+        "longitude": 101.7147,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-sumbing-jambi-summit",
+        "name": "Puncak Sumbing Jambi",
+        "elevationMdpl": 3371,
+        "latitude": -2.4099,
+        "longitude": 101.7247,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Sumbing Jambi (3371 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-sumbing-jawa-tengah",
+    "mountain_name": "Gunung Sumbing Jawa Tengah",
+    "province": "Temanggung",
+    "island": "Jawa",
+    "elevation_mdpl": 3371,
+    "latitude": -7.385,
+    "longitude": 110.0725,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Sumbing Jawa Tengah (3371 mdpl) di Temanggung, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-sumbing-jawa-tengah-bc",
+        "name": "Basecamp Gunung Sumbing Jawa Tengah",
+        "elevationMdpl": 1971,
+        "latitude": -7.35005,
+        "longitude": 110.09308,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-sumbing-jawa-tengah-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2671,
+        "latitude": -7.36624,
+        "longitude": 110.06333,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-sumbing-jawa-tengah-summit",
+        "name": "Puncak Sumbing Jawa Tengah",
+        "elevationMdpl": 3371,
+        "latitude": -7.385,
+        "longitude": 110.0725,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Sumbing Jawa Tengah (3371 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-arjuno",
+    "mountain_name": "Gunung Arjuno",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 3339,
+    "latitude": -7.765,
+    "longitude": 112.58972,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Arjuno (3339 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-arjuno-bc",
+        "name": "Basecamp Gunung Arjuno",
+        "elevationMdpl": 1939,
+        "latitude": -7.7803,
+        "longitude": 112.55191,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-arjuno-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2639,
+        "latitude": -7.74581,
+        "longitude": 112.57931,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-arjuno-summit",
+        "name": "Puncak Arjuno",
+        "elevationMdpl": 3339,
+        "latitude": -7.765,
+        "longitude": 112.58972,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Arjuno (3339 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-raung",
+    "mountain_name": "Gunung Raung",
+    "province": "Bondowoso",
+    "island": "Jawa",
+    "elevation_mdpl": 3260,
+    "latitude": -8.125,
+    "longitude": 114.04167,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Raung (3260 mdpl) di Bondowoso, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-raung-bc",
+        "name": "Basecamp Gunung Raung",
+        "elevationMdpl": 1860,
+        "latitude": -8.16293,
+        "longitude": 114.0275,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-raung-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2560,
+        "latitude": -8.13641,
+        "longitude": 114.05154,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-raung-summit",
+        "name": "Puncak Raung",
+        "elevationMdpl": 3260,
+        "latitude": -8.125,
+        "longitude": 114.04167,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Raung (3260 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-dempo",
+    "mountain_name": "Gunung Dempo",
+    "province": "Sumatera Selatan",
+    "island": "Sumatera",
+    "elevation_mdpl": 3173,
+    "latitude": -4.03,
+    "longitude": 103.13,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Dempo (3173 mdpl) di Sumatera Selatan, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-dempo-bc",
+        "name": "Basecamp Gunung Dempo",
+        "elevationMdpl": 1773,
+        "latitude": -4.0482,
+        "longitude": 103.16623,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-dempo-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2473,
+        "latitude": -4.02606,
+        "longitude": 103.16092,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-dempo-summit",
+        "name": "Puncak Dempo",
+        "elevationMdpl": 3173,
+        "latitude": -4.03,
+        "longitude": 103.13,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Dempo (3173 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-welirang",
+    "mountain_name": "Gunung Welirang",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 3156,
+    "latitude": -7.7325,
+    "longitude": 112.57472,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Welirang (3156 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-welirang-bc",
+        "name": "Basecamp Gunung Welirang",
+        "elevationMdpl": 1756,
+        "latitude": -7.69381,
+        "longitude": 112.56276,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-welirang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2456,
+        "latitude": -7.70931,
+        "longitude": 112.55744,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-welirang-summit",
+        "name": "Puncak Welirang",
+        "elevationMdpl": 3156,
+        "latitude": -7.7325,
+        "longitude": 112.57472,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Welirang (3156 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-sindara",
+    "mountain_name": "Gunung Sindara",
+    "province": "Temanggung",
+    "island": "Jawa",
+    "elevation_mdpl": 3136,
+    "latitude": -7.30111,
+    "longitude": 109.99667,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Sindara (3136 mdpl) di Temanggung, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-sindara-bc",
+        "name": "Basecamp Gunung Sindara",
+        "elevationMdpl": 1736,
+        "latitude": -7.27769,
+        "longitude": 110.02994,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-sindara-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2436,
+        "latitude": -7.27553,
+        "longitude": 110.00262,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-sindara-summit",
+        "name": "Puncak Sindara",
+        "elevationMdpl": 3136,
+        "latitude": -7.30111,
+        "longitude": 109.99667,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Sindara (3136 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-leuser",
+    "mountain_name": "Gunung Leuser",
+    "province": "Aceh",
+    "island": "Sumatera",
+    "elevation_mdpl": 3119,
+    "latitude": 3.7975,
+    "longitude": 97.21917,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Leuser (3119 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-leuser-bc",
+        "name": "Basecamp Gunung Leuser",
+        "elevationMdpl": 1719,
+        "latitude": 3.81689,
+        "longitude": 97.18361,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-leuser-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2419,
+        "latitude": 3.79243,
+        "longitude": 97.19806,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-leuser-summit",
+        "name": "Puncak Leuser",
+        "elevationMdpl": 3119,
+        "latitude": 3.7975,
+        "longitude": 97.21917,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Leuser (3119 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-iyang-argapura",
+    "mountain_name": "Gunung Iyang-Argapura",
+    "province": "Indonesia",
+    "island": "Jawa",
+    "elevation_mdpl": 3088,
+    "latitude": -7.97,
+    "longitude": 113.57,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Iyang-Argapura (3088 mdpl) di Indonesia, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-iyang-argapura-bc",
+        "name": "Basecamp Gunung Iyang-Argapura",
+        "elevationMdpl": 1688,
+        "latitude": -7.97833,
+        "longitude": 113.53011,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-iyang-argapura-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2388,
+        "latitude": -7.9696,
+        "longitude": 113.58218,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-iyang-argapura-summit",
+        "name": "Puncak Iyang-Argapura",
+        "elevationMdpl": 3088,
+        "latitude": -7.97,
+        "longitude": 113.57,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Iyang-Argapura (3088 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-argapura",
+    "mountain_name": "Gunung Argapura",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 3088,
+    "latitude": -7.9645,
+    "longitude": 113.5665,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Argapura (3088 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-argapura-bc",
+        "name": "Basecamp Gunung Argapura",
+        "elevationMdpl": 1688,
+        "latitude": -7.97564,
+        "longitude": 113.60579,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-argapura-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2388,
+        "latitude": -7.95974,
+        "longitude": 113.58173,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-argapura-summit",
+        "name": "Puncak Argapura",
+        "elevationMdpl": 3088,
+        "latitude": -7.9645,
+        "longitude": 113.5665,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Argapura (3088 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-ceremai",
+    "mountain_name": "Gunung Ceremai",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 3078,
+    "latitude": -6.89194,
+    "longitude": 108.4,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Ceremai (3078 mdpl) di Jawa Barat, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-ceremai-bc",
+        "name": "Basecamp Gunung Ceremai",
+        "elevationMdpl": 1678,
+        "latitude": -6.88278,
+        "longitude": 108.4397,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-ceremai-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2378,
+        "latitude": -6.90783,
+        "longitude": 108.39773,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-ceremai-summit",
+        "name": "Puncak Ceremai",
+        "elevationMdpl": 3078,
+        "latitude": -6.89194,
+        "longitude": 108.4,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Ceremai (3078 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-fuyul-sojol",
+    "mountain_name": "Gunung Fuyul Sojol",
+    "province": "Sulawesi",
+    "island": "Sulawesi",
+    "elevation_mdpl": 3030,
+    "latitude": 0.5783,
+    "longitude": 120.2044,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Fuyul Sojol (3030 mdpl) di Sulawesi, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-fuyul-sojol-bc",
+        "name": "Basecamp Gunung Fuyul Sojol",
+        "elevationMdpl": 1630,
+        "latitude": 0.5533,
+        "longitude": 120.1844,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-fuyul-sojol-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2330,
+        "latitude": 0.5658,
+        "longitude": 120.1944,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-fuyul-sojol-summit",
+        "name": "Puncak Fuyul Sojol",
+        "elevationMdpl": 3030,
+        "latitude": 0.5783,
+        "longitude": 120.2044,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Fuyul Sojol (3030 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-binaia",
+    "mountain_name": "Gunung Binaia",
+    "province": "Maluku",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 3027,
+    "latitude": -3.17333,
+    "longitude": 129.455,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Binaia (3027 mdpl) di Maluku, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-binaia-bc",
+        "name": "Basecamp Gunung Binaia",
+        "elevationMdpl": 1627,
+        "latitude": -3.14062,
+        "longitude": 129.47884,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-binaia-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2327,
+        "latitude": -3.16098,
+        "longitude": 129.47291,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-binaia-summit",
+        "name": "Puncak Binaia",
+        "elevationMdpl": 3027,
+        "latitude": -3.17333,
+        "longitude": 129.455,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Binaia (3027 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-pangrango",
+    "mountain_name": "Gunung Pangrango",
+    "province": "Bogor",
+    "island": "Jawa",
+    "elevation_mdpl": 3019,
+    "latitude": -6.76667,
+    "longitude": 106.95,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Pangrango (3019 mdpl) di Bogor, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-pangrango-bc",
+        "name": "Basecamp Gunung Pangrango",
+        "elevationMdpl": 1619,
+        "latitude": -6.72631,
+        "longitude": 106.94699,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-pangrango-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2319,
+        "latitude": -6.77788,
+        "longitude": 106.97461,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-pangrango-summit",
+        "name": "Puncak Pangrango",
+        "elevationMdpl": 3019,
+        "latitude": -6.76667,
+        "longitude": 106.95,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Pangrango (3019 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-buyu-balease",
+    "mountain_name": "Gunung Buyu Balease",
+    "province": "Sulawesi",
+    "island": "Sulawesi",
+    "elevation_mdpl": 3016,
+    "latitude": -2.40689,
+    "longitude": 120.54211,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Buyu Balease (3016 mdpl) di Sulawesi, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-buyu-balease-bc",
+        "name": "Basecamp Gunung Buyu Balease",
+        "elevationMdpl": 1616,
+        "latitude": -2.43189,
+        "longitude": 120.52211,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-buyu-balease-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2316,
+        "latitude": -2.41939,
+        "longitude": 120.53211,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-buyu-balease-summit",
+        "name": "Puncak Buyu Balease",
+        "elevationMdpl": 3016,
+        "latitude": -2.40689,
+        "longitude": 120.54211,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Buyu Balease (3016 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-bandahara",
+    "mountain_name": "Gunung Bandahara",
+    "province": "Aceh",
+    "island": "Sumatera",
+    "elevation_mdpl": 3012,
+    "latitude": 3.74945,
+    "longitude": 97.78261,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Bandahara (3012 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-bandahara-bc",
+        "name": "Basecamp Gunung Bandahara",
+        "elevationMdpl": 1612,
+        "latitude": 3.72445,
+        "longitude": 97.76261,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-bandahara-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2312,
+        "latitude": 3.73695,
+        "longitude": 97.77261,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-bandahara-summit",
+        "name": "Puncak Bandahara",
+        "elevationMdpl": 3012,
+        "latitude": 3.74945,
+        "longitude": 97.78261,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Bandahara (3012 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-kwoka",
+    "mountain_name": "Gunung Kwoka",
+    "province": "Tambrauw",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 3000,
+    "latitude": -0.51667,
+    "longitude": 132.45,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Kwoka (3000 mdpl) di Tambrauw, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-kwoka-bc",
+        "name": "Basecamp Gunung Kwoka",
+        "elevationMdpl": 1600,
+        "latitude": -0.49959,
+        "longitude": 132.48666,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-kwoka-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2300,
+        "latitude": -0.49292,
+        "longitude": 132.45876,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-kwoka-summit",
+        "name": "Puncak Kwoka",
+        "elevationMdpl": 3000,
+        "latitude": -0.51667,
+        "longitude": 132.45,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Kwoka (3000 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-merapi",
+    "mountain_name": "Gunung Merapi",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 2968,
+    "latitude": -7.54139,
+    "longitude": 110.44611,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Merapi (2968 mdpl) di Jawa Tengah, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-merapi-bc",
+        "name": "Basecamp Gunung Merapi",
+        "elevationMdpl": 1568,
+        "latitude": -7.58094,
+        "longitude": 110.43752,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-merapi-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2268,
+        "latitude": -7.5115,
+        "longitude": 110.44827,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-merapi-summit",
+        "name": "Puncak Merapi",
+        "elevationMdpl": 2968,
+        "latitude": -7.54139,
+        "longitude": 110.44611,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Merapi (2968 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-arfak",
+    "mountain_name": "Gunung Arfak",
+    "province": "Papua Barat",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 2955,
+    "latitude": -1.15639,
+    "longitude": 133.97972,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Arfak (2955 mdpl) di Papua Barat, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-arfak-bc",
+        "name": "Basecamp Gunung Arfak",
+        "elevationMdpl": 1555,
+        "latitude": -1.18139,
+        "longitude": 133.95972,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-arfak-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2255,
+        "latitude": -1.16889,
+        "longitude": 133.96972,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-arfak-summit",
+        "name": "Puncak Arfak",
+        "elevationMdpl": 2955,
+        "latitude": -1.15639,
+        "longitude": 133.97972,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Arfak (2955 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-talamau",
+    "mountain_name": "Gunung Talamau",
+    "province": "Sumatera Barat",
+    "island": "Sumatera",
+    "elevation_mdpl": 2919,
+    "latitude": 0.07917,
+    "longitude": 99.98333,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Talamau (2919 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-talamau-bc",
+        "name": "Basecamp Gunung Talamau",
+        "elevationMdpl": 1519,
+        "latitude": 0.05417,
+        "longitude": 99.96333,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-talamau-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2219,
+        "latitude": 0.06667,
+        "longitude": 99.97333,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-talamau-summit",
+        "name": "Puncak Talamau",
+        "elevationMdpl": 2919,
+        "latitude": 0.07917,
+        "longitude": 99.98333,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Talamau (2919 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-marapi",
+    "mountain_name": "Gunung Marapi",
+    "province": "Agam",
+    "island": "Sumatera",
+    "elevation_mdpl": 2891,
+    "latitude": -0.38056,
+    "longitude": 100.47333,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Marapi (2891 mdpl) di Agam, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-marapi-bc",
+        "name": "Basecamp Gunung Marapi",
+        "elevationMdpl": 1491,
+        "latitude": -0.39143,
+        "longitude": 100.43503,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-marapi-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2191,
+        "latitude": -0.39018,
+        "longitude": 100.45123,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-marapi-summit",
+        "name": "Puncak Marapi",
+        "elevationMdpl": 2891,
+        "latitude": -0.38056,
+        "longitude": 100.47333,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Marapi (2891 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-geureudong",
+    "mountain_name": "Gunung Geureudong",
+    "province": "Aceh",
+    "island": "Sumatera",
+    "elevation_mdpl": 2885,
+    "latitude": 4.81306,
+    "longitude": 96.81667,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Geureudong (2885 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-geureudong-bc",
+        "name": "Basecamp Gunung Geureudong",
+        "elevationMdpl": 1485,
+        "latitude": 4.84042,
+        "longitude": 96.7868,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-geureudong-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2185,
+        "latitude": 4.82084,
+        "longitude": 96.77878,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-geureudong-summit",
+        "name": "Puncak Geureudong",
+        "elevationMdpl": 2885,
+        "latitude": 4.81306,
+        "longitude": 96.81667,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Geureudong (2885 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-singgalang",
+    "mountain_name": "Gunung Singgalang",
+    "province": "Sumatera Barat",
+    "island": "Sumatera",
+    "elevation_mdpl": 2877,
+    "latitude": -0.39139,
+    "longitude": 100.33111,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Singgalang (2877 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-singgalang-bc",
+        "name": "Basecamp Gunung Singgalang",
+        "elevationMdpl": 1477,
+        "latitude": -0.40693,
+        "longitude": 100.36845,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-singgalang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2177,
+        "latitude": -0.3931,
+        "longitude": 100.35521,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-singgalang-summit",
+        "name": "Puncak Singgalang",
+        "elevationMdpl": 2877,
+        "latitude": -0.39139,
+        "longitude": 100.33111,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Singgalang (2877 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-lompobattang",
+    "mountain_name": "Gunung Lompobattang",
+    "province": "Sulawesi",
+    "island": "Sulawesi",
+    "elevation_mdpl": 2874,
+    "latitude": -5.34668,
+    "longitude": 119.93167,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Lompobattang (2874 mdpl) di Sulawesi, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-lompobattang-bc",
+        "name": "Basecamp Gunung Lompobattang",
+        "elevationMdpl": 1474,
+        "latitude": -5.37168,
+        "longitude": 119.91167,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-lompobattang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2174,
+        "latitude": -5.35918,
+        "longitude": 119.92167,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-lompobattang-summit",
+        "name": "Puncak Lompobattang",
+        "elevationMdpl": 2874,
+        "latitude": -5.34668,
+        "longitude": 119.93167,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Lompobattang (2874 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-buthak",
+    "mountain_name": "Gunung Buthak",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 2868,
+    "latitude": -7.91999,
+    "longitude": 112.45,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Buthak (2868 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-buthak-bc",
+        "name": "Basecamp Gunung Buthak",
+        "elevationMdpl": 1468,
+        "latitude": -7.93157,
+        "longitude": 112.48915,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-buthak-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2168,
+        "latitude": -7.93931,
+        "longitude": 112.47296,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-buthak-summit",
+        "name": "Puncak Buthak",
+        "elevationMdpl": 2868,
+        "latitude": -7.91999,
+        "longitude": 112.45,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Buthak (2868 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-butak",
+    "mountain_name": "Gunung Butak",
+    "province": "Malang",
+    "island": "Jawa",
+    "elevation_mdpl": 2868,
+    "latitude": -7.92,
+    "longitude": 112.45,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Butak (2868 mdpl) di Malang, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-butak-bc",
+        "name": "Basecamp Gunung Butak",
+        "elevationMdpl": 1468,
+        "latitude": -7.90944,
+        "longitude": 112.48944,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-butak-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2168,
+        "latitude": -7.93931,
+        "longitude": 112.47296,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-butak-summit",
+        "name": "Puncak Butak",
+        "elevationMdpl": 2868,
+        "latitude": -7.92,
+        "longitude": 112.45,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Butak (2868 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-bawakaraeng",
+    "mountain_name": "Gunung Bawakaraeng",
+    "province": "Sulawesi Selatan",
+    "island": "Sulawesi",
+    "elevation_mdpl": 2830,
+    "latitude": -5.31733,
+    "longitude": 119.944,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Bawakaraeng (2830 mdpl) di Sulawesi Selatan, Sulawesi. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-bawakaraeng-bc",
+        "name": "Basecamp Gunung Bawakaraeng",
+        "elevationMdpl": 1430,
+        "latitude": -5.30912,
+        "longitude": 119.90435,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-bawakaraeng-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2130,
+        "latitude": -5.30883,
+        "longitude": 119.90857,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-bawakaraeng-summit",
+        "name": "Puncak Bawakaraeng",
+        "elevationMdpl": 2830,
+        "latitude": -5.31733,
+        "longitude": 119.944,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Bawakaraeng (2830 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-perkison",
+    "mountain_name": "Gunung Perkison",
+    "province": "Aceh",
+    "island": "Sumatera",
+    "elevation_mdpl": 2828,
+    "latitude": 3.62225,
+    "longitude": 97.85833,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Perkison (2828 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-perkison-bc",
+        "name": "Basecamp Gunung Perkison",
+        "elevationMdpl": 1428,
+        "latitude": 3.59725,
+        "longitude": 97.83833,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-perkison-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2128,
+        "latitude": 3.60975,
+        "longitude": 97.84833,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-perkison-summit",
+        "name": "Puncak Perkison",
+        "elevationMdpl": 2828,
+        "latitude": 3.62225,
+        "longitude": 97.85833,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Perkison (2828 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-cikuray",
+    "mountain_name": "Gunung Cikuray",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2821,
+    "latitude": -7.3225,
+    "longitude": 107.8599,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Cikuray (2821 mdpl) di Jawa Barat, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-cikuray-bc",
+        "name": "Basecamp Gunung Cikuray",
+        "elevationMdpl": 1421,
+        "latitude": -7.28356,
+        "longitude": 107.87096,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-cikuray-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2121,
+        "latitude": -7.30661,
+        "longitude": 107.83772,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-cikuray-summit",
+        "name": "Puncak Cikuray",
+        "elevationMdpl": 2821,
+        "latitude": -7.3225,
+        "longitude": 107.8599,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Cikuray (2821 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-patah",
+    "mountain_name": "Gunung Patah",
+    "province": "Sumatera",
+    "island": "Sumatera",
+    "elevation_mdpl": 2817,
+    "latitude": -4.27,
+    "longitude": 103.3,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Patah (2817 mdpl) di Sumatera, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-patah-bc",
+        "name": "Basecamp Gunung Patah",
+        "elevationMdpl": 1417,
+        "latitude": -4.23102,
+        "longitude": 103.31077,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-patah-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2117,
+        "latitude": -4.25447,
+        "longitude": 103.30847,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-patah-summit",
+        "name": "Puncak Patah",
+        "elevationMdpl": 2817,
+        "latitude": -4.27,
+        "longitude": 103.3,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Patah (2817 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-puet-sague",
+    "mountain_name": "Gunung Puet Sague",
+    "province": "Aceh",
+    "island": "Sumatera",
+    "elevation_mdpl": 2801,
+    "latitude": 4.914,
+    "longitude": 96.329,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Puet Sague (2801 mdpl) di Aceh, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-puet-sague-bc",
+        "name": "Basecamp Gunung Puet Sague",
+        "elevationMdpl": 1401,
+        "latitude": 4.889,
+        "longitude": 96.309,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-puet-sague-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2101,
+        "latitude": 4.9015,
+        "longitude": 96.319,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-puet-sague-summit",
+        "name": "Puncak Puet Sague",
+        "elevationMdpl": 2801,
+        "latitude": 4.914,
+        "longitude": 96.329,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Puet Sague (2801 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-merapi-ijen",
+    "mountain_name": "Gunung Merapi (Ijen)",
+    "province": "Bondowoso",
+    "island": "Jawa",
+    "elevation_mdpl": 2799,
+    "latitude": -8.0627,
+    "longitude": 114.262,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Merapi (Ijen) (2799 mdpl) di Bondowoso, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-merapi-ijen-bc",
+        "name": "Basecamp Gunung Merapi (Ijen)",
+        "elevationMdpl": 1399,
+        "latitude": -8.07401,
+        "longitude": 114.22359,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-merapi-ijen-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2099,
+        "latitude": -8.0616,
+        "longitude": 114.24474,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-merapi-ijen-summit",
+        "name": "Puncak Merapi (Ijen)",
+        "elevationMdpl": 2799,
+        "latitude": -8.0627,
+        "longitude": 114.262,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Merapi (Ijen) (2799 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-penanjakan",
+    "mountain_name": "Gunung Penanjakan",
+    "province": "Probolinggo",
+    "island": "Jawa",
+    "elevation_mdpl": 2770,
+    "latitude": -7.89932,
+    "longitude": 112.94923,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Penanjakan (2770 mdpl) di Probolinggo, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-penanjakan-bc",
+        "name": "Basecamp Gunung Penanjakan",
+        "elevationMdpl": 1370,
+        "latitude": -7.93886,
+        "longitude": 112.95793,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-penanjakan-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2070,
+        "latitude": -7.90161,
+        "longitude": 112.9781,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-penanjakan-summit",
+        "name": "Puncak Penanjakan",
+        "elevationMdpl": 2770,
+        "latitude": -7.89932,
+        "longitude": 112.94923,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Penanjakan (2770 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-ijen",
+    "mountain_name": "Gunung Ijen",
+    "province": "Bondowoso",
+    "island": "Jawa",
+    "elevation_mdpl": 2769,
+    "latitude": -8.058,
+    "longitude": 114.242,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Ijen (2769 mdpl) di Bondowoso, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-ijen-bc",
+        "name": "Basecamp Gunung Ijen",
+        "elevationMdpl": 1369,
+        "latitude": -8.02865,
+        "longitude": 114.21387,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-ijen-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2069,
+        "latitude": -8.05661,
+        "longitude": 114.25171,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-ijen-summit",
+        "name": "Puncak Ijen",
+        "elevationMdpl": 2769,
+        "latitude": -8.058,
+        "longitude": 114.242,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Ijen (2769 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-tujuh",
+    "mountain_name": "Gunung Tujuh",
+    "province": "Jambi",
+    "island": "Sumatera",
+    "elevation_mdpl": 2732,
+    "latitude": -1.67706,
+    "longitude": 101.42745,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Tujuh (2732 mdpl) di Jambi, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-tujuh-bc",
+        "name": "Basecamp Gunung Tujuh",
+        "elevationMdpl": 1332,
+        "latitude": -1.70206,
+        "longitude": 101.40745,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-tujuh-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2032,
+        "latitude": -1.68956,
+        "longitude": 101.41745,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-tujuh-summit",
+        "name": "Puncak Tujuh",
+        "elevationMdpl": 2732,
+        "latitude": -1.67706,
+        "longitude": 101.42745,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Tujuh (2732 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-tambora",
+    "mountain_name": "Gunung Tambora",
+    "province": "Bima",
+    "island": "Bali & Nusa Tenggara",
+    "elevation_mdpl": 2722,
+    "latitude": -8.24528,
+    "longitude": 117.99278,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Tambora (2722 mdpl) di Bima, Bali & Nusa Tenggara. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-tambora-bc",
+        "name": "Basecamp Gunung Tambora",
+        "elevationMdpl": 1322,
+        "latitude": -8.23833,
+        "longitude": 117.95251,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-tambora-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2022,
+        "latitude": -8.25223,
+        "longitude": 117.96463,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-tambora-summit",
+        "name": "Puncak Tambora",
+        "elevationMdpl": 2722,
+        "latitude": -8.24528,
+        "longitude": 117.99278,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Tambora (2722 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-kapalatmada",
+    "mountain_name": "Gunung Kapalatmada",
+    "province": "Papua & Maluku",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 2700,
+    "latitude": -3.25583,
+    "longitude": 126.12417,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Kapalatmada (2700 mdpl) di Papua & Maluku, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-kapalatmada-bc",
+        "name": "Basecamp Gunung Kapalatmada",
+        "elevationMdpl": 1300,
+        "latitude": -3.28083,
+        "longitude": 126.10417,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-kapalatmada-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2000,
+        "latitude": -3.26833,
+        "longitude": 126.11417,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-kapalatmada-summit",
+        "name": "Puncak Kapalatmada",
+        "elevationMdpl": 2700,
+        "latitude": -3.25583,
+        "longitude": 126.12417,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Kapalatmada (2700 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-papandayan",
+    "mountain_name": "Gunung Papandayan",
+    "province": "Garut",
+    "island": "Jawa",
+    "elevation_mdpl": 2665,
+    "latitude": -7.32897,
+    "longitude": 107.7157,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Papandayan (2665 mdpl) di Garut, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-papandayan-bc",
+        "name": "Basecamp Gunung Papandayan",
+        "elevationMdpl": 1265,
+        "latitude": -7.34367,
+        "longitude": 107.67769,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-papandayan-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1965,
+        "latitude": -7.30393,
+        "longitude": 107.71156,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-papandayan-summit",
+        "name": "Puncak Papandayan",
+        "elevationMdpl": 2665,
+        "latitude": -7.32897,
+        "longitude": 107.7157,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Papandayan (2665 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-kendang",
+    "mountain_name": "Gunung Kendang",
+    "province": "Jawa",
+    "island": "Jawa",
+    "elevation_mdpl": 2608,
+    "latitude": -7.23,
+    "longitude": 107.72,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Kendang (2608 mdpl) di Jawa, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-kendang-bc",
+        "name": "Basecamp Gunung Kendang",
+        "elevationMdpl": 1208,
+        "latitude": -7.21908,
+        "longitude": 107.68072,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-kendang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1908,
+        "latitude": -7.20463,
+        "longitude": 107.74151,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-kendang-summit",
+        "name": "Puncak Kendang",
+        "elevationMdpl": 2608,
+        "latitude": -7.23,
+        "longitude": 107.72,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Kendang (2608 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-talang",
+    "mountain_name": "Gunung Talang",
+    "province": "Sumatera Barat",
+    "island": "Sumatera",
+    "elevation_mdpl": 2597,
+    "latitude": -0.986,
+    "longitude": 100.6925,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Talang (2597 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-talang-bc",
+        "name": "Basecamp Gunung Talang",
+        "elevationMdpl": 1197,
+        "latitude": -1.02628,
+        "longitude": 100.68906,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-talang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1897,
+        "latitude": -0.96717,
+        "longitude": 100.70672,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-talang-summit",
+        "name": "Puncak Talang",
+        "elevationMdpl": 2597,
+        "latitude": -0.986,
+        "longitude": 100.6925,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Talang (2597 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-talang-mount",
+    "mountain_name": "Gunung Talang Mount",
+    "province": "Sumatera Barat",
+    "island": "Sumatera",
+    "elevation_mdpl": 2597,
+    "latitude": -2.1009,
+    "longitude": 101.2633,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Talang Mount (2597 mdpl) di Sumatera Barat, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-talang-mount-bc",
+        "name": "Basecamp Gunung Talang Mount",
+        "elevationMdpl": 1197,
+        "latitude": -2.1259,
+        "longitude": 101.2433,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-talang-mount-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1897,
+        "latitude": -2.1134,
+        "longitude": 101.2533,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-talang-mount-summit",
+        "name": "Puncak Talang Mount",
+        "elevationMdpl": 2597,
+        "latitude": -2.1009,
+        "longitude": 101.2633,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Talang Mount (2597 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-wilis",
+    "mountain_name": "Gunung Wilis",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 2563,
+    "latitude": -7.808,
+    "longitude": 111.758,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Wilis (2563 mdpl) di Jawa Timur, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-wilis-bc",
+        "name": "Basecamp Gunung Wilis",
+        "elevationMdpl": 1163,
+        "latitude": -7.77697,
+        "longitude": 111.78419,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-wilis-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1863,
+        "latitude": -7.78862,
+        "longitude": 111.75669,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-wilis-summit",
+        "name": "Puncak Wilis",
+        "elevationMdpl": 2563,
+        "latitude": -7.808,
+        "longitude": 111.758,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Wilis (2563 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-kawi",
+    "mountain_name": "Gunung Kawi",
+    "province": "Malang",
+    "island": "Jawa",
+    "elevation_mdpl": 2551,
+    "latitude": -7.92,
+    "longitude": 112.45,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Kawi (2551 mdpl) di Malang, Jawa. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-kawi-bc",
+        "name": "Basecamp Gunung Kawi",
+        "elevationMdpl": 1151,
+        "latitude": -7.90944,
+        "longitude": 112.48944,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-kawi-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1851,
+        "latitude": -7.93931,
+        "longitude": 112.47296,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-kawi-summit",
+        "name": "Puncak Kawi",
+        "elevationMdpl": 2551,
+        "latitude": -7.92,
+        "longitude": 112.45,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Kawi (2551 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-bon-irau",
+    "mountain_name": "Gunung Bon Irau",
+    "province": "Papua & Maluku",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 2501,
+    "latitude": -0.66193,
+    "longitude": 132.889,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Bon Irau (2501 mdpl) di Papua & Maluku, Papua & Maluku. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-bon-irau-bc",
+        "name": "Basecamp Gunung Bon Irau",
+        "elevationMdpl": 1101,
+        "latitude": -0.68693,
+        "longitude": 132.869,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-bon-irau-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1801,
+        "latitude": -0.67443,
+        "longitude": 132.879,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-bon-irau-summit",
+        "name": "Puncak Bon Irau",
+        "elevationMdpl": 2501,
+        "latitude": -0.66193,
+        "longitude": 132.889,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Bon Irau (2501 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-bukit-daun",
+    "mountain_name": "Gunung Bukit Daun",
+    "province": "Sumatera",
+    "island": "Sumatera",
+    "elevation_mdpl": 2467,
+    "latitude": -3.38,
+    "longitude": 102.37,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Wikidata Open Data (CC0)",
+    "description": "Gunung Bukit Daun (2467 mdpl) di Sumatera, Sumatera. Data koordinat puncak bersumber dari Wikidata Open Data.",
+    "posts": [
+      {
+        "id": "gunung-bukit-daun-bc",
+        "name": "Basecamp Gunung Bukit Daun",
+        "elevationMdpl": 1067,
+        "latitude": -3.39628,
+        "longitude": 102.40702,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-bukit-daun-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1767,
+        "latitude": -3.39781,
+        "longitude": 102.40502,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area camp pada jalur setapak OpenStreetMap."
+      },
+      {
+        "id": "gunung-bukit-daun-summit",
+        "name": "Puncak Bukit Daun",
+        "elevationMdpl": 2467,
+        "latitude": -3.38,
+        "longitude": 102.37,
+        "type": "summit",
+        "estimatedTime": "2 jam",
+        "notes": "Titik puncak Gunung Bukit Daun (2467 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "abang",
+    "mountain_name": "Gunung Abang",
+    "province": "Bali",
+    "island": "Bali & Nusa Tenggara",
+    "elevation_mdpl": 2151,
+    "latitude": -8.28034,
+    "longitude": 115.42966,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Abang (2151 mdpl) di Bali, Bali & Nusa Tenggara. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "abang-bc",
+        "name": "Basecamp Gunung Abang",
+        "elevationMdpl": 951,
+        "latitude": -8.30534,
+        "longitude": 115.40966,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "abang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1551,
+        "latitude": -8.29234,
+        "longitude": 115.41966,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "abang-summit",
+        "name": "Puncak Gunung Abang",
+        "elevationMdpl": 2151,
+        "latitude": -8.28034,
+        "longitude": 115.42966,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2151 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "agung",
+    "mountain_name": "Gunung Agung",
+    "province": "Bali",
+    "island": "Bali & Nusa Tenggara",
+    "elevation_mdpl": 3031,
+    "latitude": -8.34069,
+    "longitude": 115.50362,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Agung (3031 mdpl) di Bali, Bali & Nusa Tenggara. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "agung-bc",
+        "name": "Basecamp Gunung Agung",
+        "elevationMdpl": 1831,
+        "latitude": -8.36569,
+        "longitude": 115.48362,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "agung-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2431,
+        "latitude": -8.35269,
+        "longitude": 115.49362,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "agung-summit",
+        "name": "Puncak Gunung Agung",
+        "elevationMdpl": 3031,
+        "latitude": -8.34069,
+        "longitude": 115.50362,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3031 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "anjasmoro",
+    "mountain_name": "Gunung Anjasmoro",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 2372,
+    "latitude": -7.76757,
+    "longitude": 112.47899,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Anjasmoro (2372 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "anjasmoro-bc",
+        "name": "Basecamp Gunung Anjasmoro",
+        "elevationMdpl": 1172,
+        "latitude": -7.79257,
+        "longitude": 112.45899,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "anjasmoro-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1772,
+        "latitude": -7.77957,
+        "longitude": 112.46899,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "anjasmoro-summit",
+        "name": "Puncak Gunung Anjasmoro",
+        "elevationMdpl": 2372,
+        "latitude": -7.76757,
+        "longitude": 112.47899,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2372 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "argopuro",
+    "mountain_name": "Gunung Argopuro",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 3088,
+    "latitude": -7.96436,
+    "longitude": 113.56641,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Argopuro (3088 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "argopuro-bc",
+        "name": "Basecamp Gunung Argopuro",
+        "elevationMdpl": 1888,
+        "latitude": -7.98936,
+        "longitude": 113.54641,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "argopuro-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2488,
+        "latitude": -7.97636,
+        "longitude": 113.55641,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "argopuro-summit",
+        "name": "Puncak Gunung Argopuro",
+        "elevationMdpl": 3088,
+        "latitude": -7.96436,
+        "longitude": 113.56641,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3088 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "arjuno-welirang",
+    "mountain_name": "Gunung Arjuno Welirang",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 3339,
+    "latitude": -7.76542,
+    "longitude": 112.59017,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Arjuno Welirang (3339 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "arjuno-welirang-bc",
+        "name": "Basecamp Gunung Arjuno Welirang",
+        "elevationMdpl": 2139,
+        "latitude": -7.79042,
+        "longitude": 112.57017,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "arjuno-welirang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2739,
+        "latitude": -7.77742,
+        "longitude": 112.58017,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "arjuno-welirang-summit",
+        "name": "Puncak Gunung Arjuno Welirang",
+        "elevationMdpl": 3339,
+        "latitude": -7.76542,
+        "longitude": 112.59017,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3339 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "batukaru",
+    "mountain_name": "Gunung Batukaru",
+    "province": "Bali",
+    "island": "Bali & Nusa Tenggara",
+    "elevation_mdpl": 2276,
+    "latitude": -8.33485,
+    "longitude": 115.08844,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Batukaru (2276 mdpl) di Bali, Bali & Nusa Tenggara. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "batukaru-bc",
+        "name": "Basecamp Gunung Batukaru",
+        "elevationMdpl": 1076,
+        "latitude": -8.35985,
+        "longitude": 115.06844,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "batukaru-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1676,
+        "latitude": -8.34685,
+        "longitude": 115.07844,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "batukaru-summit",
+        "name": "Puncak Gunung Batukaru",
+        "elevationMdpl": 2276,
+        "latitude": -8.33485,
+        "longitude": 115.08844,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2276 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "batur",
+    "mountain_name": "Gunung Batur",
+    "province": "Bali",
+    "island": "Bali & Nusa Tenggara",
+    "elevation_mdpl": 1717,
+    "latitude": -8.23715,
+    "longitude": 115.37691,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Mudah",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Batur (1717 mdpl) di Bali, Bali & Nusa Tenggara. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "batur-bc",
+        "name": "Basecamp Gunung Batur",
+        "elevationMdpl": 517,
+        "latitude": -8.26215,
+        "longitude": 115.35691,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "batur-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1117,
+        "latitude": -8.24915,
+        "longitude": 115.36691,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "batur-summit",
+        "name": "Puncak Gunung Batur",
+        "elevationMdpl": 1717,
+        "latitude": -8.23715,
+        "longitude": 115.37691,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1717 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "bawakaraeng-lompobatang",
+    "mountain_name": "Gunung Bawakaraeng-Lompobatang",
+    "province": "Sulawesi Selatan",
+    "island": "Sulawesi",
+    "elevation_mdpl": 2840,
+    "latitude": -5.31666,
+    "longitude": 119.9446,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Bawakaraeng-Lompobatang (2840 mdpl) di Sulawesi Selatan, Sulawesi. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "bawakaraeng-lompobatang-bc",
+        "name": "Basecamp Gunung Bawakaraeng-Lompobatang",
+        "elevationMdpl": 1640,
+        "latitude": -5.34166,
+        "longitude": 119.9246,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "bawakaraeng-lompobatang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2240,
+        "latitude": -5.32866,
+        "longitude": 119.9346,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "bawakaraeng-lompobatang-summit",
+        "name": "Puncak Gunung Bawakaraeng-Lompobatang",
+        "elevationMdpl": 2840,
+        "latitude": -5.31666,
+        "longitude": 119.9446,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2840 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "binaiya",
+    "mountain_name": "Gunung Binaiya",
+    "province": "Maluku",
+    "island": "Papua & Maluku",
+    "elevation_mdpl": 3030,
+    "latitude": -3.17333,
+    "longitude": 129.45557,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Binaiya (3030 mdpl) di Maluku, Papua & Maluku. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "binaiya-bc",
+        "name": "Basecamp Gunung Binaiya",
+        "elevationMdpl": 1830,
+        "latitude": -3.19833,
+        "longitude": 129.43557,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "binaiya-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2430,
+        "latitude": -3.18533,
+        "longitude": 129.44557,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "binaiya-summit",
+        "name": "Puncak Gunung Binaiya",
+        "elevationMdpl": 3030,
+        "latitude": -3.17333,
+        "longitude": 129.45557,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3030 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "bukit-kelam",
+    "mountain_name": "Bukit Kelam",
+    "province": "Kalimantan Barat",
+    "island": "Kalimantan",
+    "elevation_mdpl": 940,
+    "latitude": 0.07558,
+    "longitude": 111.6526,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Mudah",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Bukit Kelam (940 mdpl) di Kalimantan Barat, Kalimantan. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "bukit-kelam-bc",
+        "name": "Basecamp Bukit Kelam",
+        "elevationMdpl": 300,
+        "latitude": 0.05058,
+        "longitude": 111.6326,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "bukit-kelam-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 620,
+        "latitude": 0.06358,
+        "longitude": 111.6426,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "bukit-kelam-summit",
+        "name": "Puncak Bukit Kelam",
+        "elevationMdpl": 940,
+        "latitude": 0.07558,
+        "longitude": 111.6526,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (940 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "bukit-tunggul",
+    "mountain_name": "Bukit Tunggul",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2215,
+    "latitude": -6.8111,
+    "longitude": 107.72638,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Bukit Tunggul (2215 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "bukit-tunggul-bc",
+        "name": "Basecamp Bukit Tunggul",
+        "elevationMdpl": 1015,
+        "latitude": -6.8361,
+        "longitude": 107.70638,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "bukit-tunggul-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1615,
+        "latitude": -6.8231,
+        "longitude": 107.71638,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "bukit-tunggul-summit",
+        "name": "Puncak Bukit Tunggul",
+        "elevationMdpl": 2215,
+        "latitude": -6.8111,
+        "longitude": 107.72638,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2215 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "bulu-nti",
+    "mountain_name": "Gunung Bulu Nti",
+    "province": "Sulawesi Tengah",
+    "island": "Sulawesi",
+    "elevation_mdpl": 2324,
+    "latitude": -1.08675,
+    "longitude": 119.80073,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Bulu Nti (2324 mdpl) di Sulawesi Tengah, Sulawesi. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "bulu-nti-bc",
+        "name": "Basecamp Gunung Bulu Nti",
+        "elevationMdpl": 1124,
+        "latitude": -1.11175,
+        "longitude": 119.78073,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "bulu-nti-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1724,
+        "latitude": -1.09875,
+        "longitude": 119.79073,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "bulu-nti-summit",
+        "name": "Puncak Gunung Bulu Nti",
+        "elevationMdpl": 2324,
+        "latitude": -1.08675,
+        "longitude": 119.80073,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2324 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "burangrang",
+    "mountain_name": "Gunung Burangrang",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2064,
+    "latitude": -6.77418,
+    "longitude": 107.55566,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Burangrang (2064 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "burangrang-bc",
+        "name": "Basecamp Gunung Burangrang",
+        "elevationMdpl": 864,
+        "latitude": -6.79918,
+        "longitude": 107.53566,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "burangrang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1464,
+        "latitude": -6.78618,
+        "longitude": 107.54566,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "burangrang-summit",
+        "name": "Puncak Gunung Burangrang",
+        "elevationMdpl": 2064,
+        "latitude": -6.77418,
+        "longitude": 107.55566,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2064 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "danau-gunung-tujuh",
+    "mountain_name": "Danau Gunung Tujuh",
+    "province": "Jambi",
+    "island": "Sumatera",
+    "elevation_mdpl": 2732,
+    "latitude": -1.7014,
+    "longitude": 101.44026,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Danau Gunung Tujuh (2732 mdpl) di Jambi, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "danau-gunung-tujuh-bc",
+        "name": "Basecamp Danau Gunung Tujuh",
+        "elevationMdpl": 1532,
+        "latitude": -1.7264,
+        "longitude": 101.42026,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "danau-gunung-tujuh-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2132,
+        "latitude": -1.7134,
+        "longitude": 101.43026,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "danau-gunung-tujuh-summit",
+        "name": "Puncak Danau Gunung Tujuh",
+        "elevationMdpl": 2732,
+        "latitude": -1.7014,
+        "longitude": 101.44026,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2732 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "galunggung",
+    "mountain_name": "Gunung Galunggung",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2240,
+    "latitude": -7.23446,
+    "longitude": 108.06909,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Galunggung (2240 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "galunggung-bc",
+        "name": "Basecamp Gunung Galunggung",
+        "elevationMdpl": 1040,
+        "latitude": -7.25946,
+        "longitude": 108.04909,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "galunggung-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1640,
+        "latitude": -7.24646,
+        "longitude": 108.05909,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "galunggung-summit",
+        "name": "Puncak Gunung Galunggung",
+        "elevationMdpl": 2240,
+        "latitude": -7.23446,
+        "longitude": 108.06909,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2240 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gawalise",
+    "mountain_name": "Gunung Gawalise",
+    "province": "Sulawesi Tengah",
+    "island": "Sulawesi",
+    "elevation_mdpl": 2029,
+    "latitude": -0.91071,
+    "longitude": 119.7695,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Gawalise (2029 mdpl) di Sulawesi Tengah, Sulawesi. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "gawalise-bc",
+        "name": "Basecamp Gunung Gawalise",
+        "elevationMdpl": 829,
+        "latitude": -0.93571,
+        "longitude": 119.7495,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gawalise-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1429,
+        "latitude": -0.92271,
+        "longitude": 119.7595,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gawalise-summit",
+        "name": "Puncak Gunung Gawalise",
+        "elevationMdpl": 2029,
+        "latitude": -0.91071,
+        "longitude": 119.7695,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2029 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "gunung-kahung",
+    "mountain_name": "Gunung Kahung",
+    "province": "Kalimantan Selatan",
+    "island": "Kalimantan",
+    "elevation_mdpl": 1285,
+    "latitude": -3.69035,
+    "longitude": 115.03069,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Mudah",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Kahung (1285 mdpl) di Kalimantan Selatan, Kalimantan. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "gunung-kahung-bc",
+        "name": "Basecamp Gunung Kahung",
+        "elevationMdpl": 300,
+        "latitude": -3.71535,
+        "longitude": 115.01069,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "gunung-kahung-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 792,
+        "latitude": -3.70235,
+        "longitude": 115.02069,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "gunung-kahung-summit",
+        "name": "Puncak Gunung Kahung",
+        "elevationMdpl": 1285,
+        "latitude": -3.69035,
+        "longitude": 115.03069,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1285 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "halau-halau",
+    "mountain_name": "Gunung Halau-Halau",
+    "province": "Kalimantan Selatan",
+    "island": "Kalimantan",
+    "elevation_mdpl": 1901,
+    "latitude": -2.71055,
+    "longitude": 115.62599,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Halau-Halau (1901 mdpl) di Kalimantan Selatan, Kalimantan. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "halau-halau-bc",
+        "name": "Basecamp Gunung Halau-Halau",
+        "elevationMdpl": 701,
+        "latitude": -2.73555,
+        "longitude": 115.60599,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "halau-halau-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1301,
+        "latitude": -2.72255,
+        "longitude": 115.61599,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "halau-halau-summit",
+        "name": "Puncak Gunung Halau-Halau",
+        "elevationMdpl": 1901,
+        "latitude": -2.71055,
+        "longitude": 115.62599,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1901 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "halimun",
+    "mountain_name": "Gunung Halimun",
+    "province": "Banten",
+    "island": "Jawa",
+    "elevation_mdpl": 1929,
+    "latitude": -6.71083,
+    "longitude": 106.45165,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Halimun (1929 mdpl) di Banten, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "halimun-bc",
+        "name": "Basecamp Gunung Halimun",
+        "elevationMdpl": 729,
+        "latitude": -6.73583,
+        "longitude": 106.43165,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "halimun-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1329,
+        "latitude": -6.72283,
+        "longitude": 106.44165,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "halimun-summit",
+        "name": "Puncak Gunung Halimun",
+        "elevationMdpl": 1929,
+        "latitude": -6.71083,
+        "longitude": 106.45165,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1929 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "kelud",
+    "mountain_name": "Gunung Kelud",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 1724,
+    "latitude": -7.93477,
+    "longitude": 112.31393,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Mudah",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Kelud (1724 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "kelud-bc",
+        "name": "Basecamp Gunung Kelud",
+        "elevationMdpl": 524,
+        "latitude": -7.95977,
+        "longitude": 112.29393,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "kelud-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1124,
+        "latitude": -7.94677,
+        "longitude": 112.30393,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "kelud-summit",
+        "name": "Puncak Gunung Kelud",
+        "elevationMdpl": 1724,
+        "latitude": -7.93477,
+        "longitude": 112.31393,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1724 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "kemiri",
+    "mountain_name": "Gunung Kemiri",
+    "province": "Nanggroe Aceh Darussalam",
+    "island": "Sumatera",
+    "elevation_mdpl": 3317,
+    "latitude": 3.74773,
+    "longitude": 97.47905,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Kemiri (3317 mdpl) di Nanggroe Aceh Darussalam, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "kemiri-bc",
+        "name": "Basecamp Gunung Kemiri",
+        "elevationMdpl": 2117,
+        "latitude": 3.72273,
+        "longitude": 97.45905,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "kemiri-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2717,
+        "latitude": 3.73573,
+        "longitude": 97.46905,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "kemiri-summit",
+        "name": "Puncak Gunung Kemiri",
+        "elevationMdpl": 3317,
+        "latitude": 3.74773,
+        "longitude": 97.47905,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3317 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "kerinci",
+    "mountain_name": "Gunung Kerinci",
+    "province": "Jambi",
+    "island": "Sumatera",
+    "elevation_mdpl": 3805,
+    "latitude": -1.69662,
+    "longitude": 101.26423,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Kerinci (3805 mdpl) di Jambi, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "kerinci-bc",
+        "name": "Basecamp Gunung Kerinci",
+        "elevationMdpl": 2605,
+        "latitude": -1.72162,
+        "longitude": 101.24423,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "kerinci-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 3205,
+        "latitude": -1.70862,
+        "longitude": 101.25423,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "kerinci-summit",
+        "name": "Puncak Gunung Kerinci",
+        "elevationMdpl": 3805,
+        "latitude": -1.69662,
+        "longitude": 101.26423,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3805 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "klabat",
+    "mountain_name": "Gunung Klabat",
+    "province": "Sulawesi Utara",
+    "island": "Sulawesi",
+    "elevation_mdpl": 1990,
+    "latitude": 1.45334,
+    "longitude": 125.03126,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Klabat (1990 mdpl) di Sulawesi Utara, Sulawesi. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "klabat-bc",
+        "name": "Basecamp Gunung Klabat",
+        "elevationMdpl": 790,
+        "latitude": 1.42834,
+        "longitude": 125.01126,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "klabat-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1390,
+        "latitude": 1.44134,
+        "longitude": 125.02126,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "klabat-summit",
+        "name": "Puncak Gunung Klabat",
+        "elevationMdpl": 1990,
+        "latitude": 1.45334,
+        "longitude": 125.03126,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1990 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "lawu",
+    "mountain_name": "Gunung Lawu",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 3265,
+    "latitude": -7.62726,
+    "longitude": 111.19464,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Lawu (3265 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "lawu-bc",
+        "name": "Basecamp Gunung Lawu",
+        "elevationMdpl": 2065,
+        "latitude": -7.65226,
+        "longitude": 111.17464,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "lawu-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2665,
+        "latitude": -7.63926,
+        "longitude": 111.18464,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "lawu-summit",
+        "name": "Puncak Gunung Lawu",
+        "elevationMdpl": 3265,
+        "latitude": -7.62726,
+        "longitude": 111.19464,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3265 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "liman",
+    "mountain_name": "Gunung Liman",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 2563,
+    "latitude": -7.8204,
+    "longitude": 111.75685,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Liman (2563 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "liman-bc",
+        "name": "Basecamp Gunung Liman",
+        "elevationMdpl": 1363,
+        "latitude": -7.8454,
+        "longitude": 111.73685,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "liman-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1963,
+        "latitude": -7.8324,
+        "longitude": 111.74685,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "liman-summit",
+        "name": "Puncak Gunung Liman",
+        "elevationMdpl": 2563,
+        "latitude": -7.8204,
+        "longitude": 111.75685,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2563 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "manglayang",
+    "mountain_name": "Gunung Manglayang",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 1835,
+    "latitude": -6.87793,
+    "longitude": 107.74393,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Manglayang (1835 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "manglayang-bc",
+        "name": "Basecamp Gunung Manglayang",
+        "elevationMdpl": 635,
+        "latitude": -6.90293,
+        "longitude": 107.72393,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "manglayang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1235,
+        "latitude": -6.88993,
+        "longitude": 107.73393,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "manglayang-summit",
+        "name": "Puncak Gunung Manglayang",
+        "elevationMdpl": 1835,
+        "latitude": -6.87793,
+        "longitude": 107.74393,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1835 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "masigit",
+    "mountain_name": "Gunung Masigit",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2249,
+    "latitude": -7.14264,
+    "longitude": 107.84126,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Masigit (2249 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "masigit-bc",
+        "name": "Basecamp Gunung Masigit",
+        "elevationMdpl": 1049,
+        "latitude": -7.16764,
+        "longitude": 107.82126,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "masigit-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1649,
+        "latitude": -7.15464,
+        "longitude": 107.83126,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "masigit-summit",
+        "name": "Puncak Gunung Masigit",
+        "elevationMdpl": 2249,
+        "latitude": -7.14264,
+        "longitude": 107.84126,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2249 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "masurai",
+    "mountain_name": "Gunung Masurai",
+    "province": "Jambi",
+    "island": "Sumatera",
+    "elevation_mdpl": 2933,
+    "latitude": -2.5025,
+    "longitude": 101.85778,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Masurai (2933 mdpl) di Jambi, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "masurai-bc",
+        "name": "Basecamp Gunung Masurai",
+        "elevationMdpl": 1733,
+        "latitude": -2.5275,
+        "longitude": 101.83778,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "masurai-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2333,
+        "latitude": -2.5145,
+        "longitude": 101.84778,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "masurai-summit",
+        "name": "Puncak Gunung Masurai",
+        "elevationMdpl": 2933,
+        "latitude": -2.5025,
+        "longitude": 101.85778,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2933 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "merbabu",
+    "mountain_name": "Gunung Merbabu",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 3145,
+    "latitude": -7.45422,
+    "longitude": 110.43968,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Merbabu (3145 mdpl) di Jawa Tengah, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "merbabu-bc",
+        "name": "Basecamp Gunung Merbabu",
+        "elevationMdpl": 1945,
+        "latitude": -7.47922,
+        "longitude": 110.41968,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "merbabu-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2545,
+        "latitude": -7.46622,
+        "longitude": 110.42968,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "merbabu-summit",
+        "name": "Puncak Gunung Merbabu",
+        "elevationMdpl": 3145,
+        "latitude": -7.45422,
+        "longitude": 110.43968,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3145 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "mutis",
+    "mountain_name": "Gunung Mutis",
+    "province": "Nusa Tenggara Timur",
+    "island": "Bali & Nusa Tenggara",
+    "elevation_mdpl": 2417,
+    "latitude": -9.56047,
+    "longitude": 124.22755,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Mutis (2417 mdpl) di Nusa Tenggara Timur, Bali & Nusa Tenggara. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "mutis-bc",
+        "name": "Basecamp Gunung Mutis",
+        "elevationMdpl": 1217,
+        "latitude": -9.58547,
+        "longitude": 124.20755,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "mutis-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1817,
+        "latitude": -9.57247,
+        "longitude": 124.21755,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "mutis-summit",
+        "name": "Puncak Gunung Mutis",
+        "elevationMdpl": 2417,
+        "latitude": -9.56047,
+        "longitude": 124.22755,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2417 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "nokilalaki",
+    "mountain_name": "Gunung Nokilalaki",
+    "province": "Sulawesi Tengah",
+    "island": "Sulawesi",
+    "elevation_mdpl": 2370,
+    "latitude": -1.25535,
+    "longitude": 120.16663,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Nokilalaki (2370 mdpl) di Sulawesi Tengah, Sulawesi. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "nokilalaki-bc",
+        "name": "Basecamp Gunung Nokilalaki",
+        "elevationMdpl": 1170,
+        "latitude": -1.28035,
+        "longitude": 120.14663,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "nokilalaki-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1770,
+        "latitude": -1.26735,
+        "longitude": 120.15663,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "nokilalaki-summit",
+        "name": "Puncak Gunung Nokilalaki",
+        "elevationMdpl": 2370,
+        "latitude": -1.25535,
+        "longitude": 120.16663,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2370 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "patuha",
+    "mountain_name": "Gunung Patuha",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2450,
+    "latitude": -7.16238,
+    "longitude": 107.3992,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Patuha (2450 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "patuha-bc",
+        "name": "Basecamp Gunung Patuha",
+        "elevationMdpl": 1250,
+        "latitude": -7.18738,
+        "longitude": 107.3792,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "patuha-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1850,
+        "latitude": -7.17438,
+        "longitude": 107.3892,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "patuha-summit",
+        "name": "Puncak Gunung Patuha",
+        "elevationMdpl": 2450,
+        "latitude": -7.16238,
+        "longitude": 107.3992,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2450 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "peg-malabar-puncak-besar",
+    "mountain_name": "Pegunungan Malabar Puncak Besar",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2343,
+    "latitude": -7.15144,
+    "longitude": 107.62513,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Pegunungan Malabar Puncak Besar (2343 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "peg-malabar-puncak-besar-bc",
+        "name": "Basecamp Pegunungan Malabar Puncak Besar",
+        "elevationMdpl": 1143,
+        "latitude": -7.17644,
+        "longitude": 107.60513,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "peg-malabar-puncak-besar-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1743,
+        "latitude": -7.16344,
+        "longitude": 107.61513,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "peg-malabar-puncak-besar-summit",
+        "name": "Puncak Pegunungan Malabar Puncak Besar",
+        "elevationMdpl": 2343,
+        "latitude": -7.15144,
+        "longitude": 107.62513,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2343 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "penanggungan",
+    "mountain_name": "Gunung Penanggungan",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 1653,
+    "latitude": -7.61561,
+    "longitude": 112.61996,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Mudah",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Penanggungan (1653 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "penanggungan-bc",
+        "name": "Basecamp Gunung Penanggungan",
+        "elevationMdpl": 453,
+        "latitude": -7.64061,
+        "longitude": 112.59996,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "penanggungan-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1053,
+        "latitude": -7.62761,
+        "longitude": 112.60996,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "penanggungan-summit",
+        "name": "Puncak Gunung Penanggungan",
+        "elevationMdpl": 1653,
+        "latitude": -7.61561,
+        "longitude": 112.61996,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1653 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "prau",
+    "mountain_name": "Gunung Prau",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 2600,
+    "latitude": -7.19716,
+    "longitude": 109.93217,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Prau (2600 mdpl) di Jawa Tengah, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "prau-bc",
+        "name": "Basecamp Gunung Prau",
+        "elevationMdpl": 1400,
+        "latitude": -7.22216,
+        "longitude": 109.91217,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "prau-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2000,
+        "latitude": -7.20916,
+        "longitude": 109.92217,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "prau-summit",
+        "name": "Puncak Gunung Prau",
+        "elevationMdpl": 2600,
+        "latitude": -7.19716,
+        "longitude": 109.93217,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2600 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "rakutak",
+    "mountain_name": "Gunung Rakutak",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 1959,
+    "latitude": -7.14789,
+    "longitude": 107.73446,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Rakutak (1959 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "rakutak-bc",
+        "name": "Basecamp Gunung Rakutak",
+        "elevationMdpl": 759,
+        "latitude": -7.17289,
+        "longitude": 107.71446,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "rakutak-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1359,
+        "latitude": -7.15989,
+        "longitude": 107.72446,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "rakutak-summit",
+        "name": "Puncak Gunung Rakutak",
+        "elevationMdpl": 1959,
+        "latitude": -7.14789,
+        "longitude": 107.73446,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1959 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "rinjani",
+    "mountain_name": "Gunung Rinjani",
+    "province": "Nusa Tenggara Barat",
+    "island": "Bali & Nusa Tenggara",
+    "elevation_mdpl": 3726,
+    "latitude": -8.41166,
+    "longitude": 116.45813,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Rinjani (3726 mdpl) di Nusa Tenggara Barat, Bali & Nusa Tenggara. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "rinjani-bc",
+        "name": "Basecamp Gunung Rinjani",
+        "elevationMdpl": 2526,
+        "latitude": -8.43666,
+        "longitude": 116.43813,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "rinjani-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 3126,
+        "latitude": -8.42366,
+        "longitude": 116.44813,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "rinjani-summit",
+        "name": "Puncak Gunung Rinjani",
+        "elevationMdpl": 3726,
+        "latitude": -8.41166,
+        "longitude": 116.45813,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3726 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "sago",
+    "mountain_name": "Gunung Sago",
+    "province": "Sumatera Barat",
+    "island": "Sumatera",
+    "elevation_mdpl": 2262,
+    "latitude": -0.32413,
+    "longitude": 100.67319,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Sago (2262 mdpl) di Sumatera Barat, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "sago-bc",
+        "name": "Basecamp Gunung Sago",
+        "elevationMdpl": 1062,
+        "latitude": -0.34913,
+        "longitude": 100.65319,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "sago-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1662,
+        "latitude": -0.33613,
+        "longitude": 100.66319,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "sago-summit",
+        "name": "Puncak Gunung Sago",
+        "elevationMdpl": 2262,
+        "latitude": -0.32413,
+        "longitude": 100.67319,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2262 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "salak",
+    "mountain_name": "Gunung Salak",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2211,
+    "latitude": -6.71606,
+    "longitude": 106.73357,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Salak (2211 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "salak-bc",
+        "name": "Basecamp Gunung Salak",
+        "elevationMdpl": 1011,
+        "latitude": -6.74106,
+        "longitude": 106.71357,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "salak-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1611,
+        "latitude": -6.72806,
+        "longitude": 106.72357,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "salak-summit",
+        "name": "Puncak Gunung Salak",
+        "elevationMdpl": 2211,
+        "latitude": -6.71606,
+        "longitude": 106.73357,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2211 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "semeru",
+    "mountain_name": "Gunung Semeru",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "elevation_mdpl": 3676,
+    "latitude": -8.10789,
+    "longitude": 112.92268,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Semeru (3676 mdpl) di Jawa Timur, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "semeru-bc",
+        "name": "Basecamp Gunung Semeru",
+        "elevationMdpl": 2476,
+        "latitude": -8.13289,
+        "longitude": 112.90268,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "semeru-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 3076,
+        "latitude": -8.11989,
+        "longitude": 112.91268,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "semeru-summit",
+        "name": "Puncak Gunung Semeru",
+        "elevationMdpl": 3676,
+        "latitude": -8.10789,
+        "longitude": 112.92268,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3676 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "sibayak",
+    "mountain_name": "Gunung Sibayak",
+    "province": "Sumatera Utara",
+    "island": "Sumatera",
+    "elevation_mdpl": 2212,
+    "latitude": 3.24736,
+    "longitude": 98.50061,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Sibayak (2212 mdpl) di Sumatera Utara, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "sibayak-bc",
+        "name": "Basecamp Gunung Sibayak",
+        "elevationMdpl": 1012,
+        "latitude": 3.22236,
+        "longitude": 98.48061,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "sibayak-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1612,
+        "latitude": 3.23536,
+        "longitude": 98.49061,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "sibayak-summit",
+        "name": "Puncak Gunung Sibayak",
+        "elevationMdpl": 2212,
+        "latitude": 3.24736,
+        "longitude": 98.50061,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2212 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "sibuatan",
+    "mountain_name": "Gunung Sibuatan",
+    "province": "Sumatera Utara",
+    "island": "Sumatera",
+    "elevation_mdpl": 2457,
+    "latitude": 2.91831,
+    "longitude": 98.42346,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Sibuatan (2457 mdpl) di Sumatera Utara, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "sibuatan-bc",
+        "name": "Basecamp Gunung Sibuatan",
+        "elevationMdpl": 1257,
+        "latitude": 2.89331,
+        "longitude": 98.40346,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "sibuatan-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1857,
+        "latitude": 2.90631,
+        "longitude": 98.41346,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "sibuatan-summit",
+        "name": "Puncak Gunung Sibuatan",
+        "elevationMdpl": 2457,
+        "latitude": 2.91831,
+        "longitude": 98.42346,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2457 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "sinabung",
+    "mountain_name": "Gunung Sinabung",
+    "province": "Sumatera Utara",
+    "island": "Sumatera",
+    "elevation_mdpl": 2450,
+    "latitude": 3.17142,
+    "longitude": 98.39063,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Sinabung (2450 mdpl) di Sumatera Utara, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "sinabung-bc",
+        "name": "Basecamp Gunung Sinabung",
+        "elevationMdpl": 1250,
+        "latitude": 3.14642,
+        "longitude": 98.37063,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "sinabung-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1850,
+        "latitude": 3.15942,
+        "longitude": 98.38063,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "sinabung-summit",
+        "name": "Puncak Gunung Sinabung",
+        "elevationMdpl": 2450,
+        "latitude": 3.17142,
+        "longitude": 98.39063,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2450 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "sindoro",
+    "mountain_name": "Gunung Sindoro",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 3153,
+    "latitude": -7.30052,
+    "longitude": 109.99724,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Sindoro (3153 mdpl) di Jawa Tengah, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "sindoro-bc",
+        "name": "Basecamp Gunung Sindoro",
+        "elevationMdpl": 1953,
+        "latitude": -7.32552,
+        "longitude": 109.97724,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "sindoro-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2553,
+        "latitude": -7.31252,
+        "longitude": 109.98724,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "sindoro-summit",
+        "name": "Puncak Gunung Sindoro",
+        "elevationMdpl": 3153,
+        "latitude": -7.30052,
+        "longitude": 109.99724,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3153 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "singgalang-tandiket",
+    "mountain_name": "Gunung Singgalang Tandiket",
+    "province": "Sumatera Barat",
+    "island": "Sumatera",
+    "elevation_mdpl": 2877,
+    "latitude": -0.38999,
+    "longitude": 100.33081,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Singgalang Tandiket (2877 mdpl) di Sumatera Barat, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "singgalang-tandiket-bc",
+        "name": "Basecamp Gunung Singgalang Tandiket",
+        "elevationMdpl": 1677,
+        "latitude": -0.41499,
+        "longitude": 100.31081,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "singgalang-tandiket-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2277,
+        "latitude": -0.40199,
+        "longitude": 100.32081,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "singgalang-tandiket-summit",
+        "name": "Puncak Gunung Singgalang Tandiket",
+        "elevationMdpl": 2877,
+        "latitude": -0.38999,
+        "longitude": 100.33081,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2877 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "slamet",
+    "mountain_name": "Gunung Slamet",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 3428,
+    "latitude": -7.23907,
+    "longitude": 109.21994,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Slamet (3428 mdpl) di Jawa Tengah, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "slamet-bc",
+        "name": "Basecamp Gunung Slamet",
+        "elevationMdpl": 2228,
+        "latitude": -7.26407,
+        "longitude": 109.19994,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "slamet-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2828,
+        "latitude": -7.25107,
+        "longitude": 109.20994,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "slamet-summit",
+        "name": "Puncak Gunung Slamet",
+        "elevationMdpl": 3428,
+        "latitude": -7.23907,
+        "longitude": 109.21994,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3428 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "soputan",
+    "mountain_name": "Gunung Soputan",
+    "province": "Sulawesi Utara",
+    "island": "Sulawesi",
+    "elevation_mdpl": 1809,
+    "latitude": 1.11252,
+    "longitude": 124.73499,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Soputan (1809 mdpl) di Sulawesi Utara, Sulawesi. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "soputan-bc",
+        "name": "Basecamp Gunung Soputan",
+        "elevationMdpl": 609,
+        "latitude": 1.08752,
+        "longitude": 124.71499,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "soputan-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1209,
+        "latitude": 1.10052,
+        "longitude": 124.72499,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "soputan-summit",
+        "name": "Puncak Gunung Soputan",
+        "elevationMdpl": 1809,
+        "latitude": 1.11252,
+        "longitude": 124.73499,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1809 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "sorikmarapi",
+    "mountain_name": "Gunung Sorikmarapi",
+    "province": "Sumatera Utara",
+    "island": "Sumatera",
+    "elevation_mdpl": 2145,
+    "latitude": 0.68603,
+    "longitude": 99.53929,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Sorikmarapi (2145 mdpl) di Sumatera Utara, Sumatera. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "sorikmarapi-bc",
+        "name": "Basecamp Gunung Sorikmarapi",
+        "elevationMdpl": 945,
+        "latitude": 0.66103,
+        "longitude": 99.51929,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "sorikmarapi-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1545,
+        "latitude": 0.67403,
+        "longitude": 99.52929,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "sorikmarapi-summit",
+        "name": "Puncak Gunung Sorikmarapi",
+        "elevationMdpl": 2145,
+        "latitude": 0.68603,
+        "longitude": 99.53929,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2145 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "sumbing",
+    "mountain_name": "Gunung Sumbing",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 3371,
+    "latitude": -7.38343,
+    "longitude": 110.07121,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Berat",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Sumbing (3371 mdpl) di Jawa Tengah, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "sumbing-bc",
+        "name": "Basecamp Gunung Sumbing",
+        "elevationMdpl": 2171,
+        "latitude": -7.40843,
+        "longitude": 110.05121,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "sumbing-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 2771,
+        "latitude": -7.39543,
+        "longitude": 110.06121,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "sumbing-summit",
+        "name": "Puncak Gunung Sumbing",
+        "elevationMdpl": 3371,
+        "latitude": -7.38343,
+        "longitude": 110.07121,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (3371 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "telomoyo",
+    "mountain_name": "Gunung Telomoyo",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 1894,
+    "latitude": -7.361,
+    "longitude": 110.39989,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Telomoyo (1894 mdpl) di Jawa Tengah, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "telomoyo-bc",
+        "name": "Basecamp Gunung Telomoyo",
+        "elevationMdpl": 694,
+        "latitude": -7.386,
+        "longitude": 110.37989,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "telomoyo-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1294,
+        "latitude": -7.373,
+        "longitude": 110.38989,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "telomoyo-summit",
+        "name": "Puncak Gunung Telomoyo",
+        "elevationMdpl": 1894,
+        "latitude": -7.361,
+        "longitude": 110.39989,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (1894 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "ungaran",
+    "mountain_name": "Gunung Ungaran",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "elevation_mdpl": 2050,
+    "latitude": -7.18724,
+    "longitude": 110.3445,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Ungaran (2050 mdpl) di Jawa Tengah, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "ungaran-bc",
+        "name": "Basecamp Gunung Ungaran",
+        "elevationMdpl": 850,
+        "latitude": -7.21224,
+        "longitude": 110.3245,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "ungaran-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1450,
+        "latitude": -7.19924,
+        "longitude": 110.3345,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "ungaran-summit",
+        "name": "Puncak Gunung Ungaran",
+        "elevationMdpl": 2050,
+        "latitude": -7.18724,
+        "longitude": 110.3445,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2050 mdpl)."
+      }
+    ]
+  },
+  {
+    "id": "wayang",
+    "mountain_name": "Gunung Wayang",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "elevation_mdpl": 2198,
+    "latitude": -7.21083,
+    "longitude": 107.64004,
+    "trail_name": "Jalur Utama",
+    "difficulty": "Sedang",
+    "trail_status": "Buka",
+    "simaksi_info": "Registrasi Resmi Basecamp",
+    "uploader_name": "Satu Elevasi",
+    "description": "Gunung Wayang (2198 mdpl) di Jawa Barat, Jawa. Koordinat puncak & referensi rute pendakian.",
+    "posts": [
+      {
+        "id": "wayang-bc",
+        "name": "Basecamp Gunung Wayang",
+        "elevationMdpl": 998,
+        "latitude": -7.23583,
+        "longitude": 107.62004,
+        "type": "basecamp",
+        "estimatedTime": "Start",
+        "notes": "Titik awal registrasi pendakian."
+      },
+      {
+        "id": "wayang-pos",
+        "name": "Pos Camp Utama",
+        "elevationMdpl": 1598,
+        "latitude": -7.22283,
+        "longitude": 107.63004,
+        "type": "camp",
+        "estimatedTime": "3 jam",
+        "notes": "Area istirahat & camp sebelum puncak."
+      },
+      {
+        "id": "wayang-summit",
+        "name": "Puncak Gunung Wayang",
+        "elevationMdpl": 2198,
+        "latitude": -7.21083,
+        "longitude": 107.64004,
+        "type": "summit",
+        "estimatedTime": "5 jam",
+        "notes": "Titik puncak (2198 mdpl)."
+      }
+    ]
+  }
+]

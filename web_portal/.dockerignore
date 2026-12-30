@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+test_server.py
+.git/
+.gitignore
+Dockerfile
+docker-compose.yml
+.dockerignore

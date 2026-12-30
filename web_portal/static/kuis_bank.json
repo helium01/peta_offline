@@ -1,0 +1,1102 @@
+[
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Gunung manakah yang merupakan puncak tertinggi di Pulau Jawa (3.676 mdpl)?",
+    "opts": [
+      "Gunung Slamet",
+      "Gunung Semeru",
+      "Gunung Arjuno",
+      "Gunung Raung"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Puncak tertinggi di Indonesia yang termasuk dalam Seven Summits Dunia adalah...",
+    "opts": [
+      "Gunung Kerinci",
+      "Puncak Jaya (Carstensz Pyramid)",
+      "Gunung Semeru",
+      "Gunung Binaiya"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Puncak tertinggi di Pulau Sumatera dengan ketinggian 3.805 mdpl adalah...",
+    "opts": [
+      "Gunung Leuser",
+      "Gunung Marapi",
+      "Gunung Kerinci",
+      "Gunung Dempo"
+    ],
+    "ans": 2
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Gunung Rinjani (3.726 mdpl) yang memiliki Danau Segara Anak terletak di provinsi...",
+    "opts": [
+      "Bali",
+      "Nusa Tenggara Timur",
+      "Nusa Tenggara Barat",
+      "Sulawesi Selatan"
+    ],
+    "ans": 2
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Gunung Latimojong (Bulu Rante Mario) adalah puncak tertinggi di pulau...",
+    "opts": [
+      "Kalimantan",
+      "Sulawesi",
+      "Papua",
+      "Maluku"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Gunung tertinggi di Provinsi Jawa Tengah dengan ketinggian 3.428 mdpl adalah...",
+    "opts": [
+      "Gunung Merbabu",
+      "Gunung Sindoro",
+      "Gunung Slamet",
+      "Gunung Lawu"
+    ],
+    "ans": 2
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Gunung tertinggi di Provinsi Jawa Barat (3.078 mdpl) adalah...",
+    "opts": [
+      "Gunung Gede",
+      "Gunung Pangrango",
+      "Gunung Ciremai",
+      "Gunung Cikuray"
+    ],
+    "ans": 2
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Puncak tertinggi di Pulau Bali (3.031 mdpl) adalah...",
+    "opts": [
+      "Gunung Batur",
+      "Gunung Abang",
+      "Gunung Batukaru",
+      "Gunung Agung"
+    ],
+    "ans": 3
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Puncak tertinggi di Kepulauan Maluku (3.027 mdpl) di Pulau Seram adalah...",
+    "opts": [
+      "Gunung Gamalama",
+      "Gunung Binaiya",
+      "Gunung Dukono",
+      "Gunung Salahutu"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Puncak Indonesia",
+    "q": "Puncak tertinggi di Kalimantan bagian Indonesia (Bukit Raya, 2.278 mdpl) berada di perbatasan...",
+    "opts": [
+      "Kalimantan Barat dan Kalimantan Tengah",
+      "Kalimantan Timur dan Kalimantan Selatan",
+      "Kalimantan Utara dan Sabah",
+      "Kalimantan Selatan dan Kalimantan Tengah"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Danau kawah tertinggi di Indonesia yang berada di kawasan Gunung Kerinci adalah...",
+    "opts": [
+      "Danau Ranau",
+      "Danau Gunung Tujuh",
+      "Danau Toba",
+      "Danau Maninjau"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Prau yang terkenal dengan pemandangan 'Golden Sunrise' terletak di kawasan dataran tinggi...",
+    "opts": [
+      "Bromo",
+      "Dieng",
+      "Tawangmangu",
+      "Puncak Bogor"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Tambora yang pernah meletus dahsyat pada tahun 1815 terletak di pulau...",
+    "opts": [
+      "Lombok",
+      "Sumbawa",
+      "Flores",
+      "Bali"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Ijen di Jawa Timur terkenal dengan fenomena alam langka berupa...",
+    "opts": [
+      "Gletser abadi",
+      "Blue Fire (Api Biru) belerang",
+      "Air terjun panas",
+      "Geyser lumpur"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Kelimutu di Nusa Tenggara Timur terkenal karena memiliki...",
+    "opts": [
+      "Danau kawah tiga warna",
+      "Sabana terluas di Jawa",
+      "Kawah lumpur Lapindo",
+      "Padang edelweis terluas di Sumatera"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Argopuro di Jawa Timur dikenal sebagai salah satu jalur pendakian terpanjang di Jawa dengan sabana luas bernama...",
+    "opts": [
+      "Sabana Ranu Kumbolo",
+      "Alun-Alun Suryakencana",
+      "Cikasur",
+      "Sabana Merbabu"
+    ],
+    "ans": 2
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Alun-Alun Suryakencana yang dipenuhi bunga edelweis berada di gunung...",
+    "opts": [
+      "Gunung Gede",
+      "Gunung Papandayan",
+      "Gunung Salak",
+      "Gunung Ciremai"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Tegal Alun dan Hutan Mati merupakan ikon wisata pendakian di gunung...",
+    "opts": [
+      "Gunung Cikuray",
+      "Gunung Papandayan",
+      "Gunung Guntur",
+      "Gunung Galunggung"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Merbabu terkenal memiliki jalur dengan pemandangan sabana luas, salah satu jalur populernya adalah...",
+    "opts": [
+      "Jalur Patak Banteng",
+      "Jalur Selo",
+      "Jalur Ranu Pani",
+      "Jalur Senaru"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Sindoro dan Gunung Sumbing sering dijuluki sebagai gunung kembar di Provinsi...",
+    "opts": [
+      "Jawa Barat",
+      "Jawa Tengah",
+      "Jawa Timur",
+      "DI Yogyakarta"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Lawu terletak di perbatasan antara dua provinsi, yaitu...",
+    "opts": [
+      "Jawa Barat dan Jawa Tengah",
+      "Jawa Tengah dan Jawa Timur",
+      "Jawa Timur dan Bali",
+      "Banten dan Jawa Barat"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Puncak Sejati dengan jalur ekstrem meniti punggungan sempit terdapat di gunung...",
+    "opts": [
+      "Gunung Raung",
+      "Gunung Andong",
+      "Gunung Penanggungan",
+      "Gunung Ungaran"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Dempo (3.159 mdpl) merupakan puncak tertinggi di provinsi...",
+    "opts": [
+      "Sumatera Barat",
+      "Sumatera Selatan",
+      "Bengkulu",
+      "Lampung"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Sibayak dan Gunung Sinabung berada di Provinsi...",
+    "opts": [
+      "Aceh",
+      "Sumatera Utara",
+      "Sumatera Barat",
+      "Riau"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Geografi Gunung",
+    "q": "Gunung Halau-Halau (1.901 mdpl) adalah puncak tertinggi di Pegunungan Meratus, provinsi...",
+    "opts": [
+      "Kalimantan Timur",
+      "Kalimantan Selatan",
+      "Kalimantan Barat",
+      "Kalimantan Utara"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Gerbang pendakian resmi paling terkenal menuju Gunung Semeru adalah...",
+    "opts": [
+      "Selo",
+      "Ranu Pani",
+      "Cibodas",
+      "Bambangan"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Basecamp Bambangan merupakan jalur pendakian paling populer menuju puncak...",
+    "opts": [
+      "Gunung Slamet",
+      "Gunung Sindoro",
+      "Gunung Merbabu",
+      "Gunung Sumbing"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Jalur Senaru dan Sembalun adalah dua jalur utama pendakian gunung...",
+    "opts": [
+      "Gunung Agung",
+      "Gunung Tambora",
+      "Gunung Rinjani",
+      "Gunung Batur"
+    ],
+    "ans": 2
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Jalur Kersik Tuo merupakan jalur resmi yang paling umum digunakan untuk mendaki...",
+    "opts": [
+      "Gunung Leuser",
+      "Gunung Kerinci",
+      "Gunung Marapi",
+      "Gunung Dempo"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Basecamp Patak Banteng, Dieng, dan Dwarawati adalah jalur menuju puncak...",
+    "opts": [
+      "Gunung Andong",
+      "Gunung Prau",
+      "Gunung Ungaran",
+      "Gunung Telomoyo"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Jalur Cibodas, Gunung Putri, dan Selabintana adalah jalur resmi menuju...",
+    "opts": [
+      "Gunung Gede Pangrango",
+      "Gunung Ciremai",
+      "Gunung Halimun Salak",
+      "Gunung Cikuray"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Basecamp Cemoro Sewu dan Cemoro Kandang adalah jalur populer menuju puncak...",
+    "opts": [
+      "Gunung Merapi",
+      "Gunung Lawu",
+      "Gunung Wilis",
+      "Gunung Butak"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Jalur Kalibaru dan Sumberwringin dikenal sebagai jalur pendakian menuju...",
+    "opts": [
+      "Gunung Raung",
+      "Gunung Ijen",
+      "Gunung Argopuro",
+      "Gunung Semeru"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Jalur Tretes, Lawang, dan Purwosari merupakan jalur pendakian menuju...",
+    "opts": [
+      "Gunung Arjuno-Welirang",
+      "Gunung Kelud",
+      "Gunung Bromo",
+      "Gunung Anjasmoro"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Basecamp Kledung berada di antara dua gunung besar di Jawa Tengah, yaitu...",
+    "opts": [
+      "Merapi dan Merbabu",
+      "Sindoro dan Sumbing",
+      "Slamet dan Prau",
+      "Lawu dan Wilis"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Jalur Linggarjati, Palutungan, dan Apuy adalah jalur resmi menuju puncak...",
+    "opts": [
+      "Gunung Ciremai",
+      "Gunung Papandayan",
+      "Gunung Guntur",
+      "Gunung Tampomas"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Jalur Pemalang dan Sawit dikenal sebagai rute pendakian menuju...",
+    "opts": [
+      "Gunung Andong",
+      "Gunung Ungaran",
+      "Gunung Merbabu",
+      "Gunung Muria"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Danau indah di ketinggian ±2.389 mdpl yang menjadi tempat camp favorit di jalur Semeru adalah...",
+    "opts": [
+      "Segara Anak",
+      "Ranu Kumbolo",
+      "Telaga Warna",
+      "Ranu Regulo"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Kalimati di jalur Gunung Semeru berfungsi sebagai...",
+    "opts": [
+      "Basecamp awal",
+      "Pos terakhir area camp sebelum summit attack",
+      "Sumber air panas",
+      "Kawah aktif"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Pelawangan Sembalun adalah area camp ikonik sebelum summit di gunung...",
+    "opts": [
+      "Gunung Rinjani",
+      "Gunung Agung",
+      "Gunung Tambora",
+      "Gunung Binaiya"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Pos 1 hingga Pos 5 pada jalur pendakian berfungsi utama sebagai...",
+    "opts": [
+      "Tempat berjualan makanan wajib",
+      "Titik cek lokasi, istirahat, dan orientasi navigasi",
+      "Tempat parkir motor",
+      "Area pembuangan sampah"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Apa kepanjangan dari SIMAKSI dalam dunia pendakian Indonesia?",
+    "opts": [
+      "Surat Izin Masuk Kawasan Konservasi",
+      "Sistem Informasi Manajemen Akses Gunung",
+      "Surat Izin Mendaki Gunung Nasional",
+      "Standar Keamanan Akses Pendaki"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Mengapa pendaki wajib melapor kembali ke basecamp setelah turun gunung?",
+    "opts": [
+      "Untuk mengambil suvenir",
+      "Agar petugas memastikan semua pendaki turun dengan selamat",
+      "Untuk membayar denda",
+      "Untuk mengisi ulang baterai"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Gunung yang cocok untuk pendaki pemula karena jalur pendek (±2–3 jam) di Jawa Tengah adalah...",
+    "opts": [
+      "Gunung Raung",
+      "Gunung Andong",
+      "Gunung Argopuro",
+      "Gunung Kerinci"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Jalur & Basecamp",
+    "q": "Gunung Penanggungan (1.653 mdpl) yang memiliki banyak situs candi purbakala terletak di...",
+    "opts": [
+      "Jawa Barat",
+      "Jawa Tengah",
+      "Jawa Timur",
+      "Bali"
+    ],
+    "ans": 2
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Jika tersesat di jalur pendakian, langkah pertama metode S.T.O.P adalah 'S' yang berarti...",
+    "opts": [
+      "Sprint (lari mencari jalan)",
+      "Stop (berhenti, tenang, jangan panik)",
+      "Signal (nyalakan api besar)",
+      "Sleep (langsung tidur)"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Dalam metode S.T.O.P, huruf 'T' berarti...",
+    "opts": [
+      "Think (berpikir jernih dan evaluasi situasi)",
+      "Travel (terus berjalan cepat)",
+      "Turn (kembali tanpa melihat peta)",
+      "Talk (berteriak terus-menerus)"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Dalam metode S.T.O.P, huruf 'O' berarti...",
+    "opts": [
+      "Open (buka semua bekal)",
+      "Observe (amati sekitar, tanda jalur, dan cuaca)",
+      "Order (pesan bantuan lewat sinyal)",
+      "Out (keluar dari hutan secepatnya)"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Dalam metode S.T.O.P, huruf 'P' berarti...",
+    "opts": [
+      "Plan (susun rencana terbaik: tunggu bantuan atau kembali aman)",
+      "Push (paksa naik ke puncak)",
+      "Pack (bongkar seluruh tas)",
+      "Pass (lewati jalur terjal)"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Kesehatan Gunung",
+    "q": "Gejala menggigil hebat, bicara melantur, dan tubuh kaku akibat suhu dingin ekstrem disebut...",
+    "opts": [
+      "Dehidrasi",
+      "Hipotermia",
+      "AMS ringan",
+      "Heatstroke"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Kesehatan Gunung",
+    "q": "Pertolongan pertama yang paling tepat untuk pendaki yang mengalami hipotermia adalah...",
+    "opts": [
+      "Siram air dingin agar sadar",
+      "Ganti baju basah dengan kering, masukkan sleeping bag, beri minuman hangat",
+      "Paksa lari di tempat",
+      "Biarkan tidur di luar tenda"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Kesehatan Gunung",
+    "q": "Sakit kepala, mual, pusing, dan sesak napas akibat kurang oksigen di ketinggian disebut...",
+    "opts": [
+      "AMS (Acute Mountain Sickness)",
+      "Kram otot",
+      "Hipotermia",
+      "Alergi dingin"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Kesehatan Gunung",
+    "q": "Jika rekan pendaki mengalami gejala AMS berat (sempoyongan, sesak saat istirahat), tindakan paling aman adalah...",
+    "opts": [
+      "Terus paksa naik ke puncak",
+      "Segera turun ke ketinggian lebih rendah",
+      "Beri kopi kental dan lanjut jalan",
+      "Tidur di puncak"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Nomor darurat resmi BASARNAS untuk operasi pencarian dan pertolongan di Indonesia adalah...",
+    "opts": [
+      "110",
+      "115",
+      "113",
+      "118"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Sinyal darurat internasional menggunakan peluit atau senter dilakukan dengan pola...",
+    "opts": [
+      "1 kali tiap 5 menit",
+      "3 kali tiupan/kedipan berulang dengan jeda",
+      "10 kali tanpa henti",
+      "2 kali saja"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Saat terjadi badai petir di puncak atau punggungan terbuka, tindakan paling aman adalah...",
+    "opts": [
+      "Berdiri di titik tertinggi sambil memegang trekking pole metal",
+      "Segera turun ke area lebih rendah, jauhi pohon tinggi dan benda logam",
+      "Berteduh tepat di bawah pohon tunggal tertinggi",
+      "Mengangkat HP ke atas untuk cari sinyal"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Mengapa memakai selimut darurat (emergency blanket / foil) efektif mencegah hipotermia?",
+    "opts": [
+      "Memantulkan kembali panas tubuh dan menahan angin",
+      "Menyerap air hujan",
+      "Menghasilkan listrik",
+      "Sebagai pengganti kompor"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Tempat yang paling BERBAHAYA untuk mendirikan tenda adalah...",
+    "opts": [
+      "Tanah datar terlindung pohon",
+      "Aliran sungai kering / dasar lembah sempit (rawan banjir bandang)",
+      "Area camp resmi basecamp",
+      "Punggung bukit yang datar dan landai"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Mengapa tidak boleh menyalakan kompor gas di dalam tenda yang tertutup rapat?",
+    "opts": [
+      "Membuat makanan tidak matang",
+      "Risiko keracunan karbon monoksida (CO) dan kebakaran tenda",
+      "Kompor jadi cepat dingin",
+      "Mengurangi daya baterai headlamp"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Apa tanda utama seseorang mulai mengalami dehidrasi di gunung?",
+    "opts": [
+      "Urine berwarna kuning pekat, pusing, dan bibir kering",
+      "Badan terasa sangat hangat",
+      "Selalu ingin tertawa",
+      "Kuku berubah biru"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Fungsi utama membawa peluit di tali dada tas carrier adalah...",
+    "opts": [
+      "Untuk memanggil hewan liar",
+      "Sebagai alat sinyal darurat yang terdengar lebih jauh dari teriakan",
+      "Hiasan tas saja",
+      "Mengusir kabut"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Istilah 'Summit Attack' dalam pendakian gunung berarti...",
+    "opts": [
+      "Menyerang pos pendakian",
+      "Perjalanan akhir menuju puncak (biasanya dini hari) dari pos camp terakhir",
+      "Turun gunung dengan berlari",
+      "Membersihkan sampah di puncak"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Mengapa summit attack umumnya dimulai pada dini hari (pukul 02.00–04.00)?",
+    "opts": [
+      "Agar bisa mengejar sunrise dan cuaca pagi cenderung lebih cerah",
+      "Karena jalur ditutup siang hari",
+      "Agar lebih hemat air",
+      "Supaya tidak terlihat petugas"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Jarak aman antar anggota rombongan saat mendaki di jalur berkabut tebal sebaiknya...",
+    "opts": [
+      "Terpisah 1 km agar cepat",
+      "Tetap dalam jangkauan pandang/suara dan ada sweeper di belakang",
+      "Jalan sendiri-sendiri ke puncak",
+      "Berlari meninggalkan yang lambat"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Keselamatan",
+    "q": "Peran 'Sweeper' dalam tim pendakian adalah...",
+    "opts": [
+      "Berjalan paling depan membuka jalur",
+      "Berjalan paling belakang memastikan tidak ada anggota yang tertinggal",
+      "Membawa semua tenda sendirian",
+      "Menjaga basecamp"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Berapa batas aman beban carrier yang disarankan dibanding berat badan pendaki?",
+    "opts": [
+      "Maksimal 20–25% berat badan",
+      "Minimal 50% berat badan",
+      "Selalu di atas 30 kg",
+      "Bebas tanpa batas"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Pakaian Mendaki",
+    "q": "Sistem berpakaian 3 lapis (layering) saat mendaki terdiri dari...",
+    "opts": [
+      "Kaos katun, jeans, jas hujan",
+      "Base layer, mid layer (insulasi), outer layer (wind/waterproof)",
+      "Jaket tebal saja tanpa dalaman",
+      "Jas hujan plastik dan celana pendek"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Mengapa bahan pakaian katun (cotton) tidak disarankan untuk mendaki gunung?",
+    "opts": [
+      "Terlalu mahal",
+      "Menyerap keringat/air dan lama kering sehingga memicu dingin",
+      "Terlalu licin di jalur",
+      "Tidak boleh oleh pengelola basecamp"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Bahan pakaian terbaik untuk base layer pendakian karena cepat kering (quick-dry) adalah...",
+    "opts": [
+      "Denim/Jeans",
+      "Polyester / Merino Wool",
+      "Katun tebal",
+      "Sutra"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Cara menata barang (packing) di dalam carrier yang benar adalah...",
+    "opts": [
+      "Barang paling berat ditaruh paling bawah",
+      "Barang ringan (sleeping bag) di dasar, barang berat di tengah dekat punggung",
+      "Semua barang berat di bagian paling atas",
+      "Barang elektronik ditaruh di luar tanpa pelindung"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Fungsi utama 'Dry Bag' atau trash bag pelapis di dalam carrier adalah...",
+    "opts": [
+      "Menjaga pakaian dan sleeping bag tetap kering saat hujan deras",
+      "Menambah berat tas",
+      "Sebagai bantal keras",
+      "Tempat memasak air"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Mengapa sepatu gunung (hiking boots) disarankan memiliki sol ber-grip dalam dan melindungi mata kaki?",
+    "opts": [
+      "Agar tampak keren di foto",
+      "Mencegah tergelincir di jalur licin dan mengurangi risiko keseleo",
+      "Supaya lebih berat saat jalan",
+      "Agar tidak perlu kaus kaki"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Fungsi utama penggunaan 'Trekking Pole' saat menuruni gunung adalah...",
+    "opts": [
+      "Mengurangi beban benturan pada lutut dan menjaga keseimbangan",
+      "Menambah kecepatan lari",
+      "Menggantikan tali tenda saja",
+      "Mengukur suhu udara"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Mengapa 'Headlamp' lebih disarankan daripada senter genggam biasa saat mendaki?",
+    "opts": [
+      "Lebih boros baterai",
+      "Kedua tangan tetap bebas berpegangan pada akar/batu atau trekking pole",
+      "Tidak bisa dimatikan",
+      "Hanya menyala di siang hari"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Fungsi 'Matras' (foam/inflatable) di bawah sleeping bag saat tidur di tenda adalah...",
+    "opts": [
+      "Menyekat dinginnya tanah agar panas tubuh tidak terserap ke bawah",
+      "Membuat tenda lebih tinggi",
+      "Sebagai pengganti flysheet",
+      "Menampung air embun"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Bagian luar tenda yang berfungsi menahan hujan dan angin pada tenda double-layer disebut...",
+    "opts": [
+      "Inner tent",
+      "Flysheet / Outer",
+      "Footprint",
+      "Frame alloy"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Alas tambahan yang dipasang di bawah lantai tenda untuk melindungi dari batu tajam dan rembesan air disebut...",
+    "opts": [
+      "Footprint / Groundsheet",
+      "Sleeping pad",
+      "Gaiter",
+      "Vestibule"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Pelindung kaki bagian bawah (dari mata kaki hingga betis) untuk mencegah pasir, kerikil, atau pacet masuk ke sepatu disebut...",
+    "opts": [
+      "Gaiter",
+      "Ponco",
+      "Buff",
+      "Balaclava"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Mengapa membawa baterai cadangan atau powerbank di gunung harus disimpan di tempat hangat (misal saku dalam)?",
+    "opts": [
+      "Agar lebih ringan",
+      "Suhu dingin ekstrem mempercepat habisnya daya baterai lithium",
+      "Supaya tidak hilang di tenda",
+      "Agar bisa menangkap sinyal"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Logistik & Air",
+    "q": "Makanan pendakian yang paling praktis, ringan, dan cepat menghasilkan energi saat mendaki adalah...",
+    "opts": [
+      "Buah semangka utuh",
+      "Oatmeal, kurma, cokelat, kacang-kacangan, dan mi instan",
+      "Es batu dan minuman bersoda",
+      "Makanan kaleng berat dalam jumlah banyak"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Logistik & Air",
+    "q": "Berapa estimasi kebutuhan air minum rata-rata per orang per hari saat mendaki gunung tropis?",
+    "opts": [
+      "0,5 liter",
+      "2 hingga 3 liter",
+      "10 liter",
+      "Tidak perlu minum jika dingin"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Mengapa kompor windproof (seperti kompor mawar/ultralight) sangat berguna di gunung?",
+    "opts": [
+      "Api tidak mudah mati tertiup angin kencang saat memasak di camp",
+      "Bisa menyala tanpa gas",
+      "Sekaligus menjadi senter",
+      "Tidak menghasilkan panas"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Apa fungsi 'Rain Cover' pada tas carrier?",
+    "opts": [
+      "Melindungi bagian luar tas dari hujan dan lumpur",
+      "Menggantikan tenda",
+      "Menambah kapasitas tas",
+      "Menjaga air minum tetap dingin"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Jika tenda bocor atau terpal darurat dibutuhkan di jalur, perlengkapan multifungsi yang biasa dibawa pendaki adalah...",
+    "opts": [
+      "Flysheet + tali prusik",
+      "Kipas angin portable",
+      "Payung lipat kecil",
+      "Selimut katun"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Perlengkapan",
+    "q": "Mengapa memakai sandal jepit untuk mendaki gunung berbatu dan licin sangat tidak disarankan?",
+    "opts": [
+      "Terlalu mahal",
+      "Rentan putus, licin, dan tidak melindungi jari/pergelangan kaki dari cedera",
+      "Terlalu berat",
+      "Tidak bisa basah"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Etika Pendakian",
+    "q": "Apa arti prinsip utama pendaki 'Leave No Trace'?",
+    "opts": [
+      "Mendaki tanpa membawa kompas",
+      "Tidak meninggalkan sampah dan tidak merusak alam",
+      "Hanya mendaki saat musim kemarau",
+      "Tidak mendirikan tenda di pos camp"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Etika Pendakian",
+    "q": "Saat berpapasan di jalur tanjakan sempit, siapa yang sebaiknya diprioritaskan lewat?",
+    "opts": [
+      "Pendaki yang sedang turun",
+      "Pendaki yang sedang naik",
+      "Pendaki dengan tas paling kecil",
+      "Siapa yang paling cepat"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Etika Pendakian",
+    "q": "Mengapa memetik bunga Edelweis (Anaphalis javanica) di gunung dilarang keras?",
+    "opts": [
+      "Karena beracun",
+      "Dilindungi undang-undang karena langka dan penting bagi ekosistem gunung",
+      "Karena cepat layu dalam 1 menit",
+      "Hanya boleh dipetik oleh guide"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Etika Pendakian",
+    "q": "Sampah organik seperti kulit pisang atau sisa sayur di gunung sebaiknya...",
+    "opts": [
+      "Dibuang sembarangan di semak jalur",
+      "Dibawa turun kembali karena lambat terurai di suhu dingin dan mengundang satwa",
+      "Dibakar di dalam tenda",
+      "Dikubur di sumber air"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Etika Pendakian",
+    "q": "Aturan jarak aman saat buang air besar (cat hole) dari sumber air atau sungai di gunung adalah minimal...",
+    "opts": [
+      "1 meter",
+      "50–60 meter",
+      "Tepat di pinggir aliran air",
+      "Di dalam jalur utama"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Navigasi Offline",
+    "q": "Format file jalur GPS yang paling umum dipakai di aplikasi peta offline seperti Organic Maps/OsmAnd adalah...",
+    "opts": [
+      "MP3",
+      "GPX",
+      "DOCX",
+      "CSV"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Navigasi Offline",
+    "q": "Apa fungsi garis kontur pada peta topografi gunung?",
+    "opts": [
+      "Menunjukkan batas provinsi",
+      "Menunjukkan ketinggian dan kecuraman lereng medan",
+      "Menunjukkan lokasi warung",
+      "Menunjukkan arah angin"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Navigasi Offline",
+    "q": "Jika garis kontur pada peta topografi terlihat sangat rapat, artinya medan tersebut...",
+    "opts": [
+      "Datar dan landai",
+      "Sangat curam atau terjal",
+      "Berupa danau luas",
+      "Berupa jalan aspal"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Navigasi Offline",
+    "q": "Agar peta offline tetap berfungsi saat di gunung tanpa sinyal seluler, hal wajib yang harus dilakukan sebelum berangkat adalah...",
+    "opts": [
+      "Menghapus semua aplikasi peta",
+      "Mengunduh peta wilayah (offline map) dan file GPX jalur saat masih ada WiFi/sinyal",
+      "Mematikan GPS di HP",
+      "Mengaktifkan mode pesawat sebelum download peta"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Navigasi Offline",
+    "q": "Sudut arah yang diukur searah jarum jam dari Utara pada kompas navigasi disebut...",
+    "opts": [
+      "Elevasi",
+      "Azimut",
+      "Prominence",
+      "Latitude"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Pengetahuan Gunung",
+    "q": "Istilah 'mdpl' yang sering dipakai untuk menyatakan ketinggian gunung adalah singkatan dari...",
+    "opts": [
+      "Meter Dari Puncak Langit",
+      "Meter Di Atas Permukaan Laut",
+      "Milimeter Dalam Peta Lokal",
+      "Meter Dasar Pulau Laut"
+    ],
+    "ans": 1
+  },
+  {
+    "cat": "Pengetahuan Gunung",
+    "q": "Batas ketinggian tempat tumbuhnya pepohonan tinggi sebelum berubah menjadi semak/batuan terbuka di gunung disebut...",
+    "opts": [
+      "Tree line (Batas Pohon)",
+      "Sea level",
+      "Snow line",
+      "Basecamp"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Pengetahuan Gunung",
+    "q": "Istilah 'Tektok' di kalangan pendaki Indonesia berarti...",
+    "opts": [
+      "Mendaki naik dan langsung turun di hari yang sama tanpa menginap/camp",
+      "Memasang tenda selama seminggu",
+      "Mendaki sambil merekam video TikTok saja",
+      "Memasak di pos 1"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Pengetahuan Gunung",
+    "q": "Istilah 'Bivak' dalam pendakian gunung berarti...",
+    "opts": [
+      "Tempat berlindung darurat sementara di alam bebas",
+      "Jenis sepatu gunung",
+      "Nama alat masak",
+      "Surat izin mendaki"
+    ],
+    "ans": 0
+  },
+  {
+    "cat": "Pengetahuan Gunung",
+    "q": "Sifat perubahan suhu udara di gunung setiap naik 100 meter ketinggian rata-rata adalah...",
+    "opts": [
+      "Naik sekitar 2°C",
+      "Turun sekitar 0,6°C",
+      "Selalu tetap sama dengan pantai",
+      "Turun 10°C setiap 100 meter"
+    ],
+    "ans": 1
+  }
+]
