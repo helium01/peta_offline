@@ -662,6 +662,60 @@
       opacity: 0.4;
       cursor: not-allowed;
     }
+    .quote-carousel-wrap {
+      background: var(--emerald-50);
+      border: 1px solid var(--emerald-100);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    .quote-carousel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .quote-carousel-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      gap: 12px;
+    }
+    .quote-carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+    .quote-slide {
+      flex: 0 0 100%;
+      scroll-snap-align: start;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .quote-dots {
+      display: flex;
+      gap: 6px;
+      justify-content: center;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .quote-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      border: none;
+      padding: 0;
+      background: rgba(14, 40, 38, 0.2);
+      transition: width 0.2s ease, background 0.2s ease;
+    }
+    .quote-dot.active {
+      width: 22px;
+      background: var(--accent);
+    }
     .faq-item {
       border: 1px solid var(--border);
       border-radius: 12px;
@@ -2445,18 +2499,21 @@
         </div>
       </div>
 
-      <div id="dirQuoteBanner" class="info-banner" style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:20px;">
-        <img src="/static/images/mascot.webp" alt="Maskot Satu Elevasi" loading="lazy" style="width:48px; height:48px; border-radius:50%; object-fit:cover; border:2px solid var(--border); flex-shrink:0; background:#fff;" />
-        <div style="flex:1; min-width:200px;">
-          <span class="badge" style="margin-bottom:6px;">Kata Alam Hari Ini</span>
-          <div id="dirQuoteText" style="font-style:italic; font-weight:600; color:var(--navy); font-size:0.98rem; line-height:1.5;"></div>
-          <div id="dirQuoteAuthor" style="font-size:0.82rem; color:var(--muted); margin-top:4px;"></div>
+      <div id="dirQuoteBanner" class="quote-carousel-wrap">
+        <div class="quote-carousel-head">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="badge">Kata Alam Hari Ini</span>
+            <span id="dirQuoteCounter" style="font-size:0.78rem; font-weight:700; color:var(--muted);">1 / 1</span>
+          </div>
+          <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+            <button class="page-btn" id="prevDirQuoteBtn" type="button" aria-label="Kata Sebelumnya">&lsaquo;</button>
+            <button class="page-btn" id="nextDirQuoteBtn" type="button" aria-label="Kata Berikutnya">&rsaquo;</button>
+            <button class="btn btn-accent btn-sm" id="dirQuotePosterBtn" type="button">Poster Story</button>
+            <button class="btn btn-primary btn-sm" type="button" onclick="switchTab('quotes')">Semua Kata Alam</button>
+          </div>
         </div>
-        <div style="display:flex; gap:6px; flex-wrap:wrap;">
-          <button class="btn btn-outline btn-sm" id="nextDirQuoteBtn" type="button">Ganti Kata</button>
-          <button class="btn btn-accent btn-sm" id="dirQuotePosterBtn" type="button">Poster Story</button>
-          <button class="btn btn-primary btn-sm" type="button" onclick="switchTab('quotes')">Semua Kata Alam</button>
-        </div>
+        <div class="quote-carousel-track" id="dirQuoteTrack"></div>
+        <div class="quote-dots" id="dirQuoteDots"></div>
       </div>
 
       <div id="adSlotHome" class="adsense-wrap"></div>
@@ -4728,6 +4785,22 @@
       directoryGrid.scrollBy({ left: 336, behavior: "smooth" });
     });
 
+    function getCompactPageWindow(current, total) {
+      if (total <= 5) {
+        return Array.from({ length: total }, (_, i) => i + 1);
+      }
+      const items = [1];
+      let start = Math.max(2, current - 1);
+      let end = Math.min(total - 1, current + 1);
+      if (current <= 2) { start = 2; end = 3; }
+      if (current >= total - 1) { start = total - 2; end = total - 1; }
+      if (start > 2) items.push("...");
+      for (let i = start; i <= end; i++) items.push(i);
+      if (end < total - 1) items.push("...");
+      items.push(total);
+      return items;
+    }
+
     function renderDirectory(resetPage = false) {
       if (resetPage) dirCurrentPage = 1;
       const q = dirSearchInput.value.trim().toLowerCase();
@@ -4758,8 +4831,12 @@
 
         if (totalPages > 1) {
           let pHtml = `<button type="button" class="page-btn" ${dirCurrentPage === 1 ? "disabled" : ""} onclick="goDirPage(${dirCurrentPage - 1})">&lsaquo;</button>`;
-          for (let i = 1; i <= totalPages; i++) {
-            pHtml += `<button type="button" class="page-btn ${i === dirCurrentPage ? "active" : ""}" onclick="goDirPage(${i})">${i}</button>`;
+          for (const item of getCompactPageWindow(dirCurrentPage, totalPages)) {
+            if (item === "...") {
+              pHtml += `<span style="padding:0 4px; color:var(--muted);">...</span>`;
+            } else {
+              pHtml += `<button type="button" class="page-btn ${item === dirCurrentPage ? "active" : ""}" onclick="goDirPage(${item})">${item}</button>`;
+            }
           }
           pHtml += `<button type="button" class="page-btn" ${dirCurrentPage === totalPages ? "disabled" : ""} onclick="goDirPage(${dirCurrentPage + 1})">&rsaquo;</button>`;
           dirPaginationEl.innerHTML = pHtml;
@@ -5475,7 +5552,16 @@
               paginationEl.appendChild(b);
             };
             addBtn("&lsaquo;", currentPage - 1, currentPage === 1, false);
-            for (let i = 1; i <= totalPages; i++) addBtn(String(i), i, false, i === currentPage);
+            for (const item of getCompactPageWindow(currentPage, totalPages)) {
+              if (item === "...") {
+                const dots = document.createElement("span");
+                dots.textContent = "...";
+                dots.style.cssText = "padding:0 4px; color:var(--muted);";
+                paginationEl.appendChild(dots);
+              } else {
+                addBtn(String(item), item, false, item === currentPage);
+              }
+            }
             addBtn("&rsaquo;", currentPage + 1, currentPage === totalPages, false);
           }
         } else {
@@ -7773,18 +7859,76 @@
 
     let liveNatureQuotes = [...NATURE_QUOTES];
     let dirQuoteIdx = 0;
-    function renderDirQuote() {
-      if (!liveNatureQuotes.length) return;
-      const q = liveNatureQuotes[dirQuoteIdx % liveNatureQuotes.length];
-      document.getElementById("dirQuoteText").textContent = `"${q.quote}"`;
-      document.getElementById("dirQuoteAuthor").textContent = `— ${q.author} • ${q.tag}`;
+    let dirQuoteAutoTimer = null;
+    const dirQuoteTrack = document.getElementById("dirQuoteTrack");
+    const dirQuoteDots = document.getElementById("dirQuoteDots");
+    const dirQuoteCounter = document.getElementById("dirQuoteCounter");
+
+    function updateDirQuoteActiveUI() {
+      const total = liveNatureQuotes.length;
+      if (!total) return;
+      if (dirQuoteCounter) dirQuoteCounter.textContent = `${dirQuoteIdx + 1} / ${total}`;
+      if (dirQuoteDots) {
+        Array.from(dirQuoteDots.children).forEach((dot, idx) => {
+          dot.classList.toggle("active", idx === dirQuoteIdx);
+        });
+      }
     }
-    document.getElementById("nextDirQuoteBtn").addEventListener("click", () => {
-      if (!liveNatureQuotes.length) return;
-      dirQuoteIdx = (dirQuoteIdx + 1) % liveNatureQuotes.length;
-      renderDirQuote();
-    });
+
+    function goDirQuoteSlide(idx) {
+      const total = liveNatureQuotes.length;
+      if (!total || !dirQuoteTrack) return;
+      dirQuoteIdx = ((idx % total) + total) % total;
+      dirQuoteTrack.scrollTo({ left: dirQuoteIdx * dirQuoteTrack.clientWidth, behavior: "smooth" });
+      updateDirQuoteActiveUI();
+    }
+
+    function renderDirQuote() {
+      if (!liveNatureQuotes.length || !dirQuoteTrack) return;
+      if (dirQuoteIdx >= liveNatureQuotes.length) dirQuoteIdx = 0;
+      dirQuoteTrack.innerHTML = liveNatureQuotes.map((q) => `
+        <div class="quote-slide">
+          <img src="/static/images/mascot.webp" alt="Maskot Satu Elevasi" loading="lazy" style="width:48px; height:48px; border-radius:50%; object-fit:cover; border:2px solid var(--border); flex-shrink:0; background:#fff;" />
+          <div style="flex:1; min-width:200px;">
+            <div style="font-style:italic; font-weight:600; color:var(--navy); font-size:0.98rem; line-height:1.5;">"${q.quote}"</div>
+            <div style="font-size:0.82rem; color:var(--muted); margin-top:4px;">— ${q.author} • ${q.tag}</div>
+          </div>
+        </div>
+      `).join("");
+      if (dirQuoteDots) {
+        dirQuoteDots.innerHTML = liveNatureQuotes.map((_, idx) =>
+          `<button type="button" class="quote-dot${idx === dirQuoteIdx ? " active" : ""}" aria-label="Kutipan ${idx + 1}" onclick="goDirQuoteSlide(${idx})"></button>`
+        ).join("");
+      }
+      updateDirQuoteActiveUI();
+    }
+
+    dirQuoteTrack?.addEventListener("scroll", () => {
+      if (!dirQuoteTrack.clientWidth) return;
+      const idx = Math.round(dirQuoteTrack.scrollLeft / dirQuoteTrack.clientWidth);
+      if (idx !== dirQuoteIdx && idx >= 0 && idx < liveNatureQuotes.length) {
+        dirQuoteIdx = idx;
+        updateDirQuoteActiveUI();
+      }
+    }, { passive: true });
+
+    document.getElementById("prevDirQuoteBtn")?.addEventListener("click", () => goDirQuoteSlide(dirQuoteIdx - 1));
+    document.getElementById("nextDirQuoteBtn")?.addEventListener("click", () => goDirQuoteSlide(dirQuoteIdx + 1));
+
+    function startDirQuoteAuto() {
+      clearInterval(dirQuoteAutoTimer);
+      dirQuoteAutoTimer = setInterval(() => {
+        if (liveNatureQuotes.length > 1 && document.getElementById("view-directory")?.classList.contains("active")) {
+          goDirQuoteSlide(dirQuoteIdx + 1);
+        }
+      }, 6000);
+    }
+    const dirQuoteBannerEl = document.getElementById("dirQuoteBanner");
+    dirQuoteBannerEl?.addEventListener("mouseenter", () => clearInterval(dirQuoteAutoTimer));
+    dirQuoteBannerEl?.addEventListener("mouseleave", startDirQuoteAuto);
+    dirQuoteBannerEl?.addEventListener("touchstart", () => clearInterval(dirQuoteAutoTimer), { passive: true });
     renderDirQuote();
+    startDirQuoteAuto();
 
     document.getElementById("dirQuotePosterBtn")?.addEventListener("click", () => {
       const q = liveNatureQuotes[dirQuoteIdx % liveNatureQuotes.length];
