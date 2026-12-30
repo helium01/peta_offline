@@ -262,7 +262,7 @@ def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:
             )
         if "image_url" not in cols:
             conn.execute(
-                "ALTER TABLE hiking_maps ADD COLUMN image_url TEXT NOT NULL DEFAULT ''"
+                "ALTER TABLE hiking_maps ADD COLUMN image_url VARCHAR(512) NOT NULL DEFAULT ''"
             )
         if "is_approved" not in cols:
             conn.execute(
@@ -289,7 +289,7 @@ def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:
         blog_cols = _get_table_columns(conn, "blog_posts")
         if "image_url" not in blog_cols:
             conn.execute(
-                "ALTER TABLE blog_posts ADD COLUMN image_url TEXT NOT NULL DEFAULT ''"
+                "ALTER TABLE blog_posts ADD COLUMN image_url VARCHAR(512) NOT NULL DEFAULT ''"
             )
 
         conn.execute(
