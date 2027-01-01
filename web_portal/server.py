@@ -1305,6 +1305,77 @@ def validate_survival_payload(payload: dict[str, Any]) -> tuple[bool, str]:
 
 ADMIN_TOKENS: dict[str, float] = {}
 ADMIN_TOKEN_TTL_SECONDS = 60 * 60 * 12  # 12 jam
+_WEATHER_CACHE: dict[str, Any] = {"ts": 0.0, "items": []}
+_WEATHER_CACHE_TTL = 900  # 15 menit
+
+
+def _fetch_open_meteo_summary(db_path: Path) -> list[dict[str, Any]]:
+    now = time.time()
+    if _WEATHER_CACHE["items"] and (now - float(_WEATHER_CACHE["ts"])) < _WEATHER_CACHE_TTL:
+        return _WEATHER_CACHE["items"]
+
+    with open_db(db_path) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute(
+            """
+            SELECT id, mountain_name, province, elevation_mdpl, posts_json
+            FROM hiking_maps
+            WHERE status = 'approved'
+            ORDER BY download_count DESC, elevation_mdpl DESC
+            LIMIT 6
+            """
+        ).fetchall()
+
+    targets: list[dict[str, Any]] = []
+    for r in rows:
+        posts = json.loads(r["posts_json"] or "[]")
+        summit = next((p for p in posts if p.get("type") == "summit"), None) or (posts[-1] if posts else {})
+        lat = float(summit.get("latitude") or -7.5)
+        lng = float(summit.get("longitude") or 110.0)
+        elev = int(r["elevation_mdpl"] or summit.get("elevationMdpl") or 2000)
+        targets.append({
+            "id": r["id"],
+            "mountain_name": r["mountain_name"],
+            "province": r["province"],
+            "elevation_mdpl": elev,
+            "lat": round(lat, 4),
+            "lng": round(lng, 4),
+        })
+
+    if not targets:
+        return []
+
+    lats = ",".join(str(t["lat"]) for t in targets)
+    lngs = ",".join(str(t["lng"]) for t in targets)
+    elevs = ",".join(str(t["elevation_mdpl"]) for t in targets)
+    url = (
+        f"https://api.open-meteo.com/v1/forecast"
+        f"?latitude={lats}&longitude={lngs}&elevation={elevs}"
+        f"&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code,precipitation"
+        f"&timezone=Asia%2FJakarta"
+    )
+    req = urllib.request.Request(url, headers={"User-Agent": "SatuElevasi-Weather/1.0"})
+    with urllib.request.urlopen(req, timeout=10) as resp:
+        payload = json.loads(resp.read().decode("utf-8", errors="replace"))
+
+    entries = payload if isinstance(payload, list) else [payload]
+    items: list[dict[str, Any]] = []
+    for t, w in zip(targets, entries):
+        cur = w.get("current", {})
+        items.append({
+            **t,
+            "temp_c": cur.get("temperature_2m"),
+            "feels_like_c": cur.get("apparent_temperature"),
+            "humidity": cur.get("relative_humidity_2m"),
+            "wind_kmh": cur.get("wind_speed_10m"),
+            "precip_mm": cur.get("precipitation", 0),
+            "weather_code": cur.get("weather_code", 0),
+            "observed_at": cur.get("time", ""),
+        })
+
+    _WEATHER_CACHE["ts"] = now
+    _WEATHER_CACHE["items"] = items
+    return items
 
 
 def get_admin_email() -> str:
@@ -2063,6 +2134,14 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
             with open_db(self.db_path) as conn:
                 cfg = _get_adsense_config(conn)
             self._send_json(HTTPStatus.OK, cfg)
+            return
+
+        if path == "/api/weather-summary":
+            try:
+                items = _fetch_open_meteo_summary(self.db_path)
+                self._send_json(HTTPStatus.OK, {"source": "open-meteo", "items": items})
+            except Exception as exc:
+                self._send_json(HTTPStatus.OK, {"source": "open-meteo", "items": [], "error": str(exc)})
             return
 
         if path == "/robots.txt":

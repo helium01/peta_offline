@@ -2326,6 +2326,57 @@
       border: 1px solid var(--border);
       padding: 6px 8px;
     }
+    .weather-live-wrap {
+      margin: 18px 0 22px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a3a 100%);
+      color: #f8fafc;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.14);
+    }
+    .weather-live-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .weather-live-track {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+    }
+    .weather-live-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 11px 12px;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .weather-live-card:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .weather-badge-safe {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: rgba(16, 185, 129, 0.22);
+      color: #6ee7b7;
+    }
+    .weather-badge-warn {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: rgba(245, 158, 11, 0.24);
+      color: #fcd34d;
+    }
   </style>
 </head>
 <body>
@@ -2596,6 +2647,19 @@
         </div>
         <div class="quote-carousel-track" id="dirQuoteTrack"></div>
         <div class="quote-dots" id="dirQuoteDots"></div>
+      </div>
+
+      <div id="liveWeatherWidget" class="weather-live-wrap">
+        <div class="weather-live-head">
+          <div>
+            <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.1em; color:#6ee7b7;">CUACA PUNCAK LIVE • OPEN-METEO</span>
+            <h3 style="margin:2px 0 0; font-size:1.05rem; color:#fff;">Pantauan Cuaca Gunung Populer</h3>
+          </div>
+          <span id="liveWeatherUpdated" style="font-size:0.76rem; color:rgba(248,250,252,0.72);">Memuat data puncak...</span>
+        </div>
+        <div id="liveWeatherTrack" class="weather-live-track">
+          <div style="font-size:0.85rem; color:rgba(248,250,252,0.75);">Mengambil suhu puncak terkini...</div>
+        </div>
       </div>
 
       <div id="adSlotHome" class="adsense-wrap"></div>
@@ -7499,6 +7563,64 @@
       if (code >= 95) return "Badai Petir";
       return "Berubah-ubah";
     }
+
+    function wmoWeatherIcon(code) {
+      if (code === 0) return "☀️";
+      if (code <= 3) return "⛅";
+      if (code === 45 || code === 48) return "🌫️";
+      if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) return "🌧️";
+      if (code >= 95) return "⛈️";
+      return "🌤️";
+    }
+
+    async function loadHomeWeatherWidget() {
+      const track = document.getElementById("liveWeatherTrack");
+      const updated = document.getElementById("liveWeatherUpdated");
+      if (!track) return;
+      try {
+        const res = await fetch("/api/weather-summary");
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        const items = data.items || [];
+        if (!items.length) {
+          track.innerHTML = `<div style="font-size:0.85rem; color:rgba(248,250,252,0.75);">Data cuaca puncak belum tersedia.</div>`;
+          return;
+        }
+        track.innerHTML = items.map((w) => {
+          const code = Number(w.weather_code || 0);
+          const wind = Number(w.wind_kmh || 0);
+          const precip = Number(w.precip_mm || 0);
+          const isWarn = code >= 51 || wind >= 30 || precip > 0.5;
+          const badgeClass = isWarn ? "weather-badge-warn" : "weather-badge-safe";
+          const badgeText = isWarn ? "Waspada Cuaca" : "Kondisi Relatif Aman";
+          return `
+            <div class="weather-live-card" onclick='openMountainDetail(${JSON.stringify(w.id)})'>
+              <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:6px;">
+                <div>
+                  <strong style="font-size:0.94rem; color:#fff; display:block;">${w.mountain_name}</strong>
+                  <span style="font-size:0.74rem; color:rgba(248,250,252,0.72);">${w.elevation_mdpl} mdpl</span>
+                </div>
+                <span style="font-size:1.35rem; line-height:1;">${wmoWeatherIcon(code)}</span>
+              </div>
+              <div style="display:flex; align-items:baseline; gap:8px; margin:8px 0 4px;">
+                <span style="font-size:1.45rem; font-weight:800; color:#fff;">${Math.round(w.temp_c)}°C</span>
+                <span style="font-size:0.75rem; color:rgba(248,250,252,0.75);">Terasa ${Math.round(w.feels_like_c)}°C</span>
+              </div>
+              <div style="font-size:0.76rem; color:rgba(248,250,252,0.85); margin-bottom:7px;">
+                ${wmoWeatherLabel(code)} • Angin ${Math.round(wind)} km/j
+              </div>
+              <span class="${badgeClass}">${badgeText}</span>
+            </div>
+          `;
+        }).join("");
+        if (updated && items[0]?.observed_at) {
+          updated.textContent = `Update WIB • Klik kartu untuk detail`;
+        }
+      } catch (_) {
+        track.innerHTML = `<div style="font-size:0.85rem; color:rgba(248,250,252,0.75);">Cuaca live tidak tersedia saat offline.</div>`;
+      }
+    }
+    loadHomeWeatherWidget();
 
     async function loadMountainWeather(m) {
       const posts = m.posts || [];
