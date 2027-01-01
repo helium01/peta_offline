@@ -1320,7 +1320,7 @@ def _fetch_open_meteo_summary(db_path: Path) -> list[dict[str, Any]]:
             """
             SELECT id, mountain_name, province, elevation_mdpl, posts_json
             FROM hiking_maps
-            WHERE status = 'approved'
+            WHERE is_approved = 1
             ORDER BY download_count DESC, elevation_mdpl DESC
             LIMIT 6
             """
