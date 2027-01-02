@@ -1378,6 +1378,57 @@ def _fetch_open_meteo_summary(db_path: Path) -> list[dict[str, Any]]:
     return items
 
 
+_NEWS_CACHE: dict[str, Any] = {"ts": 0.0, "items": []}
+_NEWS_CACHE_TTL = 1800  # 30 menit
+
+
+def _fetch_hiking_news_rss(limit: int = 6) -> list[dict[str, str]]:
+    """Fetch and cache Indonesian hiking news items from Google News RSS."""
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+
+    now = time.time()
+    if _NEWS_CACHE["items"] and (now - float(_NEWS_CACHE["ts"])) < _NEWS_CACHE_TTL:
+        return _NEWS_CACHE["items"][:limit]
+
+    url = (
+        "https://news.google.com/rss/search"
+        "?q=pendakian+gunung+indonesia+OR+jalur+pendakian+gunung"
+        "&hl=id&gl=ID&ceid=ID:id"
+    )
+    req = urllib.request.Request(url, headers={"User-Agent": "SatuElevasi-News/1.0"})
+    with urllib.request.urlopen(req, timeout=10) as resp:
+        xml_bytes = resp.read()
+
+    root = ET.fromstring(xml_bytes)
+    items: list[dict[str, str]] = []
+    for node in root.findall("./channel/item")[:12]:
+        raw_title = (node.findtext("title") or "").strip()
+        link = (node.findtext("link") or "").strip()
+        pub_raw = (node.findtext("pubDate") or "").strip()
+        source = (node.findtext("source") or "Berita").strip()
+        if not raw_title or not link:
+            continue
+        suffix = f" - {source}"
+        title = raw_title[:-len(suffix)].strip() if raw_title.endswith(suffix) else raw_title
+        pub_fmt = pub_raw
+        if pub_raw:
+            try:
+                pub_fmt = parsedate_to_datetime(pub_raw).strftime("%d %b %Y")
+            except Exception:
+                pub_fmt = pub_raw[:16]
+        items.append({
+            "title": title,
+            "link": link,
+            "source": source,
+            "published_at": pub_fmt,
+        })
+
+    _NEWS_CACHE["ts"] = now
+    _NEWS_CACHE["items"] = items
+    return items[:limit]
+
+
 def get_admin_email() -> str:
     return os.environ.get("ADMIN_EMAIL", "")
 
@@ -2142,6 +2193,14 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                 self._send_json(HTTPStatus.OK, {"source": "open-meteo", "items": items})
             except Exception as exc:
                 self._send_json(HTTPStatus.OK, {"source": "open-meteo", "items": [], "error": str(exc)})
+            return
+
+        if path == "/api/news-feed":
+            try:
+                items = _fetch_hiking_news_rss(limit=6)
+                self._send_json(HTTPStatus.OK, {"source": "google-news-rss", "items": items})
+            except Exception as exc:
+                self._send_json(HTTPStatus.OK, {"source": "google-news-rss", "items": [], "error": str(exc)})
             return
 
         if path == "/robots.txt":

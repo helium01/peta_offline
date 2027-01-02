@@ -2713,6 +2713,15 @@
             </p>
           </div>
         </div>
+        <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.14);">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+            <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.08em; color:#6ee7b7;">BERITA PENDAKIAN TERKINI &bull; SUMBER TERBUKA</span>
+            <span style="font-size:0.72rem; color:rgba(248,250,252,0.7);">Klik judul untuk membuka berita asli</span>
+          </div>
+          <div id="infoNewsList" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:8px;">
+            <span style="font-size:0.8rem; color:rgba(248,250,252,0.72);">Memuat berita pendakian terbaru...</span>
+          </div>
+        </div>
       </div>
 
       <div id="dirQuoteBanner" class="quote-carousel-wrap">
@@ -9780,6 +9789,41 @@
       link.href = c.toDataURL("image/png");
       link.click();
     }
+
+    async function loadHikingNewsFeed() {
+      const box = document.getElementById("infoNewsList");
+      if (!box) return;
+      try {
+        const res = await fetch("/api/news-feed");
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        const items = data.items || [];
+        if (!items.length) {
+          box.innerHTML = `<span style="font-size:0.8rem; color:rgba(248,250,252,0.72);">Belum ada berita terbaru saat ini.</span>`;
+          return;
+        }
+        box.innerHTML = "";
+        items.forEach((n) => {
+          const a = document.createElement("a");
+          a.href = n.link;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.style.cssText = "display:block; padding:9px 11px; border-radius:10px; background:rgba(15,23,42,0.52); border:1px solid rgba(255,255,255,0.12); color:#f8fafc; text-decoration:none;";
+          const titleEl = document.createElement("div");
+          titleEl.style.cssText = "font-size:0.82rem; font-weight:700; line-height:1.35; margin-bottom:4px;";
+          titleEl.textContent = n.title;
+          const metaEl = document.createElement("div");
+          metaEl.style.cssText = "font-size:0.72rem; color:#94a3b8;";
+          metaEl.textContent = `${n.source} • ${n.published_at} ↗`;
+          a.appendChild(titleEl);
+          a.appendChild(metaEl);
+          box.appendChild(a);
+        });
+      } catch (err) {
+        box.innerHTML = `<span style="font-size:0.8rem; color:rgba(248,250,252,0.72);">Gagal memuat feed berita pendakian.</span>`;
+      }
+    }
+    loadHikingNewsFeed();
   </script>
 </body>
 </html>
