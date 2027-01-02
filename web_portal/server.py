@@ -1542,10 +1542,30 @@ def _get_site_config(conn: _DbConn) -> dict[str, Any]:
                 poster_config.update(parsed_poster)
         except json.JSONDecodeError:
             pass
+    info_raw = kv.get("info_board_json", "")
+    info_board: dict[str, Any] = {
+        "enabled": True,
+        "badge": "Peringatan Resmi",
+        "card1_tag": "IMBAUAN KESELAMATAN",
+        "card1_title": "STOP PENDAKIAN ILEGAL!",
+        "card1_body": "Dilarang keras mendaki melalui jalur tikus atau menerobos penutupan resmi. Selalu gunakan SIMAKSI resmi, lapor di basecamp, dan patuhi kuota serta batas aman pengelola gunung.",
+        "card2_tag": "INFO DARURAT • GUNUNG SEMERU",
+        "card2_title": "3 Pendaki Ilegal Semeru Dilaporkan Hilang Kontak",
+        "card2_body": "Dilaporkan 3 pendaki ilegal di Gunung Semeru hilang kontak. Mendaki tanpa izin resmi menyulitkan pelacakan dan evakuasi tim SAR. Pastikan pendakian selalu terdata resmi & catat nomor darurat BASARNAS 115 / 112.",
+        "show_news": True,
+    }
+    if info_raw:
+        try:
+            parsed_info = json.loads(info_raw)
+            if isinstance(parsed_info, dict):
+                info_board.update(parsed_info)
+        except json.JSONDecodeError:
+            pass
     return {
         "require_map_moderation": kv.get("require_map_moderation", "0") == "1",
         "legal_pages": legal_pages,
         "poster_config": poster_config,
+        "info_board": info_board,
     }
 
 
@@ -3043,6 +3063,12 @@ class HikingMapsHandler(BaseHTTPRequestHandler):
                         "INSERT INTO site_settings (`key`, `value`) VALUES ('poster_config_json', ?) "
                         "ON CONFLICT(`key`) DO UPDATE SET `value` = excluded.`value`",
                         (json.dumps(payload["poster_config"], ensure_ascii=False),),
+                    )
+                if isinstance(payload.get("info_board"), dict):
+                    conn.execute(
+                        "INSERT INTO site_settings (`key`, `value`) VALUES ('info_board_json', ?) "
+                        "ON CONFLICT(`key`) DO UPDATE SET `value` = excluded.`value`",
+                        (json.dumps(payload["info_board"], ensure_ascii=False),),
                     )
                 _log_admin_action(conn, "Pengaturan Situs", "Memperbarui moderasi / halaman informasi situs.")
                 cfg = _get_site_config(conn)

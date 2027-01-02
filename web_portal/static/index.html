@@ -2691,7 +2691,7 @@
             <h3 style="margin:2px 0 0; font-size:1.05rem; color:#fff;">Peringatan Keselamatan &amp; Info Terkini Jalur</h3>
           </div>
           <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <span class="info-board-pill">Peringatan Resmi</span>
+            <span class="info-board-pill" id="ibDisplayBadge">Peringatan Resmi</span>
             <button type="button" class="btn btn-sm" onclick="downloadInfoBoardStory()" style="background:rgba(255,255,255,0.14); color:#fff; border:1px solid rgba(255,255,255,0.28); border-radius:999px; font-weight:700;">
               Unduh Story TikTok (9:16)
             </button>
@@ -2699,21 +2699,21 @@
         </div>
         <div class="info-board-grid">
           <div class="info-board-item">
-            <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.06em; color:#fde047;">IMBAUAN KESELAMATAN</span>
-            <h4>STOP PENDAKIAN ILEGAL!</h4>
-            <p>
-              Dilarang keras mendaki melalui jalur tikus atau menerobos penutupan resmi. Selalu gunakan <strong>SIMAKSI resmi</strong>, lapor di basecamp, dan patuhi kuota serta batas aman pengelola gunung.
+            <span id="ibDisplayCard1Tag" style="font-size:0.72rem; font-weight:800; letter-spacing:0.06em; color:#fde047;">IMBAUAN KESELAMATAN</span>
+            <h4 id="ibDisplayCard1Title">STOP PENDAKIAN ILEGAL!</h4>
+            <p id="ibDisplayCard1Body">
+              Dilarang keras mendaki melalui jalur tikus atau menerobos penutupan resmi. Selalu gunakan SIMAKSI resmi, lapor di basecamp, dan patuhi kuota serta batas aman pengelola gunung.
             </p>
           </div>
           <div class="info-board-item">
-            <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.06em; color:#fca5a5;">INFO DARURAT &bull; GUNUNG SEMERU</span>
-            <h4>3 Pendaki Ilegal Semeru Dilaporkan Hilang Kontak</h4>
-            <p>
-              Dilaporkan <strong>3 pendaki ilegal di Gunung Semeru hilang kontak</strong>. Mendaki tanpa izin resmi menyulitkan pelacakan dan evakuasi tim SAR. Pastikan pendakian selalu terdata resmi &amp; catat nomor darurat <strong>BASARNAS 115 / 112</strong>.
+            <span id="ibDisplayCard2Tag" style="font-size:0.72rem; font-weight:800; letter-spacing:0.06em; color:#fca5a5;">INFO DARURAT &bull; GUNUNG SEMERU</span>
+            <h4 id="ibDisplayCard2Title">3 Pendaki Ilegal Semeru Dilaporkan Hilang Kontak</h4>
+            <p id="ibDisplayCard2Body">
+              Dilaporkan 3 pendaki ilegal di Gunung Semeru hilang kontak. Mendaki tanpa izin resmi menyulitkan pelacakan dan evakuasi tim SAR. Pastikan pendakian selalu terdata resmi &amp; catat nomor darurat BASARNAS 115 / 112.
             </p>
           </div>
         </div>
-        <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.14);">
+        <div id="infoNewsSection" style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.14);">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
             <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.08em; color:#6ee7b7;">BERITA PENDAKIAN TERKINI &bull; SUMBER TERBUKA</span>
             <span style="font-size:0.72rem; color:rgba(248,250,252,0.7);">Klik judul untuk membuka berita asli</span>
@@ -3866,6 +3866,37 @@
                 <h3 style="margin:0 0 8px;">Backup Database</h3>
                 <p style="margin:0 0 12px; font-size:0.85rem; color:var(--muted);">Unduh salinan aman database MySQL (jalur, artikel, produk, kutipan, panduan, soal kuis).</p>
                 <button type="button" class="btn btn-primary" id="adminBackupDbBtn">Unduh Backup Database</button>
+              </div>
+
+              <div class="blog-card" style="margin-bottom:20px;">
+                <h3 style="margin:0 0 8px;">Papan Informasi &amp; Peringatan Resmi</h3>
+                <p style="margin:0 0 12px; font-size:0.85rem; color:var(--muted);">Atur pengumuman darurat &amp; imbauan keselamatan yang tampil di halaman utama satuelevasi.id.</p>
+                <form id="adminInfoBoardForm" style="display:grid; gap:10px;">
+                  <div style="display:flex; gap:16px; flex-wrap:wrap;">
+                    <label style="display:flex; align-items:center; gap:8px; width:auto; font-size:0.9rem;">
+                      <input type="checkbox" id="ibEnabled" checked style="width:auto;" />
+                      Tampilkan Papan Informasi di Halaman Utama
+                    </label>
+                    <label style="display:flex; align-items:center; gap:8px; width:auto; font-size:0.9rem;">
+                      <input type="checkbox" id="ibShowNews" checked style="width:auto;" />
+                      Tampilkan Berita Pendakian Terkini (RSS)
+                    </label>
+                  </div>
+                  <div><label>Label Badge Atas</label><input id="ibBadge" value="Peringatan Resmi" /></div>
+                  <div class="grid-2">
+                    <div><label>Tag Kartu 1</label><input id="ibCard1Tag" value="IMBAUAN KESELAMATAN" /></div>
+                    <div><label>Judul Kartu 1</label><input id="ibCard1Title" value="STOP PENDAKIAN ILEGAL!" /></div>
+                  </div>
+                  <div><label>Isi Kartu 1</label><textarea id="ibCard1Body" rows="2"></textarea></div>
+                  <div class="grid-2">
+                    <div><label>Tag Kartu 2</label><input id="ibCard2Tag" value="INFO DARURAT • GUNUNG SEMERU" /></div>
+                    <div><label>Judul Kartu 2</label><input id="ibCard2Title" value="3 Pendaki Ilegal Semeru Dilaporkan Hilang Kontak" /></div>
+                  </div>
+                  <div><label>Isi Kartu 2</label><textarea id="ibCard2Body" rows="2"></textarea></div>
+                  <div>
+                    <button type="submit" class="btn btn-primary">Simpan Papan Informasi</button>
+                  </div>
+                </form>
               </div>
 
               <div class="blog-card" style="margin-bottom:20px;">
@@ -9333,6 +9364,33 @@
               document.getElementById("pcShowMountains").checked = livePosterConfig.show_mountains !== false;
             }
           }
+          if (cfg.info_board) {
+            const ib = cfg.info_board;
+            const banner = document.getElementById("infoBoardBanner");
+            if (banner) banner.style.display = ib.enabled === false ? "none" : "";
+            const newsSec = document.getElementById("infoNewsSection");
+            if (newsSec) newsSec.style.display = ib.show_news === false ? "none" : "";
+            const setTxt = (id, v) => { const el = document.getElementById(id); if (el && v !== undefined) el.textContent = v; };
+            setTxt("ibDisplayBadge", ib.badge || "Peringatan Resmi");
+            setTxt("ibDisplayCard1Tag", ib.card1_tag || "");
+            setTxt("ibDisplayCard1Title", ib.card1_title || "");
+            setTxt("ibDisplayCard1Body", ib.card1_body || "");
+            setTxt("ibDisplayCard2Tag", ib.card2_tag || "");
+            setTxt("ibDisplayCard2Title", ib.card2_title || "");
+            setTxt("ibDisplayCard2Body", ib.card2_body || "");
+            const fEnabled = document.getElementById("ibEnabled");
+            if (fEnabled) {
+              fEnabled.checked = ib.enabled !== false;
+              document.getElementById("ibShowNews").checked = ib.show_news !== false;
+              document.getElementById("ibBadge").value = ib.badge || "Peringatan Resmi";
+              document.getElementById("ibCard1Tag").value = ib.card1_tag || "";
+              document.getElementById("ibCard1Title").value = ib.card1_title || "";
+              document.getElementById("ibCard1Body").value = ib.card1_body || "";
+              document.getElementById("ibCard2Tag").value = ib.card2_tag || "";
+              document.getElementById("ibCard2Title").value = ib.card2_title || "";
+              document.getElementById("ibCard2Body").value = ib.card2_body || "";
+            }
+          }
         }
       } catch {}
     }
@@ -9824,6 +9882,32 @@
       }
     }
     loadHikingNewsFeed();
+
+    document.getElementById("adminInfoBoardForm")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const info_board = {
+        enabled: document.getElementById("ibEnabled").checked,
+        show_news: document.getElementById("ibShowNews").checked,
+        badge: document.getElementById("ibBadge").value.trim() || "Peringatan Resmi",
+        card1_tag: document.getElementById("ibCard1Tag").value.trim(),
+        card1_title: document.getElementById("ibCard1Title").value.trim(),
+        card1_body: document.getElementById("ibCard1Body").value.trim(),
+        card2_tag: document.getElementById("ibCard2Tag").value.trim(),
+        card2_title: document.getElementById("ibCard2Title").value.trim(),
+        card2_body: document.getElementById("ibCard2Body").value.trim(),
+      };
+      const res = await fetch("/api/admin/site-config", {
+        method: "POST",
+        headers: adminHeaders(),
+        body: JSON.stringify({ info_board }),
+      });
+      if (res.ok) {
+        await loadSiteConfig();
+        showAdminToast("Papan Informasi tersimpan.");
+      } else {
+        showAdminToast("Gagal menyimpan Papan Informasi.", true);
+      }
+    });
   </script>
 </body>
 </html>
