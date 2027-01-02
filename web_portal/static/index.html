@@ -2363,6 +2363,58 @@
       display: inline-block;
       padding: 2px 7px;
       border-radius: 999px;
+    }
+    .info-board-wrap {
+      margin: 16px 0 20px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #450a0a 0%, #7f1d1d 55%, #1e293b 100%);
+      border: 1px solid rgba(248, 113, 113, 0.38);
+      color: #f8fafc;
+      box-shadow: 0 10px 25px rgba(127, 29, 29, 0.18);
+    }
+    .info-board-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .info-board-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #ef4444;
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .info-board-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .info-board-item {
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 13px 14px;
+    }
+    .info-board-item h4 {
+      margin: 6px 0 6px;
+      font-size: 0.98rem;
+      color: #fff;
+      line-height: 1.35;
+    }
+    .info-board-item p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: rgba(248, 250, 252, 0.86);
+      line-height: 1.5;
+    }
       font-size: 0.7rem;
       font-weight: 700;
       background: rgba(16, 185, 129, 0.22);
@@ -2629,6 +2681,37 @@
           <div style="font-size:0.7rem; font-weight:800; color:#e6502a; letter-spacing:0.12em;">05 &bull; KUIS ANAK GUNUNG</div>
           <strong style="display:block; margin-top:4px; font-size:0.95rem;">Seberapa Anak Gunung?</strong>
           <span style="font-size:0.8rem; color:rgba(14,40,38,0.65);">10 soal random + unduh piagam &amp; kode kuis.</span>
+        </div>
+      </div>
+
+      <div id="infoBoardBanner" class="info-board-wrap" role="region" aria-label="Papan Informasi Pendakian">
+        <div class="info-board-head">
+          <div>
+            <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.1em; color:#fca5a5;">PAPAN INFORMASI &bull; SATU ELEVASI</span>
+            <h3 style="margin:2px 0 0; font-size:1.05rem; color:#fff;">Peringatan Keselamatan &amp; Info Terkini Jalur</h3>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span class="info-board-pill">Peringatan Resmi</span>
+            <button type="button" class="btn btn-sm" onclick="downloadInfoBoardStory()" style="background:rgba(255,255,255,0.14); color:#fff; border:1px solid rgba(255,255,255,0.28); border-radius:999px; font-weight:700;">
+              Unduh Story TikTok (9:16)
+            </button>
+          </div>
+        </div>
+        <div class="info-board-grid">
+          <div class="info-board-item">
+            <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.06em; color:#fde047;">IMBAUAN KESELAMATAN</span>
+            <h4>STOP PENDAKIAN ILEGAL!</h4>
+            <p>
+              Dilarang keras mendaki melalui jalur tikus atau menerobos penutupan resmi. Selalu gunakan <strong>SIMAKSI resmi</strong>, lapor di basecamp, dan patuhi kuota serta batas aman pengelola gunung.
+            </p>
+          </div>
+          <div class="info-board-item">
+            <span style="font-size:0.72rem; font-weight:800; letter-spacing:0.06em; color:#fca5a5;">INFO DARURAT &bull; GUNUNG SEMERU</span>
+            <h4>3 Pendaki Ilegal Semeru Dilaporkan Hilang Kontak</h4>
+            <p>
+              Dilaporkan <strong>3 pendaki ilegal di Gunung Semeru hilang kontak</strong>. Mendaki tanpa izin resmi menyulitkan pelacakan dan evakuasi tim SAR. Pastikan pendakian selalu terdata resmi &amp; catat nomor darurat <strong>BASARNAS 115 / 112</strong>.
+            </p>
+          </div>
         </div>
       </div>
 
@@ -9594,5 +9677,109 @@
       <span>Rekomendasi</span>
     </button>
   </nav>
+  <script>
+    function downloadInfoBoardStory() {
+      const c = document.createElement("canvas");
+      c.width = 1080;
+      c.height = 1920;
+      const ctx = c.getContext("2d");
+
+      const grad = ctx.createLinearGradient(0, 0, 1080, 1920);
+      grad.addColorStop(0, "#1c0505");
+      grad.addColorStop(0.5, "#5c1010");
+      grad.addColorStop(1, "#0f172a");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 1080, 1920);
+
+      // Subtle mountain silhouette
+      ctx.fillStyle = "rgba(255,255,255,0.05)";
+      ctx.beginPath();
+      ctx.moveTo(0, 1650);
+      ctx.lineTo(280, 1340);
+      ctx.lineTo(540, 1480);
+      ctx.lineTo(840, 1260);
+      ctx.lineTo(1080, 1520);
+      ctx.lineTo(1080, 1920);
+      ctx.lineTo(0, 1920);
+      ctx.closePath();
+      ctx.fill();
+
+      // Top brand & badge
+      ctx.fillStyle = "#fca5a5";
+      ctx.font = "bold 32px sans-serif";
+      ctx.fillText("PAPAN INFORMASI • SATUELEVASI.ID", 90, 150);
+
+      ctx.fillStyle = "#ef4444";
+      ctx.beginPath();
+      ctx.roundRect(90, 190, 360, 62, 31);
+      ctx.fill();
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 28px sans-serif";
+      ctx.fillText("PERINGATAN RESMI", 125, 232);
+
+      // Main headline
+      ctx.fillStyle = "#fde047";
+      ctx.font = "bold 88px sans-serif";
+      ctx.fillText("STOP", 90, 390);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillText("PENDAKIAN", 90, 490);
+      ctx.fillText("ILEGAL!", 90, 590);
+
+      // Card 1: Semeru incident
+      ctx.fillStyle = "rgba(15, 23, 42, 0.72)";
+      ctx.strokeStyle = "rgba(248, 113, 113, 0.55)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.roundRect(90, 670, 900, 430, 32);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = "#fca5a5";
+      ctx.font = "bold 28px sans-serif";
+      ctx.fillText("INFO DARURAT • GUNUNG SEMERU", 135, 745);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 46px sans-serif";
+      ctx.fillText("3 Pendaki Ilegal Semeru", 135, 825);
+      ctx.fillText("Dilaporkan Hilang Kontak", 135, 885);
+
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = "32px sans-serif";
+      ctx.fillText("Mendaki tanpa izin resmi menyulitkan", 135, 965);
+      ctx.fillText("pelacakan & proses evakuasi tim SAR.", 135, 1015);
+
+      // Card 2: Rules
+      ctx.fillStyle = "rgba(15, 23, 42, 0.6)";
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.18)";
+      ctx.beginPath();
+      ctx.roundRect(90, 1150, 900, 360, 32);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = "#fde047";
+      ctx.font = "bold 30px sans-serif";
+      ctx.fillText("WAJIB DIPATUHI PENDAKI:", 135, 1225);
+
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "32px sans-serif";
+      ctx.fillText("1. Wajib registrasi SIMAKSI resmi", 135, 1295);
+      ctx.fillText("2. Dilarang lewat jalur tikus / tutup", 135, 1355);
+      ctx.fillText("3. Patuhi kuota & batas aman pengelola", 135, 1415);
+      ctx.fillText("4. Catat darurat BASARNAS: 115 / 112", 135, 1475);
+
+      // Footer
+      ctx.fillStyle = "#6ee7b7";
+      ctx.font = "bold 32px sans-serif";
+      ctx.fillText("Cek status jalur resmi di satuelevasi.id", 90, 1730);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "26px sans-serif";
+      ctx.fillText("#StopPendakianIlegal #Semeru #SatuElevasi #InfoPendakian", 90, 1790);
+
+      const link = document.createElement("a");
+      link.download = "story-stop-pendakian-ilegal-semeru.png";
+      link.href = c.toDataURL("image/png");
+      link.click();
+    }
+  </script>
 </body>
 </html>
